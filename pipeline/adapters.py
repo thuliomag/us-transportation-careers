@@ -69,7 +69,7 @@ def neogov(c):
     out={}; first=_neo(c,1,None); m=re.search(r"([\d,]+)\s+jobs?\s+found",text(first)); total=int(m[1].replace(",","")) if m else None
     if total is None and not parse_neogov(first): raise RuntimeError("The NEOGOV board could not be read")
     for q in (["transportation","transit","traffic","mobility","planner"] if (total or 0)>150 else [None]):
-        for p in range(1,16):
+        for p in range(1,16 if q is None else 5):
             new=[x for x in parse_neogov(first if (p,q)==(1,None) else _neo(c,p,q)) if x["official_job_id"] not in out]
             if not new: break
             out.update({x["official_job_id"]:x for x in new})

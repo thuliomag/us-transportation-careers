@@ -16,7 +16,7 @@ TRACKS=dict(aviation=["customer insights","survey","data scientist","operations 
 def tune(c,e):
     t=e.get("track")
     if not t: return c
-    if c["ats"] in("workday","successfactors","icims","phenom","avature","eightfold","oracle","peopleadmin"): c={**c,"queries":TRACKS[t]}
+    if c["ats"] in("workday","dejobs","successfactors","icims","phenom","avature","eightfold","oracle","peopleadmin"): c={**c,"queries":TRACKS[t]}
     return {**c,"track":t}
 def check(e,conf,js,old):
     """Returns (config, raw postings). Tries the remembered portal first and rediscovers it once if that fails."""
@@ -84,7 +84,7 @@ def _run(only=None,limit=None,js=True,workers=8,now=None,failed=False,shard=None
     todo=[e for e in E if (not only or e["employer_id"] in only) and (not failed or not e["search_status"].startswith("Searched") or e.get("last_error"))][:limit]; res={}; t0=time.time(); PROGRESS['total']=len(todo)
     KNOWN.clear(); KNOWN.update((j["employer_id"],norm(j["official_job_id"])) for j in J.values())
     def one(e):
-        X.budget(240)
+        X.budget(420)
         try: r=check(e,conf,js,None); enrich(e,r); res[e["employer_id"]]=("ok",*r)
         except Exception as x: res[e["employer_id"]]=("fail",re.sub(r"\s+"," ",f"{x}" or type(x).__name__)[:220],None,None)
         finally: PROGRESS['done']=len(res); print(f"{len(res)}/{len(todo)} {e['employer_name'][:50]}: {res[e['employer_id']][0]} {len(res[e['employer_id']][2] or []) if res[e['employer_id']][0]=='ok' else res[e['employer_id']][1][:90]}",flush=True)
