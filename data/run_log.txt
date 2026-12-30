@@ -1,475 +1,319 @@
-1/31 Massachusetts Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.mass.gov/orgs/massachusetts-department-of
-2/31 Princeton Plasma Physics Laboratory: fail 403 Client Error: Forbidden for url: https://www.pppl.gov/careers
-3/31 Pima Association of Governments: ok 2
-DEBUG https://www.miamidadetpo.org/tpo/involvement-opportunities.page || Involvement Opportunities Get Involved TPO on the Go Community Involvement Involvement Opportunities The Miami-Dade TPO understands the importance of the general public's involvement in the transportation planning process. The below information, as well as the left tabbed sections are available to assist you in being fully engaged with us! Miami-Da || 
-4/31 Miami-Dade TPO: fail Careers page opened, but its list of openings could not be recognised
-5/31 New Mexico Department of Transportation: ok 3
-6/31 Argonne National Laboratory: fail 429 Client Error: Too Many Requests for url: https://argonne.wd1.myworkdayjobs.com/wday/cx
-DEBUG https://oahumpo.org/about-oahumpo/career-opportunities/ || Career Opportunities | Oahu Metropolitan Planning Organization Skip to main content Enable accessibility for low vision Open the accessibility menu About About Us Staff Policy Board & Committees Policy Board Citizen Advisory Committee Technical Advisory Committee Governance and Policies Career Opportunities Title VI and Minority and Low-Income Popu || Planning Studies>https://oahumpo.org/planning-studies-2/ ; Unified Planning Work Program>https://oahumpo.org/unified-work-program-upwp/ ; Regional Transportation Planning Funds>https://oahumpo.org/regional-transportation-planning-funds/ ; Procurement and Contracts Specialist Position Description (PDF)>https://oahumpo.org/?wpfb_dl=3834
-7/31 Indian Nations COG: fail The recorded website does not mention this organization
-DEBUG https://www.semcog.org/grant-opportunities/ || SEMCOG Grant Programs Planning Assistance Program SEMCOG funds local planning projects that advance safety, sustainability, and regional priorities across communities. SEMCOG’s Community Green Infrastructure Grant Program This grant program will support GI projects that manage stormwater, enhance water quality, and connect the region’s green infras || Regional Planning and Projects Regional Planning and Projects>https://www.semcog.org/regional-planning-and-projects/ ; Planning Assistance Program Planning Assistance Program>https://www.semcog.org/funding/planning-assistance-program/
-8/31 Columbia Area Transportation Study: ok 14
-DEBUG https://www.gtcmpo.org/FundingOpportunities || Funding Opportunities You are here Home Get Involved Funding Opportunities USDOT discretionary grant opportunities resources: https://www.transportation.gov/dot-navigator https://www.transportation.gov/grants/dot-navigator/discretionary-grant-preparation-checklist https://www.transportation.gov/rural || Genesee Transportation Council The Metropolitan Planning Organization for the Genesee-Finger Lakes Region>https://www.gtcmpo.org/ ; Unified Planning Work Program (UPWP)>https://www.gtcmpo.org/UPWP
-9/31 Genesee Transportation Council: ok 1
-DEBUG https://www.semcog.org/about-semcog/careers/ || work with us Thank you for visiting SEMCOG’s Careers page to view our current job opportunities. We are currently seeking new team members to join our dynamic and collaborative team of professionals. Please carefully review the below job posting(s) and feel free to contact our Human Resources Department at careers@semcog.org with questions and/or t || Regional Planning and Projects Regional Planning and Projects>https://www.semcog.org/regional-planning-and-projects/ ; Planning Assistance Program Planning Assistance Program>https://www.semcog.org/funding/planning-assistance-program/
-DEBUG https://tjpdc.org/apply/ || Employment Opportunities LATEST JOB POSTINGS No results Regional Planner III The TJPDC is seeking an experienced planner with specialized knowledge/experience in transportation, multi-modal, and land use planning. Under supervision and direction of the Director of Transportation, the Planner III is expected to develop and manage short and long-rang || 
-10/31 Charlottesville-Albemarle MPO: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://oahumpo.org/radford-high-school-career-day/ || Radford High School Career Day | Oahu Metropolitan Planning Organization Skip to main content Enable accessibility for low vision Open the accessibility menu About About Us Staff Policy Board & Committees Policy Board Citizen Advisory Committee Technical Advisory Committee Governance and Policies Career Opportunities Title VI and Minority and Low-I || Planning Studies>https://oahumpo.org/planning-studies-2/ ; Unified Planning Work Program>https://oahumpo.org/unified-work-program-upwp/ ; Regional Transportation Planning Funds>https://oahumpo.org/regional-transportation-planning-funds/
-11/31 Oahu MPO: fail Careers page opened, but its list of openings could not be recognised
-12/31 WeGo Public Transit: ok 15
-13/31 Dallas Area Rapid Transit: fail The hiring portal did not answer
-DEBUG https://www.semcog.org/about-semcog/careers/#main-content-wrapper || work with us Thank you for visiting SEMCOG’s Careers page to view our current job opportunities. We are currently seeking new team members to join our dynamic and collaborative team of professionals. Please carefully review the below job posting(s) and feel free to contact our Human Resources Department at careers@semcog.org with questions and/or t || Regional Planning and Projects Regional Planning and Projects>https://www.semcog.org/regional-planning-and-projects/ ; Planning Assistance Program Planning Assistance Program>https://www.semcog.org/funding/planning-assistance-program/
-DEBUG https://semconnect.semcog.org/Events/Events/Event_Display.aspx?EventKey=COMM010627&WebsiteKey=346ba721-3255-4fb4-9ea6-899d0eb35a62 || Transportation Safety Action Committee | Southeast Michigan Council of Governments Cookie Preferences This website uses cookies to ensure you get the best experience on our website. Customize Reject All Accept All Skip to main content Top of the Page Sign in Share this page Share on Facebook Share on X (Twitter) Share on LinkedIn Email More options || 
-14/31 Southeast Michigan COG: ok 0
-15/31 Arizona State University (civil engineering, trans: fail 429 Client Error: Too Many Requests for url: https://asu.wd1.myworkdayjobs.com/wday/cxs/as
-16/31 Asian Development Bank: fail 403 Client Error: Forbidden for url: https://www.adb.org/
-17/31 Portland State TREC: fail No page with job openings found on the official website
-18/31 Urban Institute: fail The hiring portal did not answer
-DEBUG https://stantec.jobs/ || People. Purpose. Possibilities. There’s room for you to join our community of designers, advisors, and creators. From healthier hospitals to smarter schools or from safer roadways to more resilient waterways, improving communities around the world is our passion. Is it yours too? From large-scale developments to challenging neighborhood projects, y || Internships and Co-ops>ttps://stantec.jobs/campaigns/internship-co-op-student/jobs/
-DEBUG https://www.dksassociates.com/careers.html || DKS – Careers Home About Services Innovation News Careers Contact DKS DNA Employee Ownership Leadership History Planning Modeling & Analysis Safety Community Engagement Development Services Electromobility Resilience Planning Traffic Design Transit TSMO Roadway Design Design-Build Tolling Creative Services Join Our Team Careers ​Join DKS and help l || Planning>https://www.dksassociates.com/planning.html ; Resilience Planning>https://www.dksassociates.com/resilienceplanning.html
-DEBUG https://www.dksassociates.com/joindks.html || DKS – Join Our Team Home About Services Innovation News Careers Contact DKS DNA Employee Ownership Leadership History Planning Modeling & Analysis Safety Community Engagement Development Services Electromobility Resilience Planning Traffic Design Transit TSMO Roadway Design Design-Build Tolling Creative Services Join Our Team JOIN OUR TEAM Your nex || Planning>https://www.dksassociates.com/planning.html ; Resilience Planning>https://www.dksassociates.com/resilienceplanning.html ; Senior Transportation Planning Project Manager>8dfe38bb&id=8a7887a19b137669019b954a7f6b000a&source=&lang=en ; Transportation Design Practice Leader/Senior Project Manager>8dfe38bb&id=8a7887ac9881bbc60198e325235b4078&source=&lang=en ; Roadway Design Engineering Associate>8dfe38bb&id=8a78859ea064211b01a08c880ea90a76&source=&lang=en ; Transportation Engineering Practice Leader & Office Director>8dfe38bb&id=8a78859e974d4cb0019788ea33606d53&source=&lang=en
-19/31 DKS Associates: fail Careers page opened, but its list of openings could not be recognised
-20/31 Populus: fail No page with job openings found on the official website
-21/31 Honda Research Institute USA: ok 3
-DEBUG https://stantec.jobs/campaigns/graduate/jobs/ || Max challenge attempts exceeded. Please refresh the page to try again! || 
-22/31 Stantec: fail Careers page opened, but its list of openings could not be recognised
-23/31 Breeze Airways: fail 403 Client Error: Forbidden for url: https://www.flybreeze.com/careers
-DEBUG https://www.intervistas.com/careers/ || Careers We exist to facilitate human connection and strengthen global networks. See what it’s like to be part of our dynamic, purpose-driven team Overview InterVISTAS was started to help transform and guide our industry towards a more sustainable and prosperous future. At the core of our identity lies a passion for our work, a deep sense of purpose || 
-24/31 Visa: fail 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/v
-DEBUG https://www.intervistas.com/services/economics-finance/ || Service Area Economics & Finance Overview InterVISTAS provides a comprehensive range of economics and finance services, producing strategic intelligence on major trends and issues within the aviation, transportation, and tourism industries. We have a number of specialists in economics, statistics, business administration, finance, planning, account || Press Release George Hohlacov joins InterVISTAS Consulting as Senior Vice President February 27, 2024>lacov-joins-intervistas-consulting-as-senior-vice-president/
-25/31 InterVISTAS: fail Careers page opened, but its list of openings could not be recognised
-26/31 Maryland Transit Administration: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-27/31 Mercado Libre (US): fail HTTP 403
-28/31 Utah Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-29/31 IATA (Miami and Washington): ok 24
-30/31 Town of Chapel Hill: fail 403 Client Error: Forbidden for url: https://www.chapelhillnc.gov/
-31/31 Hawaii Department of Transportation: fail The site was too slow to finish reading
-Trying again after a pause: 8
-31/31 Utah Department of Transportation: fail The NEOGOV board could not be read
-31/31 Arizona State University (civil engineering, trans: fail 429 Client Error: Too Many Requests for url: https://asu.wd1.myworkdayjobs.com/wday/cxs/as
-31/31 Dallas Area Rapid Transit: fail The hiring portal did not answer
-31/31 Argonne National Laboratory: fail 429 Client Error: Too Many Requests for url: https://argonne.wd1.myworkdayjobs.com/wday/cx
-31/31 Urban Institute: ok 6
-31/31 Visa: fail 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/v
-31/31 Maryland Transit Administration: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-31/31 Hawaii Department of Transportation: fail The site was too slow to finish reading
-{'shard': '0/8', 'read': 31}
-1/30 North Dakota Department of Transportation: ok 8
-2/30 Virginia Department of Transportation: fail HTTPSConnectionPool(host='jobs.virginia.gov', port=443): Max retries exceeded with url: /j
-3/30 Hillsborough TPO: fail 403 Client Error: Forbidden for url: https://planhillsborough.org/
-4/30 Community Planning Association of Southwest Idaho: fail The recorded website does not mention this organization
-5/30 National Laboratory of the Rockies (formerly NREL): fail 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/n
-6/30 Fermi National Accelerator Laboratory: fail 429 Client Error: Too Many Requests for url: https://fermilab.wd5.myworkdayjobs.com/wday/c
-DEBUG https://www.gvmc.org/employment-opportunities || Employment Opportunities Job Openings Executive Director About this role The Grand Valley Metropolitan Council (GVMC) in Grand Rapids, Michigan, is seeking an experienced, collaborative, and forward-thinking leader to serve as its next Executive Director. The next Executive Director will succeed the retiring director following 15 years of service a || Unified Planning Work Program (UPWP)>https://www.gvmc.org/upwp
-7/30 Grand Valley Metropolitan Council: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://flyavp.com/employment-opportunities/ || Join the Team | Employment Opportunities | FlyAVP Skip to content EMPLOYMENT OPPORTUNITIES: Posted: December 9, 2026 WE ARE HIRING! MAINTENANCE 2 The Wilkes-Barre/Scranton International Airport is accepting applications for Maintenance 2 position. The Maintenance 2 position will begin as a day shift position (8:00am-4:00pm) during the probationary/ || 
-8/30 Lackawanna/Luzerne MPO: ok 21
-9/30 New York Metropolitan Transportation Council: ok 13
-10/30 Trinity Metro: fail 429 Client Error: Too Many Requests for url: https://dart.wd1.myworkdayjobs.com/wday/cxs/d
+1/24 New Jersey Department of Transportation: fail The recorded website does not mention this organization
+DEBUG https://jobs.sok.ks.gov/ || Index Page Welcome to Weblogic Application Server™ Please click here to PeopleSoft logon page || 
+2/24 Kansas Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
+DEBUG https://www.mwcog.org/about-us/human-resources/ || Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Enter the characters seen in the image below: Download audio CAPTCHA Answer Incorrect CAPTCHA Submit Audio is currently una || 
+3/24 National Capital Region Transportation Planning Bo: fail Careers page opened, but its list of openings could not be recognised
+4/24 Oahu MPO: ok 8
+5/24 Northeast Ohio Areawide Coordinating Agency: fail 403 Client Error: Forbidden for url: https://www.noaca.org/
+6/24 Grand Valley Metropolitan Council: ok 4
+7/24 Metropolitan Transportation Authority: fail 403 Client Error: Forbidden for url: https://careers.mta.org/
+8/24 Virginia Department of Transportation: fail HTTPSConnectionPool(host='jobs.virginia.gov', port=443): Max retries exceeded with url: /j
+9/24 University of Texas at Arlington, Civil Engineerin: fail robots.txt asks robots not to read this page
 DEBUG https://memphismpo.org/initiatives/fundingopportunities || Funding Opportunities | Memphis MPO Skip to main content Skip to main content Funding Opportunities Memphis MPO Funding Opportunities Under the guidance of the Federal Highway Administration (FHWA) and Tennessee and Mississippi Departments of Transportation (TDOT and MDOT), the Memphis MPO is responsible for managing several federal transportation  || 2017 Transportation Planning Excellence Award>nd-recognition/2017-transportation-planning-excellence-award ; 2012 Transportation Planning Excellence Award>nd-recognition/2012-transportation-planning-excellence-award ; Unified Planning Work Program>ismpo.org/plans/mpo-work-program-upwp/current-upwp-2022-2023 ; Transit Planning »>://memphismpo.org/plans-studies/multi-modal/transit-planning ; Freight Planning »>ps://memphismpo.org/plans/multi-modal-plans/freight-planning ; Bicycle and Pedestrian Planning »>https://memphismpo.org/plans/multi-modal-plans/bike-ped-plan
-11/30 Hampton Roads Transportation Planning Organization: ok 1
-12/30 New Orleans Regional Transit Authority: ok 2
-13/30 Greater Cleveland Regional Transit Authority: ok 4
-14/30 University of Texas at Arlington, Civil Engineerin: fail robots.txt asks robots not to read this page
-15/30 Sarasota County Government: fail 403 Client Error: Forbidden for url: https://www.scgov.net/
+10/24 Fermi National Accelerator Laboratory: fail 429 Client Error: Too Many Requests for url: https://fermilab.wd5.myworkdayjobs.com/wday/c
+11/24 International Transport Forum: fail 403 Client Error: Forbidden for url: https://www.itf-oecd.org/
+12/24 WSP: fail 403 Client Error: Forbidden for url: https://www.wsp.com/en-us/careers
+13/24 Argonne National Laboratory: fail 429 Client Error: Too Many Requests for url: https://argonne.wd1.myworkdayjobs.com/wday/cx
+14/24 StreetLight Data: fail robots.txt asks robots not to read this page
+15/24 Tesla: fail 403 Client Error: Forbidden for url: https://www.tesla.com/careers/search
 DEBUG https://memphismpo.org/data/regional-profiles/regional-trends-employment || Regional Trends: Employment | Memphis MPO Skip to main content Skip to main content Regional Trends: Employment Regional Employment Trends The Memphis Urban Area MPO Regional Profile looks at employment because we all rely on different forms of transportation to go to job interviews, get to work, and participate in work-related training. Accessible || 2017 Transportation Planning Excellence Award>nd-recognition/2017-transportation-planning-excellence-award ; 2012 Transportation Planning Excellence Award>nd-recognition/2012-transportation-planning-excellence-award ; Unified Planning Work Program>ismpo.org/plans/mpo-work-program-upwp/current-upwp-2022-2023 ; Transit Planning »>://memphismpo.org/plans-studies/multi-modal/transit-planning ; Freight Planning »>ps://memphismpo.org/plans/multi-modal-plans/freight-planning ; Bicycle and Pedestrian Planning »>https://memphismpo.org/plans/multi-modal-plans/bike-ped-plan
-16/30 Memphis Urban Area MPO: fail Careers page opened, but its list of openings could not be recognised
-17/30 United Nations: fail HTTP 403
-18/30 Idaho Transportation Department: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-DEBUG https://itdp.org/careers/ || Careers - Institute for Transportation and Development Policy Careers Home About Us Careers Help Change Cities for the Better. For 36 years, ITDP’s progress on sustainable, equitable transport has been the result of the dedication, and creativity of our staff. From our headquarters in New York City, to our locally-run regional offices in Kenya, Bra || 
-19/30 Institute for Transportation and Development Polic: fail Careers page opened, but its list of openings could not be recognised
-20/30 Steer: fail 403 Client Error: Forbidden for url: https://www.steergroup.com/careers
+16/24 Memphis Urban Area MPO: fail Careers page opened, but its list of openings could not be recognised
+17/24 WGI: fail HTTPSConnectionPool(host='careers-wginc.icims.com', port=443): Max retries exceeded with u
 DEBUG https://www.washington.edu/jobs/ || You double you at the UW. Find a job that will change your life, and others’ lives too. At the University of Washington, you’ll discover a place where you can thrive, where all are welcome and where the focus is on the greater good. Staff jobs Discover how you can take your impact further with a career at the University of Washington. With over 100 || 
-21/30 Rivian: fail 403 Client Error: Forbidden for url: https://events.riviancareers.com/riviancareersinterim
-22/30 Bank of America: fail 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/gh
-23/30 Metropolitan Transportation Commission: ok 4
+18/24 San Diego Metropolitan Transit System: ok 5
+19/24 Bank of America: fail 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/gh
+20/24 Airbus Americas: fail 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/
 DEBUG https://www.washington.edu/jobs/before-applying/uw-recruiters-and-job-fairs/ || You can meet many of our recruiters through their LinkedIn accounts or at local recruiting events. Events Cardiovascular Interventional Radiology Technologist – UWMC-Montlake – Indeed Virtual Interviews UW Medical Center – Montlake Thursday, August 6, 2026 11:00 a.m. to 3:00 p.m. PDT RSVP for August 6 Cardiovascular Interventional Radiology Technol || 
-24/30 Campbell-Hill Aviation Group: fail No page with job openings found on the official website
-25/30 Boeing: fail 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs
-26/30 Metropolitan Washington Airports Authority: fail 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/m
+21/24 Itaú USA: ok 4
+22/24 Airlines Reporting Corporation (ARC): fail HTTPSConnectionPool(host='careers-arccorp.icims.com', port=443): Max retries exceeded with
 DEBUG https://www.washington.edu/jobs/benefits-for-student-employees/ || At the University of Washington there are a variety of employment opportunities open to students where you can expand your education and gain experience in a variety of fields while also getting compensated. Check out the benefits available to you as a student employee at the UW. Benefits for student employees Wellness and community 16 libraries, t || 
 DEBUG https://www.washington.edu/jobs/career-development/ || Looking for a job today yet also thinking about your long-term goals? Many University of Washington staff feel amazed to suddenly find themselves celebrating their 5, 10 or 20+ year work anniversaries at the UW. In fact, in 2025: 1,156 employees celebrated their 5-year UW anniversary 993 employees celebrated their 10-year UW anniversary 432 employe || 
 DEBUG https://www.washington.edu/jobs/healthcare-jobs/ || Make your impact go further with a career at UW Medicine. Washington’s only integrated healthcare system committed to improving the health of all individuals. Located in Seattle, UW Medicine includes award winning hospitals and state of the art facilities designed to meet the needs of our diverse community and provide care for everyone. Working at  || 
-27/30 University of Washington transportation programs: fail Careers page opened, but its list of openings could not be recognised
-28/30 Michigan Department of Transportation: fail The site was too slow to finish reading
-29/30 Kimley-Horn: fail The site was too slow to finish reading
-30/30 HERE Technologies: fail HTTPSConnectionPool(host='careers.here.com', port=443): Max retries exceeded with url: / (
-Trying again after a pause: 11
-30/30 Virginia Department of Transportation: fail HTTPSConnectionPool(host='jobs.virginia.gov', port=443): Max retries exceeded with url: /j
-30/30 National Laboratory of the Rockies (formerly NREL): fail 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/n
-30/30 Fermi National Accelerator Laboratory: fail 429 Client Error: Too Many Requests for url: https://fermilab.wd5.myworkdayjobs.com/wday/c
-30/30 Trinity Metro: fail 429 Client Error: Too Many Requests for url: https://dart.wd1.myworkdayjobs.com/wday/cxs/d
-30/30 Bank of America: fail 404 Client Error: Not Found for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/en-us/
-30/30 Metropolitan Washington Airports Authority: fail 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/m
-30/30 Boeing: fail 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs
-30/30 Idaho Transportation Department: ok 11
-30/30 Michigan Department of Transportation: fail The site was too slow to finish reading
-30/30 HERE Technologies: fail HTTPSConnectionPool(host='careers-here.icims.com', port=443): Max retries exceeded with ur
-30/30 Kimley-Horn: fail The site was too slow to finish reading
-{'shard': '1/8', 'read': 30}
-1/30 Thomas Jefferson National Accelerator Facility: fail 403 Client Error: Forbidden for url: https://www.jlab.org/careers
-2/30 Idaho National Laboratory: fail 403 Client Error: Forbidden for url: https://inl.gov/careers/
-3/30 Kern COG: ok 0
-4/30 Mississippi Department of Transportation: ok 7
-5/30 Ohio Department of Transportation: fail 404 Client Error: Not Found for url: https://www.transportation.ohio.gov/
-6/30 Charlotte Regional Transportation Planning Organiz: fail No page with job openings found on the official website
-DEBUG https://lancastercountyplanning.org/Jobs.aspx || Jobs • Lancaster County Planning Department, PA • CivicEngag This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your acce || 
-7/30 Lancaster County MPO: fail Careers page opened, but its list of openings could not be recognised
-8/30 Knoxville Regional Transportation Planning Organiz: fail No page with job openings found on the official website
-9/30 Puerto Rico Metropolitan Planning Organization: fail HTTPSConnectionPool(host='act.dtop.pr.gov', port=443): Max retries exceeded with url: / (C
-10/30 Volusia-Flagler TPO: fail HTTPSConnectionPool(host='www.vftpo.org', port=443): Max retries exceeded with url: / (Cau
-11/30 IndyGo: ok 8
-12/30 CapMetro: fail 429 Client Error: Too Many Requests for url: https://mtminc.wd1.myworkdayjobs.com/wday/cxs
-13/30 Indianapolis MPO: fail HTTPSConnectionPool(host='www.indympo.org', port=443): Max retries exceeded with url: / (C
-14/30 University of Texas at Austin Center for Transport: fail No page with job openings found on the official website
-15/30 Institute for Transportation, Iowa State: fail No page with job openings found on the official website
-16/30 OECD: fail 403 Client Error: Forbidden for url: https://www.oecd.org/
-17/30 East-West Gateway Council of Government: ok 7
-18/30 MITRE: ok 0
-19/30 Iowa Department of Transportation: fail 403 Client Error: Forbidden for url: https://iowadot.gov/
-20/30 City of Fremont: fail 403 Client Error: Forbidden for url: https://www.fremont.gov/
-DEBUG https://burnsmcd.jobs/ || IT Engineer Bengaluru, IND Senior Remediation Engineer - ENS Bengaluru, IND Associate Senior Quality Assurance Engineer - GFS Mumbai, IND Junior Assistant - Electrical (GFS - Consum&LifeSolu) - 2027 Batch Campus Recruitment Mumbai, IND Junior Assistant - Electrical (GFS - OSEP) - 2027 Batch Campus Recruitment Mumbai, IND Junior Assistant - Electric || Engineering Careers (1,312)>https://burnsmcd.jobs/career-area/engineering-careers/jobs/ ; Engineering (438)>https://burnsmcd.jobs/job-function/engineering/jobs/ ; Electrical Engineering (238)>ps://burnsmcd.jobs/job-function/electrical-engineering/jobs/ ; Intern (174)>https://burnsmcd.jobs/job-function/intern/jobs/ ; Transmission Planning ... (16)>b-titles/transmission-planning-project-manager-1898-co/jobs/ ; Transmission Planning ... (15)>bs/job-titles/transmission-planning-consultant-1898-co/jobs/
-21/30 NVIDIA: ok 5
-22/30 Citi: fail 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/c
-DEBUG https://www.burnsmcd.com/careers || Careers | Burns & McDonnell Protect Yourself From Recruitment Scams: This is an official Burns & McDonnell page. If you receive any job offer outside of our official process or that appears suspicious, it may be fraudulent. Check out our FAQs and report concerns here . Careers We’re hiring. Shape your future here. Search Jobs Passion Meets Opportun || Top 50 Employers in Woman Engineer>https://www.eop.com/awards-WE.php
-23/30 Caliper Corporation: fail Page.goto: Timeout 35000ms exceeded. Call log: - navigating to "https://www.caliper.com/jo
-DEBUG https://www.burnsmcd.com/careers/faqs?section=accordion-2 || FAQs | Careers Protect Yourself From Recruitment Scams: This is an official Burns & McDonnell page. If you receive any job offer outside of our official process or that appears suspicious, it may be fraudulent. Check out our FAQs and report concerns here . Careers FAQs Start your next chapter. We're hiring. Search Jobs Applying for Open Positions W || 
-24/30 Airbus Americas: fail 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/
-25/30 Regional Transportation Commission of Southern Nev: fail 403 Client Error: Forbidden for url: https://www.rtcsnv.com/
-DEBUG https://www.burnsmcd.com/careers/find-your-career || Find Your Career | Careers Protect Yourself From Recruitment Scams: This is an official Burns & McDonnell page. If you receive any job offer outside of our official process or that appears suspicious, it may be fraudulent. Check out our FAQs and report concerns here . Find Your Career Start your next chapter. We’re hiring. Search Jobs Find Your Car || Internships>ttps://www.burnsmcd.com/careers/find-your-career/internships
-26/30 Washington State Department of Transportation: fail The site was too slow to finish reading
-DEBUG https://blog.burnsmcd.com/strong-work-ethic-and-passion-driven-career-key-for-success || Strong Work Ethic and Passion-Driven Career Key for Success This website stores cookies on your computer. These cookies are used to collect information about how you interact with our website and allow us to remember you. We use this information in order to improve and customize your browsing experience and for analytics and metrics about our visit || Engineering>https://blog.burnsmcd.com/topic/engineering
-27/30 Burns & McDonnell: fail Careers page opened, but its list of openings could not be recognised
-28/30 Airlines Reporting Corporation (ARC): fail HTTPSConnectionPool(host='careers-arccorp.icims.com', port=443): Max retries exceeded with
-29/30 Greater Orlando Aviation Authority: fail HTTPSConnectionPool(host='orlandoairports.net', port=443): Max retries exceeded with url: 
-30/30 CDM Smith: fail HTTPSConnectionPool(host='careers.cdmsmith.com', port=443): Max retries exceeded with url:
-Trying again after a pause: 10
-30/30 CapMetro: fail 429 Client Error: Too Many Requests for url: https://mtminc.wd1.myworkdayjobs.com/wday/cxs
-30/30 Puerto Rico Metropolitan Planning Organization: fail HTTPSConnectionPool(host='act.dtop.pr.gov', port=443): Max retries exceeded with url: / (C
-30/30 Airbus Americas: fail 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/
-30/30 Citi: fail 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/c
-30/30 Volusia-Flagler TPO: fail HTTPSConnectionPool(host='www.vftpo.org', port=443): Max retries exceeded with url: / (Cau
-30/30 Airlines Reporting Corporation (ARC): fail HTTPSConnectionPool(host='careers-arccorp.icims.com', port=443): Max retries exceeded with
-30/30 Indianapolis MPO: fail HTTPSConnectionPool(host='www.indympo.org', port=443): Max retries exceeded with url: / (C
-30/30 Greater Orlando Aviation Authority: fail HTTPSConnectionPool(host='orlandoairports.net', port=443): Max retries exceeded with url: 
-30/30 Washington State Department of Transportation: fail The site was too slow to finish reading
-30/30 CDM Smith: fail The site was too slow to finish reading
-{'shard': '2/8', 'read': 30}
-1/30 Missouri Department of Transportation: ok 11
-2/30 Fresno Council of Governments: fail 403 Client Error: Forbidden for url: https://www.fresnocog.org/
-3/30 Sandia National Laboratories: fail 404 Client Error: Not Found for url: https://sandia.avature.net/talentcommunity/SearchJobs
-DEBUG https://jobs.sok.ks.gov/ || Index Page Welcome to Weblogic Application Server™ Please click here to PeopleSoft logon page || 
-4/30 Kansas Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
-5/30 Oklahoma Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://okgov.wd1.myworkdayjobs.com/wday/cxs/
-6/30 Akron Metropolitan Area Transportation Study: fail No page with job openings found on the official website
-DEBUG https://marc.org/about-marc/careers-marc/open-positions || Open Positions Current openings False || 
-7/30 Palm Beach TPA: ok 1
-8/30 North Central Texas COG: ok 7
-9/30 Metra: fail 403 Client Error: Forbidden for url: https://metra.com/careers
-10/30 Miami-Dade Department of Transportation and Public: fail 403 Client Error: Forbidden for url: https://www.miamidade.gov/global/humanresources/jobs/
-11/30 KCATA: ok 4
-DEBUG https://marc.org/about-marc/careers-marc || Careers at MARC Be part of our team MARC staff on Red Friday Help us make our region a better place to live, work and play by joining our team. We're looking for employees who enjoy working in a public service environment and value our core values of leadership, collaboration, impact, innovation, respect, integrity and belonging. Explore Open Posit || Careers and Internships>https://marc.org/about-marc/careers-marc/open-positions
-12/30 Rhode Island Public Transit Authority: fail 403 Client Error: Forbidden for url: https://www.ripta.com/
-13/30 Delaware Valley Regional Planning Commission: ok 10
-DEBUG https://marc.org/about-marc/careers-marc/benefits || Benefits Benefits Overview In addition to a competitive salary, the Mid-America Regional Council offers full-time employees a fringe benefits package that includes: Medical, dental and vision insurance plans Section 125 Cafeteria Plan Life insurance plans Health reimbursement accounts Medical and dependent care flex spending Employee assistance pro || Careers and Internships>https://marc.org/about-marc/careers-marc/open-positions
-DEBUG https://www.wampo.org/wampo-is-hiring || Work with WAMPO Employment Opportunities Requests for Proposals Employment Opportunities WAMPO is the federally required Metropolitan Planning Organization (MPO) for the Wichita metropolitan region. We provide the forum for elected officials to collaborate on transportation decisions. Members of the public play a vital role in guiding WAMPO's work  || Unified Planning Work Program>https://www.wampo.org/upwp ; Regional ITS Architecture>https://www.wampo.org/regional-its-architecture
-14/30 Wichita Area MPO: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://marc.org/about-marc/careers-marc/benefits#insurance || Benefits Benefits Overview In addition to a competitive salary, the Mid-America Regional Council offers full-time employees a fringe benefits package that includes: Medical, dental and vision insurance plans Section 125 Cafeteria Plan Life insurance plans Health reimbursement accounts Medical and dependent care flex spending Employee assistance pro || Careers and Internships>https://marc.org/about-marc/careers-marc/open-positions
-15/30 ITRE, NC State University: fail No page with job openings found on the official website
-16/30 International Transport Forum: fail 403 Client Error: Forbidden for url: https://www.itf-oecd.org/
-DEBUG https://marc.org/transportation/metropolitan-planning/transportation-public-input || Transportation Public Input Help shape the future of your regional transportation system Please share your feedback The Mid-America Regional Council serves as the metropolitan planning organization for nine counties in the Kansas City region. Many of our programs are funded with your tax dollars and may affect transportation in your community. Shar || Metropolitan Planning>https://marc.org/transportation/metropolitan-planning ; Transportation Planning Products>ation/metropolitan-planning/transportation-planning-products ; Careers and Internships>https://marc.org/about-marc/careers-marc/open-positions
-17/30 Mid-America Regional Council: fail Careers page opened, but its list of openings could not be recognised
-18/30 TYLin (T.Y. Lin International): fail 403 Client Error: Forbidden for url: https://www.tylin.com/careers
-19/30 Texas A&M Transportation Institute: fail 429 Client Error: Too Many Requests for url: https://tamus.wd1.myworkdayjobs.com/wday/cxs/
-20/30 Ebp US: fail 403 Client Error: Forbidden for url: https://www.ebp.global/us-en/careers
-21/30 Uber: fail 406 Client Error: Not Acceptable for url: https://www.uber.com/us/en/careers/list/?query=t
-DEBUG https://resapp.swri.org/ResApp/Job_Search.aspx || Job Search You can create a new profile or log-in if you already have a profile. ? Help Job Posting Search Enter search criteria below to search our job postings. STEP 1: Choose an Employment Status Salaried Hourly Internships Seeking individuals with a bachelor's, master's, or doctorate. Technical, professional, and management positions available. || 
-22/30 Bentley Systems: fail 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/
-23/30 Gulfstream Aerospace: fail 403 Client Error: Forbidden for url: https://www.gulfstream.com/en/careers/
-24/30 Cirium: fail 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/r
-DEBUG https://www.swri.org/careers || Careers | Southwest Research Institute Skip to main content Advanced science. Applied technology. Search Home Careers Image Image Image Image Image Previous Pause Next Careers Become an SwRI Problem Solver Our scientists and engineers develop premier solutions for clients in government and industry. People are drawn to Southwest Research Institute  || President's Message>https://www.swri.org/about-us/presidents-message ; Chemistry & Chemical Engineering>g/markets/chemistry-materials/chemistry-chemical-engineering ; Space Research & Technology>//www.swri.org/markets/earth-space/space-research-technology ; Fluids Engineering>//www.swri.org/markets/energy-environment/fluids-engineering ; Reliability Engineering Services>/manufacturing-construction/reliability-engineering-services
-DEBUG https://vemproitau.gupy.io/jobs/12204742?jobBoardSource=gupy_public_page || Programa Aprendiz - Vagas para todo o Brasil Copiar link Publicada em 20 de agosto de 2026 Inscrições abertas até 20 de agosto de 2030 Essa inscrição no Banco de Talentos é para que a empresa te considere em futuras oportunidades. Entenda mais Compartilhar vaga Ir para candidatura Descrição da vaga Programa Jovem Aprendiz: O nosso programa tem a mi || 
-DEBUG https://www.swri.org/careers/career-fairs || Career Fairs | Southwest Research Institute Skip to main content Advanced science. Applied technology. Search Home Careers Career Fairs Career Fairs Image Connecting with students pursuing innovation that benefits the world SwRI recruits at colleges and universities across the country to offer current students summer and year-round internships, as  || President's Message>https://www.swri.org/about-us/presidents-message ; Chemistry & Chemical Engineering>g/markets/chemistry-materials/chemistry-chemical-engineering ; Space Research & Technology>//www.swri.org/markets/earth-space/space-research-technology ; Fluids Engineering>//www.swri.org/markets/energy-environment/fluids-engineering ; Reliability Engineering Services>/manufacturing-construction/reliability-engineering-services
-DEBUG https://vemproitau.gupy.io/jobs/12713547?jobBoardSource=gupy_public_page || Analista de Crédito Imobiliário | Belo Horizonte - MG Copiar link Publicada em 28 de outubro de 2026 Inscrições abertas até 16 de fevereiro de 2027 Compartilhar vaga Local de trabalho: Belo Horizonte - MG Belo Horizonte - MG Tipo de vaga: Efetivo Efetivo Modelo de trabalho: Presencial Presencial Vaga também para PcD Vaga também para PcD Ir para can || 
-DEBUG https://vemproitau.gupy.io/jobs/12720080?jobBoardSource=gupy_public_page || 835686 - JOVEM APRENDIZ 4H - CARIACICA/ES Copiar link Publicada em 20 de outubro de 2026 Inscrições abertas até 11 de janeiro de 2027 Compartilhar vaga Local de trabalho: Cariacica - ES Cariacica - ES Tipo de vaga: Aprendiz Aprendiz Modelo de trabalho: Presencial Presencial Ir para candidatura Descrição da vaga O desenvolvimento é contínuo, com tre || 
-DEBUG https://vemproitau.gupy.io/jobs/12784542?jobBoardSource=gupy_public_page || ANALISTA DE ARQUITETURA DE TI SR - PRODUCT ENGINEERING HUB [ORCHESTRATION LAYER] Copiar link Publicada em 29 de outubro de 2026 Inscrições abertas até 31 de dezembro de 2026 Compartilhar vaga Local de trabalho: São Paulo - SP São Paulo - SP Tipo de vaga: Efetivo Efetivo Modelo de trabalho: Híbrido Híbrido Vaga também para PcD Vaga também para PcD I || 
-DEBUG https://vemproitau.gupy.io/jobs/12930352?jobBoardSource=gupy_public_page || Agente de Negócios Empresas Business - São Luis/MA Copiar link Publicada em 01 de dezembro de 2026 Inscrições abertas até 21 de fevereiro de 2027 Compartilhar vaga Local de trabalho: São Luís - MA São Luís - MA Tipo de vaga: Efetivo Efetivo Modelo de trabalho: Presencial Presencial Ir para candidatura Descrição da vaga Você fará parte de uma equipe || 
-25/30 Itaú USA: fail Careers page opened, but its list of openings could not be recognised
-26/30 Fairfax County: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-DEBUG https://www.swri.org/careers/careers-faqs || Careers FAQS | Southwest Research Institute Skip to main content Advanced science. Applied technology. Search Home Careers Careers FAQS Careers FAQS Thank you for your interest in Southwest Research Institute (SwRI). As a nonprofit leader in R&D, SwRI brings together scientists, engineers and other technical experts, along with skilled technicians  || President's Message>https://www.swri.org/about-us/presidents-message ; Chemistry & Chemical Engineering>g/markets/chemistry-materials/chemistry-chemical-engineering ; Space Research & Technology>//www.swri.org/markets/earth-space/space-research-technology ; Fluids Engineering>//www.swri.org/markets/energy-environment/fluids-engineering ; Reliability Engineering Services>/manufacturing-construction/reliability-engineering-services
-DEBUG https://www.swri.org/careers/hot-job-of-the-week || Hot Job of the Week | Southwest Research Institute Skip to main content Advanced science. Applied technology. Search Home Careers Hot Job of The Week Hot Job of the Week Salaried Positions RESEARCH ENGINEER - SR. RESEARCH ENGINEER Propulsion Systems Job Code: 18-01650 Who we are: The Liquid Propulsion Team performs R&D to solve challenges and advan || President's Message>https://www.swri.org/about-us/presidents-message ; Chemistry & Chemical Engineering>g/markets/chemistry-materials/chemistry-chemical-engineering ; Space Research & Technology>//www.swri.org/markets/earth-space/space-research-technology ; Fluids Engineering>//www.swri.org/markets/energy-environment/fluids-engineering ; Reliability Engineering Services>/manufacturing-construction/reliability-engineering-services
-27/30 Southwest Research Institute: fail Careers page opened, but its list of openings could not be recognised
-28/30 City of Gastonia: ok 42
-29/30 West Virginia Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-30/30 Alabama Department of Transportation: fail The site was too slow to finish reading
+23/24 University of Washington transportation programs: fail Careers page opened, but its list of openings could not be recognised
+24/24 ABQ RIDE: ok 64
 Trying again after a pause: 7
-30/30 Bentley Systems: fail 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/
-30/30 Oklahoma Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://okgov.wd1.myworkdayjobs.com/wday/cxs/
-30/30 Cirium: fail 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/r
-30/30 Texas A&M Transportation Institute: fail 429 Client Error: Too Many Requests for url: https://tamus.wd1.myworkdayjobs.com/wday/cxs/
-30/30 Alabama Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-30/30 Fairfax County: ok 48
-30/30 West Virginia Department of Transportation: fail The site was too slow to finish reading
-{'shard': '3/8', 'read': 30}
-1/30 Pacific Northwest National Laboratory: fail HTTP 403
-2/30 Stanislaus COG: fail The site asks for a human check or blocks robots
-DEBUG https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26140405 || Go to the main content section. Services Agencies Login State of Montana Careers Welcome. You are not signed in. | My Account Options My Job Cart | Sign In This service is set to disconnect automatically after {0} minutes of inactivity. Your session will end in {1} minutes. Click OK to reset the timer to {0} minutes. You have been signed out. This  || 
-3/30 North Florida Transportation Planning Organization: fail No page with job openings found on the official website
-4/30 Oregon Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://oregon.wd5.myworkdayjobs.com/wday/cxs
-DEBUG https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26140492 || Go to the main content section. Services Agencies Login State of Montana Careers Welcome. You are not signed in. | My Account Options My Job Cart | Sign In This service is set to disconnect automatically after {0} minutes of inactivity. Your session will end in {1} minutes. Click OK to reset the timer to {0} minutes. You have been signed out. This  || 
-5/30 Kentucky Transportation Cabinet: ok 20
-DEBUG https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26140753 || Go to the main content section. Services Agencies Login State of Montana Careers Welcome. You are not signed in. | My Account Options My Job Cart | Sign In This service is set to disconnect automatically after {0} minutes of inactivity. Your session will end in {1} minutes. Click OK to reset the timer to {0} minutes. You have been signed out. This  || 
-6/30 Northeast Ohio Areawide Coordinating Agency: fail 403 Client Error: Forbidden for url: https://www.noaca.org/
-DEBUG https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26141028 || Go to the main content section. Services Agencies Login State of Montana Careers Welcome. You are not signed in. | My Account Options My Job Cart | Sign In This service is set to disconnect automatically after {0} minutes of inactivity. Your session will end in {1} minutes. Click OK to reset the timer to {0} minutes. You have been signed out. This  || 
-7/30 Harrisburg Area Transportation Study: ok 4
-8/30 Houston-Galveston Area Council: fail 403 Client Error: Forbidden for url: https://www.h-gac.com/careers
-DEBUG https://mtstatejobs.taleo.net/careersection/200/jobdetail.ftl?job=26141373 || Job Description - District Survey Manager (26141373) Go to the main content section. Services Agencies Login State of Montana Careers Welcome. You are not signed in. | My Account Options My Job Cart | Sign In This service is set to disconnect automatically after {0} minutes of inactivity. Your session will end in {1} minutes. Click OK to reset the  || 
-9/30 Montana Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://www.kipda.org/about/careers/ || Positions open: Michelle P. Waiver Case Manager Health Insurance Kynector in Bullitt, Spencer, and Shelby Counties in Kentucky Occupational Therapist Listen to the content on this page Audio Player https://www.kipda.org/wp-content/uploads/speaker/post-42.mp3?cb=1788199637.mp3 00:00 00:00 00:06 Use Up/Down Arrow keys to increase or decrease volume. || Planning and Administrative Services>y-economic-development/planning-and-administrative-services/ ; Planning>ty-economic-development/regional-hazard-mitigation/planning/ ; Resiliency and Recovery Planning>community-economic-development/resiliency-recovery-planning/ ; Water Management and Infrastructure Planning>ic-development/water-management-and-infrastructure-planning/ ; Regional Planning Council>kipda.org/committees-and-councils/regional-planning-council/ ; KIPDA Municipal Clerks Association>/committees-and-councils/kipda-municipal-clerks-association/
-10/30 Louisville/Jefferson County KY-IN MPO: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://myjobs.adp.com/hartexternaljobs/cx?__tx_annotation=false&c=2174807&d=ExternalCareerSite&sor=adprm || HART External Site Sign in Employer Privacy Policy Search Location Location Distance 5 mi 10 mi 25 mi 50 mi 75 mi 100 mi 150 mi 250 mi Search Create Job Alert Recently Posted Jobs Create Job Alert Asset Management Analyst – Budgets & Grants TAMPA, Florida, United States 26-090 FINANCE Asset Management Analyst – Budgets & Grants Fixed Assets, Grants || 
-11/30 Metro Transit St. Louis (Bi-State Development): ok 22
-DEBUG https://www.gohart.org/Pages/about-hart-employment.aspx || HART Employment Turn on more accessible mode Turn off more accessible mode Skip to Main Content MAPS & SCHEDULES REAL-TIME ROUTE INFORMATION FARES SERVICES TRAVEL INFORMATION CUSTOMER SERVICE TRANSPARENCY ABOUT Sitemap • GOOGLE TRANSLATE Select Language Arabic Chinese (Simplified) Chinese (Traditional) Danish Dutch Filipino Finnish French German Gr || Trip Planner>https://www.gohart.org/Pages/maps-trip-planner.aspx ; Planning and Projects>https://www.gohart.org/Projects ; Planning Documents & KPIs>https://www.gohart.org/Pages/AboutUS-KPI.aspx
-12/30 Hillsborough Area Regional Transit: fail Careers page opened, but its list of openings could not be recognised
-13/30 Regional Transportation Commission of Southern Nev: fail 403 Client Error: Forbidden for url: https://www.rtcsnv.com/
-DEBUG https://secure.dc4.pageuppeople.com/apply/968/aw/applicationForm/default.asp || secure.dc4.pageuppeople.com Additional security check is required Why am I seeing this page? PageUp is protected and accelerated by Incapsula . Incapsula displays this page for you to verify that an actual human is the source of the traffic to this site, and not something malicious. What should I do? Just click the I'm not a robot checkbox to pass  || 
-14/30 Virginia Tech Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://www.ugpti.org/education/scholarships.php || Scholarship Opportunities Each year UGPTI awards the following scholarships to encourage students to pursue careers in transportation and to recognize outstanding academic achievement: Charles E. Herman Scholarship — recognizes academic achievement and promote the education of transportation students with a preference to women and minorities at NDS || Research>https://www.ugpti.org/research/
-15/30 Upper Great Plains Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
-16/30 RAND Corporation: fail 403 Client Error: Forbidden for url: https://www.rand.org/
-DEBUG https://www.iihs.org/about/careers || Careers The Insurance Institute for Highway Safety (IIHS) is an independent, nonprofit scientific and educational organization dedicated to reducing deaths, injuries and property damage from motor vehicle crashes through research and evaluation and through education of consumers, policymakers and safety professionals. The Highway Loss Data Institut || For research partners>https://www.iihs.org/about/for-research-partners
-17/30 Insurance Institute for Highway Safety: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://myjobs.adp.com/sandiegometro/cx || San Diego Metro External Sign in Employer Privacy Policy Thank you for hopping on board to explore exciting career opportunities with the San Diego Metropolitan Transit System (MTS)! As the largest provider of public transportation in San Diego County, MTS is committed to providing exceptional service to the people of the San Diego region. Being a  || 
-18/30 Alaska Department of Transportation & Public Facil: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-19/30 Dewberry: fail HTTPSConnectionPool(host='careers-dewberry.icims.com', port=443): Max retries exceeded wit
-DEBUG https://myjobs.adp.com/sandiegometro/cx?__tx_annotation=false&c=1169451&d=SDMTSExternal&sor=adprm || San Diego Metro External Sign in Employer Privacy Policy Thank you for hopping on board to explore exciting career opportunities with the San Diego Metropolitan Transit System (MTS)! As the largest provider of public transportation in San Diego County, MTS is committed to providing exceptional service to the people of the San Diego region. Being a  || 
-20/30 Ecolane: fail No page with job openings found on the official website
-21/30 Alta Planning + Design: fail HTTP 403
-22/30 Delta Air Lines: fail robots.txt asks robots not to read this page
-23/30 Honeywell Aerospace: fail Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.honeywell.com/en/si/search-res
-24/30 Chesterfield County: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-DEBUG https://online.adp.com/signin/v1/?APPID=ADPRECRUIT&productId=80e309c3-70bc-bae1-e053-3505430b5495-1&returnURL=https://recruiting.adp.com/recruitess/login.html&callingAppId=ADPRECRUIT&TARGET=-SM-HTTPS://recruiting.adp.com/srccar/nghome.guid?c%3D1169451%26d%3DSDMTSInternal || Information you share, send, or receive through the site is secure. For your security, please review the URL address of your ADP website. ADP Login Page Welcome to ADP Select this option to autofill your user ID when you visit this page using this web browser on this device. Clearing your cache or cookies will remove this value. Need help signing i || 
-DEBUG https://www.qualcomm.com/company/careers || QUALCOMM CAREERS Exceed your Potential Search open positions QUALCOMM CAREERS Exceed your potential. Search open positions Invent what the world runs on Qualcomm Careers Search open positions 40 YEARS OF INNOVATION Empower your career This is where limitless thinking becomes technology that transforms industries, enriches lives, and redefines what’ || Explore internships>ompany/careers/internships-and-early-in-career-opportunities ; Developer>https://www.qualcomm.com/developer
-25/30 Qualcomm: fail Careers page opened, but its list of openings could not be recognised
-26/30 Sabre: fail HTTPSConnectionPool(host='careers.sabre.com', port=443): Max retries exceeded with url: / 
-27/30 San Diego Metropolitan Transit System: fail The site was too slow to finish reading
-28/30 Wyoming Department of Transportation: fail The site was too slow to finish reading
-DEBUG https://bradescobank.com/en/careers/ || Join a multidisciplinary and diverse team JOBS INTERNSHIP Bradesco Bank offers a diverse environment, with a multicultural team of professionals representing 27 different nationalities and 50% of women in leadership positions. Be part of Bradesco Bank! To check out and apply for more open positions, visit our LinkedIn Bradesco Bank is an equal oppo || 
-DEBUG https://bradescobank.com/en/careers/transformation-office-team-lead/ || TRANSFORMATION OFFICE TEAM LEAD LOCATION : CORAL GABLES, FL Job Duties Lead organizational transformation by driving strategic initiatives, fostering collaboration, and ensuring successful delivery of change programs. Key responsibilities include: • Communicating/working closely with parent office • Translate strategy into actionable plans and over || 
-DEBUG https://bradescobank.com/en/careers/relantionship-officer/ || POSITION TITLE: RELATIONSHIP OFFICER LOCATION : CORAL GABLES, FL JOB DUTIES: Support Private Wealth Management Department- Brazil sales teams and Relationship Managers with client acquisition, front office support and account services for Bank and Investment accounts and may be responsible for all or some of the following tasks: Assist with new acc || 
-29/30 Bradesco Bank: fail Careers page opened, but its list of openings could not be recognised
-30/30 ABQ RIDE: fail The site was too slow to finish reading
-Trying again after a pause: 8
-30/30 Oregon Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://oregon.wd5.myworkdayjobs.com/wday/cxs
-30/30 Dewberry: fail HTTPSConnectionPool(host='careers-dewberry.icims.com', port=443): Max retries exceeded wit
-DEBUG https://www.sabre.com/jobs || Request unsuccessful. Incapsula incident ID: 1568001010190422289-346110128629487949 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your computer may have been infected by malware and therefore flagged by the Imperva network. I || 
-DEBUG https://www.sabre.com/careers || Request unsuccessful. Incapsula incident ID: 1568001010190422289-195174437998303559 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your computer may have been infected by malware and therefore flagged by the Imperva network. I || 
-30/30 Chesterfield County: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-DEBUG https://myjobs.adp.com/sandiegometro/cx || San Diego Metro External Sign in Employer Privacy Policy Thank you for hopping on board to explore exciting career opportunities with the San Diego Metropolitan Transit System (MTS)! As the largest provider of public transportation in San Diego County, MTS is committed to providing exceptional service to the people of the San Diego region. Being a  || 
-DEBUG https://www.sabre.com/employment || Request unsuccessful. Incapsula incident ID: 1568001010190422289-252833441939200329 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your computer may have been infected by malware and therefore flagged by the Imperva network. I || 
-30/30 Wyoming Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-DEBUG https://myjobs.adp.com/sandiegometro/cx?__tx_annotation=false&c=1169451&d=SDMTSExternal&sor=adprm || San Diego Metro External Sign in Employer Privacy Policy Thank you for hopping on board to explore exciting career opportunities with the San Diego Metropolitan Transit System (MTS)! As the largest provider of public transportation in San Diego County, MTS is committed to providing exceptional service to the people of the San Diego region. Being a  || 
-DEBUG https://www.sabre.com/about/careers || Request unsuccessful. Incapsula incident ID: 1568001010190422289-356478789567387982 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your computer may have been infected by malware and therefore flagged by the Imperva network. I || 
-30/30 Sabre: fail Careers page opened, but its list of openings could not be recognised
-30/30 Alaska Department of Transportation & Public Facil: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-DEBUG https://online.adp.com/signin/v1/?APPID=ADPRECRUIT&productId=80e309c3-70bc-bae1-e053-3505430b5495-1&returnURL=https://recruiting.adp.com/recruitess/login.html&callingAppId=ADPRECRUIT&TARGET=-SM-HTTPS://recruiting.adp.com/srccar/nghome.guid?c%3D1169451%26d%3DSDMTSInternal || Information you share, send, or receive through the site is secure. For your security, please review the URL address of your ADP website. ADP Login Page Welcome to ADP Select this option to autofill your user ID when you visit this page using this web browser on this device. Clearing your cache or cookies will remove this value. Need help signing i || 
-DEBUG https://www.sdmts.com/inside-mts/careers || Careers Thank you for hopping on board to explore exciting career opportunities with the San Diego Metropolitan Transit System (MTS)! As the largest provider of public transportation in San Diego County, MTS is committed to providing exceptional service to the people of the San Diego region. Being a large agency means that we have a wide variety of || Trip Planner>https://www.sdmts.com/getting-around/trip-planner ; Trip Planning>ps://www.sdmts.com/contact/mts-information-and-trip-planning ; App Developers>https://www.sdmts.com/business-center/app-developers ; Getting Around Maps & Schedules, Trip Planner, Departures & Real-Time, Alerts & Detours, Service Notices, Airport>https://www.sdmts.com/getting-around ; Business Center Advertising, Procurement, Developers, Real Estate, Permits, Records, Records, and Policies, For-Hire Vehicle Administration>https://www.sdmts.com/business-center ; Transit Security Officers (TSO)>w.sdmts.com/inside-mts/careers/transit-security-officers-tso
-30/30 San Diego Metropolitan Transit System: fail The site was too slow to finish reading
-30/30 ABQ RIDE: fail The site was too slow to finish reading
-{'shard': '4/8', 'read': 30}
-1/30 Nevada Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.dot.nv.gov/
-2/30 District Department of Transportation: fail Page.content: Unable to retrieve content because the page is navigating and changing the c
-3/30 Forward Pinellas: fail 403 Client Error: Forbidden for url: https://forwardpinellas.org/
-4/30 Rhode Island Department of Transportation: fail The NEOGOV board could not be read
-DEBUG https://calcareers.ca.gov/CalHrPublic/Jobs/NoDegreeRequired.aspx || No Degree Required Think you need a college degree to work for the State of California? Think again! There are plenty of state careers that don’t require a college degree. Find what works best for you and your skills. Top State Jobs that Don’t Require a College Degree Student job classifications Classification Job Spec Vacancies Activity Coordinato || 
-DEBUG https://calcareers.ca.gov/CalHRPublic/Landing/Jobs/Steps.aspx || 3 Steps To A State Job Step 1. Search There are two ways to search for a job. If you are new to working for the state, click the “Get a State Job” icon, where you can browse career fields and see the jobs available. Or you can search by keyword, job title, or state department. Use the advanced search to filter by location, work schedule, and salary || 
-DEBUG https://calcareers.ca.gov/CalHRPublic/Landing/Jobs/Steps.aspx#broadcastMessages || 3 Steps To A State Job Step 1. Search There are two ways to search for a job. If you are new to working for the state, click the “Get a State Job” icon, where you can browse career fields and see the jobs available. Or you can search by keyword, job title, or state department. Use the advanced search to filter by location, work schedule, and salary || 
-DEBUG https://lanl.jobs/ || Careers Home | Los Alamos National Laboratory Check Status of Application Job Alerts Talent Community Search About Benefits Northern New Mexico Application and Interview Tips Frequently Asked Questions Plutonium Missions About Benefits Northern New Mexico Application and Interview Tips Frequently Asked Questions Plutonium Missions Shift Work Career || Technicians>https://lanl.jobs/career-areas/technicians ; Students and Postdocs>https://lanl.jobs/students
-DEBUG https://calcareers.ca.gov/CalHRPublic/GeneralInfo/DisclosureSearch.aspx || Search for Eligible List Disclosure Search criteria Department Name: All Departments 22nd DAA/Del Mar Fairgrounds Administrative Law Office Agricultural Labor Relations Board Alcoholic Beverage Control Appeals Board Baldwin Hills Conservancy Behavioral Health Services Oversight and Accountability Commission (BHSOAC) Board of Equalization Board of G || 
-DEBUG https://www.norpc.org/work-with-us/employment-opportunities/ || Employment Opportunities We do not have any current employment opportunities. In compliance with 42 USC 2000, it is the stated policy of the Commission to provide equal employment opportunities for all persons, regardless of sex, gender identity, race, color, religion, sexual orientation, national origin, political affiliation, disability, marital  || Regional Planning Commission>https://www.norpc.org/about/commission-members/ ; Regional Planning>s://www.norpc.org/about/regional-planning/regional-planning/ ; MPO – Transportation Planning>https://www.norpc.org/transportation/ ; Metropolitan Transportation Planning – Journey to 2056>/transportation/projects/metropolitantransportationplanning/ ; Performance Based Planning and Programming Certification>.norpc.org/transportation/programs/performancebasedplanning/ ; Unified Planning Work Program>w.norpc.org/work-with-us/unified-planning-work-program-2021/
-5/30 California Department of Transportation (Caltrans): ok 10
-6/30 Capital Region COG: ok 2
-DEBUG https://www.sjtpo.org/2026/12/07/career-opportunity-special-projects-coordinator-part-time/ || Career Opportunity – Special Projects Coordinator | South Jersey Transportation Planning Organization (SJTPO) Career Opportunity – Special Projects Coordinator SJTPO is seeking an experienced planning and management professional to support agency-wide program oversight, organizational development, and transportation planning initiatives serving Atl || Planning>https://www.sjtpo.org/planning/ ; Long-Range Planning (RTP)>https://www.sjtpo.org/planning/rtp/ ; Safety Planning>https://www.sjtpo.org/safety/ ; Freight Planning>https://www.sjtpo.org/planning/freight-planning/
-DEBUG https://lanl.jobs/search-jobs || Search Jobs | Los Alamos National Laboratory Check Status of Application Job Alerts Talent Community About Benefits Northern New Mexico Application and Interview Tips Frequently Asked Questions Plutonium Missions About Benefits Northern New Mexico Application and Interview Tips Frequently Asked Questions Plutonium Missions Shift Work Career Areas C || Technicians>https://lanl.jobs/career-areas/technicians ; Students and Postdocs>https://lanl.jobs/students
-7/30 Miami Valley Regional Planning Commission: ok 12
-DEBUG https://www.spcregion.org/about/corporation-board-of-directors/employment/ || Careers SPC’s Current Job Openings None currently. Please check back. || 
-8/30 Southwestern Pennsylvania Commission: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://lanl.jobs/career-areas || Career Areas | Los Alamos National Laboratory Check Status of Application Job Alerts Talent Community Search About Benefits Northern New Mexico Application and Interview Tips Frequently Asked Questions Plutonium Missions About Benefits Northern New Mexico Application and Interview Tips Frequently Asked Questions Plutonium Missions Shift Work Career || Technicians>https://lanl.jobs/career-areas/technicians ; Students and Postdocs>https://lanl.jobs/students
-DEBUG https://www.norpc.org/work-with-us/ || Work With Us The Regional Planning Commission is committed to building partnerships that support sustainable, equitable, and forward-thinking regional development. Whether you’re a consultant interested in contract opportunities or a professional seeking a meaningful career in public service, we invite you to explore how you can contribute to our m || Regional Planning Commission>https://www.norpc.org/about/commission-members/ ; Regional Planning>s://www.norpc.org/about/regional-planning/regional-planning/ ; MPO – Transportation Planning>https://www.norpc.org/transportation/ ; Metropolitan Transportation Planning – Journey to 2056>/transportation/projects/metropolitantransportationplanning/ ; Performance Based Planning and Programming Certification>.norpc.org/transportation/programs/performancebasedplanning/ ; Unified Planning Work Program>w.norpc.org/work-with-us/unified-planning-work-program-2021/
-9/30 Regional Planning Commission: fail Careers page opened, but its list of openings could not be recognised
-10/30 Alamo Area MPO: ok 5
-11/30 Utah Transit Authority: fail 403 Client Error: Forbidden for url: https://careers.rideuta.com/
-/home/runner/work/us-transportation-careers/us-transportation-careers/pipeline/adapters.py:28: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  def text(h): return re.sub(r"\s+"," ",BeautifulSoup(html.unescape(h or ""),"html.parser").get_text(" ")).strip()
-/home/runner/work/us-transportation-careers/us-transportation-careers/pipeline/adapters_extra.py:233: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  for a in BeautifulSoup(h,"html.parser").find_all("a",href=True):
-DEBUG http://www.sjtpo.org/about/careers/ || Career Opportunities | South Jersey Transportation Planning Organization (SJTPO) Career Opportunities Opportunities to join the SJTPO team are posted as openings become available. Please continue to check this webpage for the most up-to-date information. Current Career Opportunities Special Projects Coordinator - Part-Time Starting Salary: Up to $7 || Planning>https://www.sjtpo.org/planning/ ; Transportation Planning>http://www.sjtpo.org/planning/ ; Long-Range Planning (RTP)>http://www.sjtpo.org/planning/rtp/ ; Safety Planning>http://www.sjtpo.org/safety/ ; Freight Planning>http://www.sjtpo.org/planning/freight-planning/
-12/30 Pinellas Suncoast Transit Authority: ok 2
-13/30 Reno-Sparks Indian Colony: ok 27
-14/30 University of Michigan Transportation Research Ins: fail 403 Client Error: Forbidden for url: https://www.umtri.umich.edu/
-15/30 Leonard Transportation Center (CSUSB): ok 6
-16/30 Los Alamos National Laboratory: ok 2
-17/30 WSP: fail 403 Client Error: Forbidden for url: https://www.wsp.com/en-us/careers
-DEBUG https://www.sjtpo.org/about/careers/ || Career Opportunities | South Jersey Transportation Planning Organization (SJTPO) Career Opportunities Opportunities to join the SJTPO team are posted as openings become available. Please continue to check this webpage for the most up-to-date information. Current Career Opportunities Special Projects Coordinator - Part-Time Starting Salary: Up to $7 || Planning>https://www.sjtpo.org/planning/ ; Long-Range Planning (RTP)>https://www.sjtpo.org/planning/rtp/ ; Safety Planning>https://www.sjtpo.org/safety/ ; Freight Planning>https://www.sjtpo.org/planning/freight-planning/
-18/30 South Jersey Transportation Planning Organization: fail Careers page opened, but its list of openings could not be recognised
-19/30 RS&H: ok 4
-DEBUG https://www.iteris.com/careers || Careers | Iteris, Inc. Careers ✕ Join the Iteris family We’re growing, we’re making a difference and we want YOU to help us pave the way to the future of mobility At Iteris, our success is built on the drive and entrepreneurial spirit of our diverse family of experts in their field. From day one, you will be given all the tools you need to take you || Transportation Planning>lutions/mobility-consulting-services/transportation-planning ; ITS Architecture, Design & Engineering>lity-consulting-services/its-architecture-design-engineering
-20/30 Iteris: fail Careers page opened, but its list of openings could not be recognised
-21/30 Orange County Transportation Authority: ok 3
-DEBUG https://careers.mobileye.com/jobs || Open Positions | Mobileye Careers Press Alt+1 for screen-reader mode, Alt+0 to cancel Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window Stay safe from recruitment fraud! The only way to apply for a position at Mobileye is via our jobs page. Mobileye will never ask an applicant to send any money or purchase any equipment. || 3D Perception/BEV/Occupancy, Prediction, Planning, and End-to-End Driving>neer-autonomous-driving/b33075e6-0624-4d39-9795-3a79ac4b899d ; 3D Perception/BEV/Occupancy, Prediction, Planning, and End-to-End Driving>lever.co/mobileye/b33075e6-0624-4d39-9795-3a79ac4b899d/apply ; Architect a Centralized Platform:>s://careers.mobileye.com/jobs/senior-backend-engineer/53.36C ; Architect a Centralized Platform:>m/jobs/mentee_robotics/6A.002/senior-backend-engineer/53.36C
-22/30 American Airlines: fail 403 Client Error: Forbidden for url: https://www.aa.com/
-23/30 RTX (Collins Aerospace): fail 403 Client Error: Forbidden for url: https://careers.rtx.com/global/en
-DEBUG https://careers.mobileye.com/jobs/3d-deep-learning-algorithm-developer/7aa00e13-3ae1-4dd7-a853-cb5b2a535c6a || 3D Deep Learning Algorithm Developer | Mobileye Careers Press Alt+1 for screen-reader mode, Alt+0 to cancel Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window Stay safe from recruitment fraud! The only way to apply for a position at Mobileye is via our jobs page. Mobileye will never ask an applicant to send any money or p || 
-DEBUG https://careers.mobileye.com/jobs/ai-algorithm-engineer-vision-localization-group/d85072cf-3d47-4c42-a760-2c691af6093b || AI Algorithm Engineer - Vision Localization Group | Mobileye Careers Press Alt+1 for screen-reader mode, Alt+0 to cancel Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window Stay safe from recruitment fraud! The only way to apply for a position at Mobileye is via our jobs page. Mobileye will never ask an applicant to send a || 
-DEBUG https://careers.mobileye.com/jobs/ai-engineer/37.47B || AI Engineer | Mobileye Careers Press Alt+1 for screen-reader mode, Alt+0 to cancel Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window Stay safe from recruitment fraud! The only way to apply for a position at Mobileye is via our jobs page. Mobileye will never ask an applicant to send any money or purchase any equipment. No || 
-24/30 Amadeus North America: fail 429 Client Error: Too Many Requests for url: https://amadeus.wd502.myworkdayjobs.com/wday/
-25/30 American Express: ok 1
-DEBUG https://careers.mobileye.com/jobs/ai-researcher/7E.956 || AI Researcher | Mobileye Careers Press Alt+1 for screen-reader mode, Alt+0 to cancel Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window Stay safe from recruitment fraud! The only way to apply for a position at Mobileye is via our jobs page. Mobileye will never ask an applicant to send any money or purchase any equipment.  || 
-26/30 Mobileye: fail Careers page opened, but its list of openings could not be recognised
+24/24 Virginia Department of Transportation: fail HTTPSConnectionPool(host='jobs.virginia.gov', port=443): Max retries exceeded with url: /j
+24/24 WGI: fail HTTPSConnectionPool(host='careers-wginc.icims.com', port=443): Max retries exceeded with u
+24/24 Airlines Reporting Corporation (ARC): fail HTTPSConnectionPool(host='careers-arccorp.icims.com', port=443): Max retries exceeded with
+24/24 Argonne National Laboratory: fail 429 Client Error: Too Many Requests for url: https://argonne.wd1.myworkdayjobs.com/wday/cx
+24/24 Airbus Americas: fail 429 Client Error: Too Many Requests for url: https://ag.wd3.myworkdayjobs.com/wday/cxs/ag/
+24/24 Bank of America: fail 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/gh
+24/24 Fermi National Accelerator Laboratory: fail 429 Client Error: Too Many Requests for url: https://fermilab.wd5.myworkdayjobs.com/wday/c
+{'shard': '0/8', 'read': 24}
+1/24 Thomas Jefferson National Accelerator Facility: fail 403 Client Error: Forbidden for url: https://www.jlab.org/careers
+DEBUG https://www.miamidadetpo.org/tpo/involvement-opportunities.page || Involvement Opportunities Get Involved TPO on the Go Community Involvement Involvement Opportunities The Miami-Dade TPO understands the importance of the general public's involvement in the transportation planning process. The below information, as well as the left tabbed sections are available to assist you in being fully engaged with us! Miami-Da || 
+2/24 Miami-Dade TPO: fail Careers page opened, but its list of openings could not be recognised
+3/24 Community Planning Association of Southwest Idaho: fail The recorded website does not mention this organization
+4/24 Ohio Department of Transportation: fail 404 Client Error: Not Found for url: https://www.transportation.ohio.gov/
+5/24 National Laboratory of the Rockies (formerly NREL): fail 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/n
+DEBUG https://marc.org/about-marc/careers-marc/open-positions || Open Positions Current openings False || 
+6/24 Knoxville Regional Transportation Planning Organiz: fail No page with job openings found on the official website
+7/24 Lake Erie West Regional Council: fail HTTPSConnectionPool(host='www.tmacog.org', port=443): Max retries exceeded with url: / (Ca
+DEBUG https://marc.org/about-marc/careers-marc || Careers at MARC Be part of our team MARC staff on Red Friday Help us make our region a better place to live, work and play by joining our team. We're looking for employees who enjoy working in a public service environment and value our core values of leadership, collaboration, impact, innovation, respect, integrity and belonging. Explore Open Posit || Careers and Internships>https://marc.org/about-marc/careers-marc/open-positions
+DEBUG https://marc.org/about-marc/careers-marc/benefits || Benefits Benefits Overview In addition to a competitive salary, the Mid-America Regional Council offers full-time employees a fringe benefits package that includes: Medical, dental and vision insurance plans Section 125 Cafeteria Plan Life insurance plans Health reimbursement accounts Medical and dependent care flex spending Employee assistance pro || Careers and Internships>https://marc.org/about-marc/careers-marc/open-positions
+8/24 NJ Transit: ok 6
+DEBUG https://marc.org/about-marc/careers-marc/benefits#insurance || Benefits Benefits Overview In addition to a competitive salary, the Mid-America Regional Council offers full-time employees a fringe benefits package that includes: Medical, dental and vision insurance plans Section 125 Cafeteria Plan Life insurance plans Health reimbursement accounts Medical and dependent care flex spending Employee assistance pro || Careers and Internships>https://marc.org/about-marc/careers-marc/open-positions
+9/24 University of Texas at Austin Center for Transport: fail No page with job openings found on the official website
+10/24 Institute for Transportation, Iowa State: fail No page with job openings found on the official website
+DEBUG https://marc.org/transportation/metropolitan-planning/transportation-public-input || Transportation Public Input Help shape the future of your regional transportation system Please share your feedback The Mid-America Regional Council serves as the metropolitan planning organization for nine counties in the Kansas City region. Many of our programs are funded with your tax dollars and may affect transportation in your community. Shar || Metropolitan Planning>https://marc.org/transportation/metropolitan-planning ; Transportation Planning Products>ation/metropolitan-planning/transportation-planning-products ; Careers and Internships>https://marc.org/about-marc/careers-marc/open-positions
+11/24 Mid-America Regional Council: fail Careers page opened, but its list of openings could not be recognised
+12/24 Jacobs: fail robots.txt asks robots not to read this page
+13/24 RAND Corporation: fail 403 Client Error: Forbidden for url: https://www.rand.org/
+DEBUG https://careers.kula.ai/swiftly || Careers at Swiftly | Build the Future of Transit B uild the future of transit, together We're a distributed team making public transportation work better for everyone. Open Positions Open Positions Find a role where your passion meets purpose All departments All locations Business Operations Paralegal United States Full time • Remote Apply Now Busi || 
+DEBUG https://careers.kula.ai/swiftly/59274-paralegal || Paralegal – Remote | Swiftly Careers Paralegal Work type: Full time · Department: Business Operations · Workplace: Remote United States Job details Application form Company Description Swiftly is on a mission to help cities move more efficiently. We are the leading transit data platform for agencies to share real-time passenger information, manage  || 
+DEBUG https://careers.kula.ai/swiftly/60070-accounting-associate-ar || Accounting Associate - AR Work type: Full time · Department: Business Operations · Workplace: Remote United States Job details Application form Company Description Swiftly is on a mission to help cities move more efficiently. We are the leading transit data platform for agencies to share real-time passenger information, manage day-to-day operations || 
+DEBUG https://careers.kula.ai/swiftly/60073-accounting-associate-ap || Accounting Associate - AP – Remote | Swiftly Careers Accounting Associate - AP Work type: Full time · Department: Business Operations · Workplace: Remote United States Job details Application form Company Description Swiftly is on a mission to help cities move more efficiently. We are the leading transit data platform for agencies to share real-tim || 
+14/24 Town of Chapel Hill: fail 403 Client Error: Forbidden for url: https://www.chapelhillnc.gov/
+DEBUG https://careers.kula.ai/swiftly/60121-finance-business-partner || Finance Business Partner Work type: Full time · Department: Business Operations · Workplace: Remote United States Job details Application form Company Description Swiftly is on a mission to help cities move more efficiently. We are the leading transit data platform for agencies to share real-time passenger information, manage day-to-day operations, || 
+15/24 Swiftly: fail Careers page opened, but its list of openings could not be recognised
+16/24 General Motors: fail 404 Client Error: Not Found for url: https://generalmotors.avature.net/en_US/TalentCommuni
+17/24 Gulfstream Aerospace: fail 403 Client Error: Forbidden for url: https://www.gulfstream.com/en/careers/
+18/24 Cirium: fail 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/r
+19/24 Citi: fail 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/c
+20/24 Bradesco Bank: ok 1
+21/24 King County Metro: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+22/24 Louisiana Department of Transportation and Develop: ok 149
+23/24 Mead & Hunt: fail HTTPSConnectionPool(host='careers.meadhunt.com', port=443): Max retries exceeded with url:
+24/24 Washington State Department of Transportation: fail The site was too slow to finish reading
+Trying again after a pause: 7
+24/24 Lake Erie West Regional Council: fail HTTPSConnectionPool(host='www.tmacog.org', port=443): Max retries exceeded with url: / (Ca
+24/24 National Laboratory of the Rockies (formerly NREL): fail 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/n
+24/24 Citi: fail 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/c
+24/24 Cirium: fail 429 Client Error: Too Many Requests for url: https://relx.wd3.myworkdayjobs.com/wday/cxs/r
+24/24 King County Metro: ok 103
+24/24 Mead & Hunt: fail The site was too slow to finish reading
+24/24 Washington State Department of Transportation: ok 150
+{'shard': '1/8', 'read': 24}
+1/24 Maine Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.maine.gov/mdot
+2/24 Hillsborough TPO: fail 403 Client Error: Forbidden for url: https://planhillsborough.org/
+3/24 Idaho National Laboratory: fail 403 Client Error: Forbidden for url: https://inl.gov/careers/
+4/24 Association of Central Oklahoma Governments: fail No page with job openings found on the official website
+5/24 Houston-Galveston Area Council: fail 403 Client Error: Forbidden for url: https://www.h-gac.com/careers
+6/24 Oklahoma Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://okgov.wd1.myworkdayjobs.com/wday/cxs/
+7/24 Indianapolis MPO: fail HTTPSConnectionPool(host='www.indympo.org', port=443): Max retries exceeded with url: / (C
+8/24 Alabama Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+9/24 Maryland Transit Administration: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+10/24 ITRE, NC State University: fail No page with job openings found on the official website
+11/24 Community Transit: fail HTTPSConnectionPool(host='careers-commtrans.icims.com', port=443): Max retries exceeded wi
+12/24 Texas A&M Transportation Institute: fail 429 Client Error: Too Many Requests for url: https://tamus.wd1.myworkdayjobs.com/wday/cxs/
+13/24 Sarasota County Government: fail 403 Client Error: Forbidden for url: https://www.scgov.net/
+14/24 Populus: fail No page with job openings found on the official website
+DEBUG https://www.dksassociates.com/careers.html || DKS – Careers Home About Services Innovation News Careers Contact DKS DNA Employee Ownership Leadership History Planning Modeling & Analysis Safety Community Engagement Development Services Electromobility Resilience Planning Traffic Design Transit TSMO Roadway Design Design-Build Tolling Creative Services Join Our Team Careers ​Join DKS and help l || Planning>https://www.dksassociates.com/planning.html ; Resilience Planning>https://www.dksassociates.com/resilienceplanning.html
+DEBUG https://www.dksassociates.com/joindks.html || DKS – Join Our Team Home About Services Innovation News Careers Contact DKS DNA Employee Ownership Leadership History Planning Modeling & Analysis Safety Community Engagement Development Services Electromobility Resilience Planning Traffic Design Transit TSMO Roadway Design Design-Build Tolling Creative Services Join Our Team JOIN OUR TEAM Your nex || Planning>https://www.dksassociates.com/planning.html ; Resilience Planning>https://www.dksassociates.com/resilienceplanning.html ; Senior Transportation Planning Project Manager>8dfe38bb&id=8a7887a19b137669019b954a7f6b000a&source=&lang=en ; Transportation Design Practice Leader/Senior Project Manager>8dfe38bb&id=8a7887ac9881bbc60198e325235b4078&source=&lang=en ; Roadway Design Engineering Associate>8dfe38bb&id=8a78859ea064211b01a08c880ea90a76&source=&lang=en ; Transportation Engineering Practice Leader & Office Director>8dfe38bb&id=8a78859e974d4cb0019788ea33606d53&source=&lang=en
+15/24 DKS Associates: fail Careers page opened, but its list of openings could not be recognised
+16/24 Delta Air Lines: fail robots.txt asks robots not to read this page
+17/24 Honeywell Aerospace: fail Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://careers.honeywell.com/en/si/search-res
+18/24 West Virginia Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+19/24 Rivian: fail 403 Client Error: Forbidden for url: https://events.riviancareers.com/riviancareersinterim
+20/24 Regional Transportation Commission of Southern Nev: fail 403 Client Error: Forbidden for url: https://www.rtcsnv.com/
 DEBUG https://avenue.inhire.app/vagas || Avenue EN PT [PT] PT [BR] ES About the company Jobs About the company Jobs English Português [PT] Português [BR] Español See the jobs About the company Somos uma empresa americana com alma brasileira. Criamos a Avenue para abrir caminhos para quem quer investir fora do país com segurança, agilidade e propósito. Desde 2018, estamos construindo — e l || 
-27/30 Avenue Securities: fail Careers page opened, but its list of openings could not be recognised
-28/30 Coconino County: ok 28
-29/30 Louisiana Department of Transportation and Develop: fail The site was too slow to finish reading
-30/30 RTI International: fail HTTPSConnectionPool(host='careers.rti.org', port=443): Max retries exceeded with url: / (C
-Trying again after a pause: 3
-30/30 Amadeus North America: fail The site asks for a human check or blocks robots
-30/30 Louisiana Department of Transportation and Develop: fail The site was too slow to finish reading
-30/30 RTI International: fail The site was too slow to finish reading
-{'shard': '5/8', 'read': 30}
-1/30 Maine Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.maine.gov/mdot
-2/30 New Hampshire Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.dot.nh.gov/
-3/30 Birmingham MPO: ok 8
-4/30 Brookhaven National Laboratory: fail 429 Client Error: Too Many Requests for url: https://bnl.wd1.myworkdayjobs.com/wday/cxs/bn
-5/30 Capital Regional Planning Commission: fail No page with job openings found on the official website
-DEBUG https://www.mympo.org/get-involved/careers || Careers We do not have any job openings at this time. Thank you for your interest in joining our team! || Planning for an Accessible Future>://www.mympo.org/resources/planning-for-an-accessible-future
-6/30 Sarasota/Manatee MPO: fail Careers page opened, but its list of openings could not be recognised
-7/30 State Planning Council: fail No page with job openings found on the official website
-8/30 Rio Grande Valley MPO: fail 403 Client Error: Forbidden for url: https://www.rgvmpo.org/
-DEBUG https://www.mrcog-nm.gov/Jobs.aspx?JobID=211&CommunityJobs=False&UniqueId=98 || Jobs • Facilities/ Maintenance Worker for the New Mexico Rai This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your acce || Transportation Planning>https://www.mrcog-nm.gov/149/Transportation ; Local Planning Assistance>https://www.mrcog-nm.gov/378/Land-Water
-9/30 Lake Erie West Regional Council: fail HTTPSConnectionPool(host='www.tmacog.org', port=443): Max retries exceeded with url: / (Ca
-10/30 Metropolitan Transportation Authority: fail 403 Client Error: Forbidden for url: https://careers.mta.org/
-11/30 Wilmington Area Planning Council: ok 2
-DEBUG https://www.mrcog-nm.gov/Jobs.aspx?JobID=213&CommunityJobs=False&UniqueId=98 || Jobs • Advertising Sales Specialist for the Rio Metro Region This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your acce || Transportation Planning>https://www.mrcog-nm.gov/149/Transportation ; Local Planning Assistance>https://www.mrcog-nm.gov/378/Land-Water
-12/30 Mid-Region COG: fail Careers page opened, but its list of openings could not be recognised
+21/24 Avenue Securities: fail Careers page opened, but its list of openings could not be recognised
+22/24 Sabre: fail HTTPSConnectionPool(host='careers.sabre.com', port=443): Max retries exceeded with url: / 
+23/24 HNTB: ok 38
+24/24 RTI International: fail The site was too slow to finish reading
+Trying again after a pause: 9
+24/24 Oklahoma Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://okgov.wd1.myworkdayjobs.com/wday/cxs/
+24/24 Indianapolis MPO: fail HTTPSConnectionPool(host='www.indympo.org', port=443): Max retries exceeded with url: / (C
+24/24 Texas A&M Transportation Institute: fail 429 Client Error: Too Many Requests for url: https://tamus.wd1.myworkdayjobs.com/wday/cxs/
+24/24 Alabama Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+24/24 Maryland Transit Administration: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+24/24 Community Transit: fail HTTPSConnectionPool(host='careers-commtrans.icims.com', port=443): Max retries exceeded wi
+DEBUG https://www.sabre.com/jobs || Request unsuccessful. Incapsula incident ID: 2102000900189460552-275911396472264336 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your computer may have been infected by malware and therefore flagged by the Imperva network. I || 
+DEBUG https://www.sabre.com/careers || Request unsuccessful. Incapsula incident ID: 2102000900189460552-136864918345750155 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your computer may have been infected by malware and therefore flagged by the Imperva network. I || 
+24/24 West Virginia Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+DEBUG https://www.sabre.com/employment || Request unsuccessful. Incapsula incident ID: 2102000900189460552-26846535035000453 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your computer may have been infected by malware and therefore flagged by the Imperva network. Im || 
+DEBUG https://www.sabre.com/about/careers || Request unsuccessful. Incapsula incident ID: 2102000900189460552-232133984530077326 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your computer may have been infected by malware and therefore flagged by the Imperva network. I || 
+24/24 Sabre: fail Careers page opened, but its list of openings could not be recognised
+24/24 RTI International: fail The site was too slow to finish reading
+{'shard': '2/8', 'read': 24}
+1/24 Massachusetts Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.mass.gov/orgs/massachusetts-department-of
+2/24 Oregon Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://oregon.wd5.myworkdayjobs.com/wday/cxs
+3/24 Sandia National Laboratories: ok 63
+4/24 Volusia-Flagler TPO: fail HTTPSConnectionPool(host='www.vftpo.org', port=443): Max retries exceeded with url: / (Cau
+5/24 Rio Grande Valley MPO: fail 403 Client Error: Forbidden for url: https://www.rgvmpo.org/
+6/24 Indian Nations COG: fail The recorded website does not mention this organization
+7/24 Utah Transit Authority: fail 403 Client Error: Forbidden for url: https://careers.rideuta.com/
+8/24 Dallas Area Rapid Transit: fail The hiring portal did not answer
+DEBUG https://www.sjtpo.org/2026/12/07/career-opportunity-special-projects-coordinator-part-time/ || Career Opportunity – Special Projects Coordinator | South Jersey Transportation Planning Organization (SJTPO) Career Opportunity – Special Projects Coordinator SJTPO is seeking an experienced planning and management professional to support agency-wide program oversight, organizational development, and transportation planning initiatives serving Atl || Planning>https://www.sjtpo.org/planning/ ; Long-Range Planning (RTP)>https://www.sjtpo.org/planning/rtp/ ; Safety Planning>https://www.sjtpo.org/safety/ ; Freight Planning>https://www.sjtpo.org/planning/freight-planning/
+9/24 South Jersey Transportation Planning Organization: ok 7
+DEBUG https://www.wampo.org/wampo-is-hiring || Work with WAMPO Employment Opportunities Requests for Proposals Employment Opportunities WAMPO is the federally required Metropolitan Planning Organization (MPO) for the Wichita metropolitan region. We provide the forum for elected officials to collaborate on transportation decisions. Members of the public play a vital role in guiding WAMPO's work  || Unified Planning Work Program>https://www.wampo.org/upwp ; Regional ITS Architecture>https://www.wampo.org/regional-its-architecture
+10/24 Wichita Area MPO: fail Careers page opened, but its list of openings could not be recognised
+DEBUG https://www.ugpti.org/education/scholarships.php || Scholarship Opportunities Each year UGPTI awards the following scholarships to encourage students to pursue careers in transportation and to recognize outstanding academic achievement: Charles E. Herman Scholarship — recognizes academic achievement and promote the education of transportation students with a preference to women and minorities at NDS || Research>https://www.ugpti.org/research/
+11/24 Upper Great Plains Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
+12/24 Mathematica: fail 403 Client Error: Forbidden for url: https://www.mathematica.org/career-opportunities
+13/24 Steer: fail 403 Client Error: Forbidden for url: https://www.steergroup.com/careers
+DEBUG https://secure.dc4.pageuppeople.com/apply/968/aw/applicationForm/default.asp || secure.dc4.pageuppeople.com Additional security check is required Why am I seeing this page? PageUp is protected and accelerated by Incapsula . Incapsula displays this page for you to verify that an actual human is the source of the traffic to this site, and not something malicious. What should I do? Just click the I'm not a robot checkbox to pass  || 
+14/24 Virginia Tech Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
+15/24 Uber: fail 406 Client Error: Not Acceptable for url: https://www.uber.com/us/en/careers/list/?query=t
+16/24 American Airlines: fail 403 Client Error: Forbidden for url: https://www.aa.com/
+17/24 RTX (Collins Aerospace): fail 403 Client Error: Forbidden for url: https://careers.rtx.com/global/en
+18/24 Stantec: ok 135
+19/24 Amadeus North America: fail 429 Client Error: Too Many Requests for url: https://amadeus.wd502.myworkdayjobs.com/wday/
+20/24 Safra National Bank of New York: fail HTTPSConnectionPool(host='www.safranational.com', port=443): Max retries exceeded with url
+21/24 City of Fremont: ok 18
+22/24 Wyoming Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+23/24 HERE Technologies: fail HTTPSConnectionPool(host='careers-here.icims.com', port=443): Max retries exceeded with ur
+24/24 Alaska Department of Transportation & Public Facil: fail The site was too slow to finish reading
+Trying again after a pause: 8
+24/24 Volusia-Flagler TPO: fail HTTPSConnectionPool(host='www.vftpo.org', port=443): Max retries exceeded with url: / (Cau
+24/24 Dallas Area Rapid Transit: fail The hiring portal did not answer
+24/24 Oregon Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://oregon.wd5.myworkdayjobs.com/wday/cxs
+24/24 Amadeus North America: fail The site asks for a human check or blocks robots
+24/24 Safra National Bank of New York: fail HTTPSConnectionPool(host='www.safranational.com', port=443): Max retries exceeded with url
+24/24 HERE Technologies: fail HTTPSConnectionPool(host='careers-here.icims.com', port=443): Max retries exceeded with ur
+24/24 Wyoming Department of Transportation: fail The site was too slow to finish reading
+24/24 Alaska Department of Transportation & Public Facil: fail The site was too slow to finish reading
+{'shard': '3/8', 'read': 24}
+1/24 North Florida Transportation Planning Organization: fail No page with job openings found on the official website
+2/24 Rhode Island Department of Transportation: fail The NEOGOV board could not be read
+3/24 Pacific Northwest National Laboratory: fail HTTP 403
+4/24 District Department of Transportation: fail Page.content: Unable to retrieve content because the page is navigating and changing the c
+5/24 Richmond Area MPO: ok 1
+6/24 Trinity Metro: fail 429 Client Error: Too Many Requests for url: https://dart.wd1.myworkdayjobs.com/wday/cxs/d
+DEBUG https://lancastercountyplanning.org/Jobs.aspx || Jobs • Lancaster County Planning Department, PA • CivicEngag This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your acce || 
+7/24 Lancaster County MPO: fail Careers page opened, but its list of openings could not be recognised
+DEBUG https://www.kipda.org/about/careers/ || Positions open: Michelle P. Waiver Case Manager Health Insurance Kynector in Bullitt, Spencer, and Shelby Counties in Kentucky Occupational Therapist Listen to the content on this page Audio Player https://www.kipda.org/wp-content/uploads/speaker/post-42.mp3?cb=1788199637.mp3 00:00 00:00 00:06 Use Up/Down Arrow keys to increase or decrease volume. || Planning and Administrative Services>y-economic-development/planning-and-administrative-services/ ; Planning>ty-economic-development/regional-hazard-mitigation/planning/ ; Resiliency and Recovery Planning>community-economic-development/resiliency-recovery-planning/ ; Water Management and Infrastructure Planning>ic-development/water-management-and-infrastructure-planning/ ; Regional Planning Council>kipda.org/committees-and-councils/regional-planning-council/ ; KIPDA Municipal Clerks Association>/committees-and-councils/kipda-municipal-clerks-association/
+8/24 Louisville/Jefferson County KY-IN MPO: fail Careers page opened, but its list of openings could not be recognised
+9/24 University of Michigan Transportation Research Ins: fail 403 Client Error: Forbidden for url: https://www.umtri.umich.edu/
+10/24 Rutgers CAIT: fail 403 Client Error: Forbidden for url: https://cait.rutgers.edu/
+11/24 Mid-Region COG: ok 4
 DEBUG https://www.rideprt.org/careers/maintenance-positions/ || Maintenance Positions Build your future From the garage to the street, Pittsburgh Regional Transit’s maintenance team keeps our buses and facilities running safely and reliably. Put your skills to work, solve real-world challenges, and help thousands of people get where they need to go every day. Whether you're an experienced mechanic or ready to g || 
 DEBUG https://www.rideprt.org/careers/administrative-positions/ || Administrative Positions Make an impact behind the scenes Great transit takes more than buses and operators. It takes talented people working across departments like human resources, finance, communications, technology, planning, and customer service. At Pittsburgh Regional Transit, your skills help keep our region moving and connect people to the  || 
-13/30 UC Davis Institute of Transportation Studies: fail HTTP 403
 DEBUG https://www.rideprt.org/careers/operator-positions/ || Operator Positions Get the best seat in town Take the wheel and make a difference in your community. As a Pittsburgh Regional Transit operator, you’ll connect people to the places they need to go, deliver great customer service, and help keep Pittsburgh moving. Apply Now About the Position Safely drive a bus on regular routes or special services wh || 
-DEBUG https://www.rideprt.org/careers/ || Careers Your future moves here Every day, Pittsburgh Regional Transit connects people to jobs, education, health care, and opportunity. It takes people with different skills and experiences to make that happen. Find your place on our team and help keep our region moving. View current openings Find your place at PRT Operator Positions Our bus and ra || 
-DEBUG https://www.transportation.institute.ufl.edu/2025/10/22/how-uf-cultivated-a-passion-that-continues-to-drive-seckin-ozkuls-career/ || By Ines Aviles-Spadoni, M.S., M.A., Research/Communications Coordinator, UFTI Seckin Ozkul, Ph.D., assistant professor and director, Supply Chain Innovation Lab, University of South Florida Sometimes, a single class in college can spark a career built on innovation, inspirational leadership, and real-world impact. For Seckin Ozkul, Ph.D., P.E., ass || The gator engineering experience>https://www.transportation.institute.ufl.edu/ ; UF College of Engineering>https://www.eng.ufl.edu/ ; Research>https://www.transportation.institute.ufl.edu/research/ ; Annual Research-to-Practice Transit Symposium>ws-and-events/annual-research-to-practice-transit-symposium/ ; The gator engineering experience>ds/sites/203/2025/10/seckin-at-supply-chain-management-1.jpg ; The gator engineering experience>ent/uploads/sites/203/2025/10/seckin-pharma-master-class.jpg
-14/30 University of Florida Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
-15/30 Rutgers CAIT: fail 403 Client Error: Forbidden for url: https://cait.rutgers.edu/
-16/30 Mathematica: fail 403 Client Error: Forbidden for url: https://www.mathematica.org/career-opportunities
-17/30 Jacobs: fail robots.txt asks robots not to read this page
-18/30 South Carolina Department of Transportation: fail No page with job openings found on the official website
-DEBUG https://careers.rideprt.org/ || Pittsburgh Regional Transit Careers × Current Job Openings Assistant Director - Bus Maintenance Training (Repost) Pittsburgh Regional Transit is seeking a Assistant Director – Bus Maintenance Training to develop, coordinate, and implement employee training and qualification programs for the maintenance of buses and bus maintenance equipment for Por || Web Developer Resources>https://www.rideprt.org/business-center/developer-resources/
-19/30 Pittsburgh Regional Transit: fail Careers page opened, but its list of openings could not be recognised
-20/30 Tesla: fail 403 Client Error: Forbidden for url: https://www.tesla.com/careers/search
-21/30 WGI: fail HTTPSConnectionPool(host='careers-wginc.icims.com', port=443): Max retries exceeded with u
-22/30 StreetLight Data: fail robots.txt asks robots not to read this page
-23/30 Alaska Airlines: fail HTTPSConnectionPool(host='employee-alaskaair.icims.com', port=443): Max retries exceeded w
-24/30 J.D. Power: fail 403 Client Error: Forbidden for url: https://www.jdpower.com/business/careers
-25/30 Joby Aviation: fail HTTPSConnectionPool(host='careers-jobyaviation.icims.com', port=443): Max retries exceeded
-26/30 Mastercard: fail 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday
-27/30 Safra National Bank of New York: fail HTTPSConnectionPool(host='www.safranational.com', port=443): Max retries exceeded with url
-28/30 Spotsylvania County: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-29/30 King County Metro: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-30/30 Colorado Department of Transportation: fail www.governmentjobs.com stopped answering this machine; it will be tried again in the next 
-Trying again after a pause: 10
-30/30 Brookhaven National Laboratory: fail 429 Client Error: Too Many Requests for url: https://bnl.wd1.myworkdayjobs.com/wday/cxs/bn
-30/30 WGI: fail HTTPSConnectionPool(host='careers-wginc.icims.com', port=443): Max retries exceeded with u
-30/30 Lake Erie West Regional Council: fail HTTPSConnectionPool(host='www.tmacog.org', port=443): Max retries exceeded with url: / (Ca
-30/30 Mastercard: fail 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday
-30/30 Alaska Airlines: fail HTTPSConnectionPool(host='employee-alaskaair.icims.com', port=443): Max retries exceeded w
-30/30 Joby Aviation: fail HTTPSConnectionPool(host='careers-jobyaviation.icims.com', port=443): Max retries exceeded
-30/30 Safra National Bank of New York: fail HTTPSConnectionPool(host='www.safranational.com', port=443): Max retries exceeded with url
-30/30 King County Metro: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
-30/30 Spotsylvania County: ok 43
-30/30 Colorado Department of Transportation: fail The site was too slow to finish reading
-{'shard': '6/8', 'read': 30}
-1/30 Maricopa Association of Governments: fail 403 Client Error: Forbidden for url: https://azmag.gov/Jobs-RFPs-RFQs/Jobs-at-MAG
-2/30 New Jersey Department of Transportation: fail The recorded website does not mention this organization
-3/30 Space Coast Transportation Planning Organization: fail 403 Client Error: Forbidden for url: https://www.spacecoasttpo.com/
-4/30 Baltimore Regional Transportation Board: fail 403 Client Error: Forbidden for url: https://www.baltometro.org/
-5/30 Georgia Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://georgia.wd5.myworkdayjobs.com/wday/cx
-DEBUG https://www.mwcog.org/about-us/human-resources/ || Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Enter the characters seen in the image below: Download audio CAPTCHA Answer Incorrect CAPTCHA Submit Audio is currently una || 
-6/30 National Capital Region Transportation Planning Bo: fail Careers page opened, but its list of openings could not be recognised
-7/30 Greenville-Pickens Area Transportation Study: fail No page with job openings found on the official website
-8/30 Ames National Laboratory: fail 429 Client Error: Too Many Requests for url: https://isu.wd1.myworkdayjobs.com/wday/cxs/is
-9/30 Association of Central Oklahoma Governments: fail No page with job openings found on the official website
-DEBUG https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=admin&mode=location || Search Jobs - TxDOT Careers Find Job title, skill, keyword Near Location Location My Location Postal Code City, state, country Filter Results Jobs 4 Job search results 4 Events 0 Filters Jobs 4 Job search results 4 Events 0 Locations 0 United States ( 4 ) TX, United States ( 4 ) Austin, TX, United States ( 1 ) Channing, TX, United States ( 1 ) Swee || 
-DEBUG https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=engineer&mode=location || Search Jobs - TxDOT Careers Find Job title, skill, keyword Near Location Location My Location Postal Code City, state, country Filter Results Jobs 85 Job search results 85 Events 1 Filters Jobs 85 Job search results 85 Events 1 Locations 0 United States ( 85 ) TX, United States ( 85 ) Mesquite, TX, United States ( 4 ) Bryan, TX, United States ( 4 ) || 
-DEBUG https://smtcmpo.org/about-us/employment/ || Employment || Planning Process>https://smtcmpo.org/about-us/planning-process/ ; Unified Planning Work Program>https://smtcmpo.org/about-us/planning-process/upwp/ ; Planning Studies>https://smtcmpo.org/all-publications/planning-studies/ ; Bike/Ped Planning>https://smtcmpo.org/publications/bike-ped-planning/ ; General Planning>https://smtcmpo.org/publications/general-planning/ ; Comprehensive Planning>https://smtcmpo.org/publications/comprehensive-planning/
-10/30 Syracuse Metropolitan Transportation Council: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://planrva.org/home/about-the-commission/employment-opportunities/ || Employment Opportunities | Plan RVA Skip to Main Content Skip to content MENU MENU About the Region About the Commission History Governance Structure Agendas, Minutes and Presentations Members Commission Executive Committee Audit, Facilities and Finance Committee Public Outreach and Engagement Committee Contact Us Staff Directory Work With Us Contr || Regional Planning and GIS Analyst>https://oci.jamishcm.us/ords/f?p=60880245:8000::::::
-11/30 Richmond Area MPO: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=finance&mode=location || Search Jobs - TxDOT Careers Find Job title, skill, keyword Near Location Location My Location Postal Code City, state, country Filter Results Jobs 7 Job search results 7 Events 0 Filters Jobs 7 Job search results 7 Events 0 Locations 0 United States ( 7 ) TX, United States ( 7 ) Austin, TX, United States ( 1 ) Austin, TX, United States ( 1 ) Bryan, || 
-DEBUG https://www.txdot.gov/about/careers.html || Careers Build your career at TxDOT Explore opportunities to grow your skills, serve Texans, and help keep communities connected. Search jobs Benefits Students Military Jobs Featured recruiting View opportunities Engineering opportunities Finance opportunities Maintenance opportunities Administration opportunities Student internships Work hard. Play || Directories, maps, and Geographic Information Systems (GIS)>://www.txdot.gov/discover/aviation-directories-and-maps.html ; Statewide planning map>https://www.txdot.gov/data-maps/statewide-planning-map.html ; Engineering, architectural, and surveying consultants>https://www.txdot.gov/business/peps.html ; Transportation planning>https://www.txdot.gov/projects/planning.html ; Research projects>https://www.txdot.gov/projects/research-projects.html ; Engineering opportunities>Experience/en/sites/CX_1/jobs?keyword=engineer&mode=location
-DEBUG https://www.txdot.gov/about/newsroom/stories/txdots-new-career-site-and-recruiting-system-is-officially-live.html || TxDOT launches new career site for job seekers Dec. 18, 2026 By Staff A new career site will help streamline the application process for the next generation of employees. The Texas Department of Transportation (TxDOT) launched a new recruiting site designed to support a modern job search. This new system offers an intuitive, streamlined application || Directories, maps, and Geographic Information Systems (GIS)>://www.txdot.gov/discover/aviation-directories-and-maps.html ; Statewide planning map>https://www.txdot.gov/data-maps/statewide-planning-map.html ; Engineering, architectural, and surveying consultants>https://www.txdot.gov/business/peps.html ; Transportation planning>https://www.txdot.gov/projects/planning.html ; Research projects>https://www.txdot.gov/projects/research-projects.html
-12/30 Texas Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
-13/30 UCLA Institute of Transportation Studies: fail No page with job openings found on the official website
-DEBUG https://www.njtransit.com/careers || NJ TRANSIT Careers Our team of 12,000+ employees pride themselves on serving the transportation needs of the New Jersey, New York, and Philadelphia region every day. Search All Jobs Join an Info Session Explore Team Transit From our operations staff and frontline personnel to the numerous corporate departments that keep the wheels turning, the peop || TRIP PLANNER Plan your travel with our transit tool.>https://www.njtransit.com/trip-planner-to ; Planning>https://planning-njt-njtransit.hub.arcgis.com/ ; Transit Friendly Planning>https://transit-friendly-planning-njtransit.hub.arcgis.com/ ; Developer Tools>https://developer.njtransit.com/registration/login ; Find an Internship for You>https://www.njtransit.com/internship
-14/30 Charlotte Area Transit System: fail 403 Client Error: Forbidden for url: https://www.charlottenc.gov/CATS
-15/30 International Finance Corporation: ok 8
-DEBUG https://www.mmi.mit.edu/jobs || Mobility Initiative Guest Area Please enter the password below. Go || 
-16/30 Community Transit: fail HTTPSConnectionPool(host='careers-commtrans.icims.com', port=443): Max retries exceeded wi
-DEBUG https://www.njtransit.com/corporate-careers || Corporate Careers Corporate professionals at NJ TRANSIT provide the framework and leadership that guide our roads and rails to excellence. They’re part of what strengthens NJ TRANSIT’s mission to meet the travel needs of our customers by providing safe, reliable, and affordable public transportation that connects communities to work, school, and re || TRIP PLANNER Plan your travel with our transit tool.>https://www.njtransit.com/trip-planner-to ; Planning>https://planning-njt-njtransit.hub.arcgis.com/ ; Transit Friendly Planning>https://transit-friendly-planning-njtransit.hub.arcgis.com/ ; Developer Tools>https://developer.njtransit.com/registration/login
 DEBUG https://careers.norc.org/jobs/search || Kiosk mode Careers at NORC Skip to jobs search results Search by job title, location, department, category, etc. Search Jobs near me -Categories- Categories Statistics and Data Science Accounting Call Center Field Field Interviewer Field Manager General Public Health -Cities- Locations Albuquerque, NM Ankeny, IA Antigo, WI Appleton, WI Arnaudville, || 
-DEBUG https://www.mmi.mit.edu/careers || Quick Links: Undergraduate Graduate Admissions Courses Activities Careers Career Opportunities MIT’s transportation students go on to positions in industry, government, and academia (see list below)—most with help from on-campus recruiting, career fairs, and MIT’s career services offices. The Institute provides students with personalized counseling || Senior Fellows>https://www.mmi.mit.edu/seniorfellows ; RESEARCH>https://www.mmi.mit.edu/research
-17/30 HNTB: fail 429 Client Error: Too Many Requests for url: https://hntb.wd5.myworkdayjobs.com/wday/cxs/h
+DEBUG https://www.rideprt.org/careers/ || Careers Your future moves here Every day, Pittsburgh Regional Transit connects people to jobs, education, health care, and opportunity. It takes people with different skills and experiences to make that happen. Find your place on our team and help keep our region moving. View current openings Find your place at PRT Operator Positions Our bus and ra || 
+12/24 Pittsburgh Regional Transit: ok 5
 DEBUG https://careers.norc.org/jobs/search#jobs_search_results_e8cb5a10c1b1ab00833f0bb242820dc8 || Kiosk mode Careers at NORC Skip to jobs search results Search by job title, location, department, category, etc. Search Jobs near me -Categories- Categories Statistics and Data Science Accounting Call Center Field Field Interviewer Field Manager General Public Health -Cities- Locations Albuquerque, NM Ankeny, IA Antigo, WI Appleton, WI Arnaudville, || 
 DEBUG https://careers.norc.org/jobs/field-data-collector-berkeley-ca-california-united-states-e4698dab-eb8a-4ed6-a5fe-49d65cda297e || Kiosk mode Careers at NORC Field Data Collector 504422 Berkeley, CA, California, United States Field Field Interviewer Intermittent Video Player is loading. Play Video Play Skip Backward Skip Forward Mute Current Time 0:00 / Duration 2:56 Loaded : 0.00% 0:00 Stream Type LIVE Seek to live, currently behind live LIVE Remaining Time - 2:56 1x Playback || 
-DEBUG https://www.njtransit.com/railroad-careers || Railroad Careers Outstanding Careers with the Railroad A career with NJ TRANSIT Rail Operations is an opportunity to be part of a team dedicated to delivering safe, reliable transportation and creating an exceptional travel experience across the region. We empower our employees with top-tier training, avenues for career advancement, and a world-cla || TRIP PLANNER Plan your travel with our transit tool.>https://www.njtransit.com/trip-planner-to ; Planning>https://planning-njt-njtransit.hub.arcgis.com/ ; Transit Friendly Planning>https://transit-friendly-planning-njtransit.hub.arcgis.com/ ; Developer Tools>https://developer.njtransit.com/registration/login ; Assistant Conductor Training Program>cet=ORGANIZATIONS&selectedOrganizationsFacet=300000012854014
 DEBUG https://careers.norc.org/jobs/field-data-collector-camden-nj-new-jersey-united-states-3e782cc8-6261-4d88-a5b2-20aaaa6f634b || Kiosk mode Careers at NORC Field Data Collector 504426 Camden, NJ, New Jersey, United States Field Field Interviewer Intermittent Video Player is loading. Play Video Play Skip Backward Skip Forward Mute Current Time 0:00 / Duration 2:56 Loaded : 0.00% 0:00 Stream Type LIVE Seek to live, currently behind live LIVE Remaining Time - 2:56 1x Playback R || 
-DEBUG https://www.mmi.mit.edu/about/careers || About ABOUT Our Mission The MIT Mobility Initiative (MMI) is a global platform to accelerate a safe, clean and inclusive mobility system through research, education, entrepreneurship and engagement ​ The MMI is structured around 4 Pillars: Research Catalyze cross-disciplinary research that provides insight to strategic challenges for industry and s || Senior Fellows>https://www.mmi.mit.edu/seniorfellows ; RESEARCH>https://www.mmi.mit.edu/research
-18/30 MIT mobility and transit research: fail Careers page opened, but its list of openings could not be recognised
 DEBUG https://careers.norc.org/jobs/field-data-collector-cherry-hill-nj-new-jersey-united-states-3eca0bb0-c296-4b30-9805-7074f702731b || Kiosk mode Careers at NORC Field Data Collector 504427 Cherry Hill, NJ, New Jersey, United States Field Field Interviewer Intermittent Video Player is loading. Play Video Play Skip Backward Skip Forward Mute Current Time 0:00 / Duration 2:56 Loaded : 0.00% 0:00 Stream Type LIVE Seek to live, currently behind live LIVE Remaining Time - 2:56 1x Playb || 
-19/30 NORC at the University of Chicago: fail Careers page opened, but its list of openings could not be recognised
-20/30 Maryland Department of Transportation: ok 80
-21/30 General Motors: fail 404 Client Error: Not Found for url: https://generalmotors.avature.net/en_US/TalentCommuni
-22/30 Allegiant Air: fail 403 Client Error: Forbidden for url: https://www.allegiantair.com/careers
-23/30 Landrum & Brown: fail 403 Client Error: Forbidden for url: https://www.landrumbrown.com/careers/
-DEBUG https://careers.kula.ai/swiftly || Careers at Swiftly | Build the Future of Transit B uild the future of transit, together We're a distributed team making public transportation work better for everyone. Open Positions Open Positions Find a role where your passion meets purpose All departments All locations Business Operations Paralegal United States Full time • Remote Apply Now Busi || 
-24/30 S&P Global Ratings: fail 403 Client Error: Forbidden for url: https://www.spglobal.com/
-DEBUG https://careers.kula.ai/swiftly/59274-paralegal || Paralegal – Remote | Swiftly Careers Paralegal Work type: Full time · Department: Business Operations · Workplace: Remote United States Job details Application form Company Description Swiftly is on a mission to help cities move more efficiently. We are the leading transit data platform for agencies to share real-time passenger information, manage  || 
-DEBUG https://www.njtransit.com/surface-transit-careers || Surface Transit Careers NJ TRANSIT’s Surface Transit division encompasses all aspects of Bus, Light Rail, Access Link paratransit, and Private Carrier Affairs for the nation’s third largest transit agency, providing service delivery for over 500,000 daily trips on more than 2,400 revenue vehicles. There are a variety of career opportunities within  || TRIP PLANNER Plan your travel with our transit tool.>https://www.njtransit.com/trip-planner-to ; Planning>https://planning-njt-njtransit.hub.arcgis.com/ ; Transit Friendly Planning>https://transit-friendly-planning-njtransit.hub.arcgis.com/ ; Developer Tools>https://developer.njtransit.com/registration/login ; Bus Operator>mode=job-location&selectedOrganizationsFacet=300000012854001 ; Bus Garage Foreman II>selectedOrganizationsFacet=300000012854001%3B300000012854027
-25/30 NJ Transit: fail Careers page opened, but its list of openings could not be recognised
-DEBUG https://careers.kula.ai/swiftly/60070-accounting-associate-ar || Accounting Associate - AR – Remote | Swiftly Careers Accounting Associate - AR Work type: Full time · Department: Business Operations · Workplace: Remote United States Job details Application form Company Description Swiftly is on a mission to help cities move more efficiently. We are the leading transit data platform for agencies to share real-tim || 
-DEBUG https://careers.kula.ai/swiftly/60073-accounting-associate-ap || Accounting Associate - AP – Remote | Swiftly Careers Accounting Associate - AP Work type: Full time · Department: Business Operations · Workplace: Remote United States Job details Application form Company Description Swiftly is on a mission to help cities move more efficiently. We are the leading transit data platform for agencies to share real-tim || 
-26/30 Airlines for America: fail HTTPSConnectionPool(host='employee-alaskaair.icims.com', port=443): Max retries exceeded w
-27/30 Remitly: fail 429 Client Error: Too Many Requests for url: https://remitly.wd5.myworkdayjobs.com/wday/cx
-DEBUG https://careers.kula.ai/swiftly/60121-finance-business-partner || Finance Business Partner – Remote | Swiftly Careers Finance Business Partner Work type: Full time · Department: Business Operations · Workplace: Remote United States Job details Application form Company Description Swiftly is on a mission to help cities move more efficiently. We are the leading transit data platform for agencies to share real-time  || 
-28/30 Swiftly: fail Careers page opened, but its list of openings could not be recognised
-29/30 City and County of Honolulu: fail The site was too slow to finish reading
-30/30 Mead & Hunt: fail HTTPSConnectionPool(host='careers.meadhunt.com', port=443): Max retries exceeded with url:
-Trying again after a pause: 8
-30/30 Community Transit: fail HTTPSConnectionPool(host='careers-commtrans.icims.com', port=443): Max retries exceeded wi
-30/30 Georgia Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://georgia.wd5.myworkdayjobs.com/wday/cx
-30/30 Ames National Laboratory: fail 429 Client Error: Too Many Requests for url: https://isu.wd1.myworkdayjobs.com/wday/cxs/is
-30/30 HNTB: fail 429 Client Error: Too Many Requests for url: https://hntb.wd5.myworkdayjobs.com/wday/cxs/h
-30/30 Airlines for America: fail HTTPSConnectionPool(host='employee-alaskaair.icims.com', port=443): Max retries exceeded w
-30/30 Remitly: fail 429 Client Error: Too Many Requests for url: https://remitly.wd5.myworkdayjobs.com/wday/cx
-30/30 City and County of Honolulu: ok 78
-30/30 Mead & Hunt: fail HTTPSConnectionPool(host='careers.meadhunt.com', port=443): Max retries exceeded with url:
-{'shard': '7/8', 'read': 30}
-{'last_run': '2026-12-30T17:29:06Z', 'checked': 51, 'failed': 190, 'new': 9, 'closed': 0, 'minutes': 5.2, 'last_full_run': '2026-12-30T16:53:41Z'}
+13/24 NORC at the University of Chicago: fail Careers page opened, but its list of openings could not be recognised
+DEBUG https://www.caliper.com/jobs.htm || Caliper Employment Opportunities This website uses cookies to ensure you get the best experience on our website. Learn more Got it! Mapping, GIS, & Transportation Software Solutions 617-527-4700 sales@caliper.com Caliper Employment Opportunities Now is the time to join Caliper . If you thrive on being challenged and using your expertise to imagine, || TransCAD Planning Software>https://www.caliper.com/transcad/default.htm ; TransModeler Simulation Software>https://www.caliper.com/transmodeler/default.htm ; TransModeler SE Analysis Software>liper.com/transmodeler/transmodeler-se-analysis-software.htm ; Buy TransModeler SE>iper.com/store/product-category/traffic-simulation-software/
+14/24 Caliper Corporation: fail Careers page opened, but its list of openings could not be recognised
+15/24 Michigan Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+DEBUG https://www.qualcomm.com/company/careers || QUALCOMM CAREERS Exceed your Potential Search open positions QUALCOMM CAREERS Exceed your potential. Search open positions Invent what the world runs on Qualcomm Careers Search open positions 40 YEARS OF INNOVATION Empower your career This is where limitless thinking becomes technology that transforms industries, enriches lives, and redefines what’ || Explore internships>ompany/careers/internships-and-early-in-career-opportunities ; Developer>https://www.qualcomm.com/developer
+16/24 Qualcomm: fail Careers page opened, but its list of openings could not be recognised
+17/24 Alaska Airlines: fail HTTPSConnectionPool(host='employee-alaskaair.icims.com', port=443): Max retries exceeded w
+18/24 J.D. Power: fail 403 Client Error: Forbidden for url: https://www.jdpower.com/business/careers
+19/24 Joby Aviation: fail HTTPSConnectionPool(host='careers-jobyaviation.icims.com', port=443): Max retries exceeded
+20/24 Chesterfield County: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+21/24 Remitly: fail 429 Client Error: Too Many Requests for url: https://remitly.wd5.myworkdayjobs.com/wday/cx
+22/24 Kimley-Horn: fail The site was too slow to finish reading
+23/24 Colorado Department of Transportation: fail The site was too slow to finish reading
+24/24 CDM Smith: fail The site was too slow to finish reading
+Trying again after a pause: 9
+24/24 Trinity Metro: fail 429 Client Error: Too Many Requests for url: https://dart.wd1.myworkdayjobs.com/wday/cxs/d
+24/24 Alaska Airlines: fail HTTPSConnectionPool(host='employee-alaskaair.icims.com', port=443): Max retries exceeded w
+24/24 Joby Aviation: fail HTTPSConnectionPool(host='careers-jobyaviation.icims.com', port=443): Max retries exceeded
+24/24 Remitly: fail 429 Client Error: Too Many Requests for url: https://remitly.wd5.myworkdayjobs.com/wday/cx
+24/24 Chesterfield County: ok 54
+24/24 Colorado Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+24/24 Kimley-Horn: ok 8
+24/24 Michigan Department of Transportation: fail The site was too slow to finish reading
+24/24 CDM Smith: fail The site was too slow to finish reading
+{'shard': '4/8', 'read': 24}
+1/24 Forward Pinellas: fail 403 Client Error: Forbidden for url: https://forwardpinellas.org/
+2/24 Maricopa Association of Governments: fail 403 Client Error: Forbidden for url: https://azmag.gov/Jobs-RFPs-RFQs/Jobs-at-MAG
+3/24 Regional Planning Commission: ok 2
+4/24 Brookhaven National Laboratory: fail 429 Client Error: Too Many Requests for url: https://bnl.wd1.myworkdayjobs.com/wday/cxs/bn
+5/24 Montana Department of Transportation: ok 4
+6/24 Southwestern Pennsylvania Commission: ok 0
+DEBUG https://smtcmpo.org/about-us/employment/ || Employment || Planning Process>https://smtcmpo.org/about-us/planning-process/ ; Unified Planning Work Program>https://smtcmpo.org/about-us/planning-process/upwp/ ; Planning Studies>https://smtcmpo.org/all-publications/planning-studies/ ; Bike/Ped Planning>https://smtcmpo.org/publications/bike-ped-planning/ ; General Planning>https://smtcmpo.org/publications/general-planning/ ; Comprehensive Planning>https://smtcmpo.org/publications/comprehensive-planning/
+7/24 Syracuse Metropolitan Transportation Council: fail Careers page opened, but its list of openings could not be recognised
+8/24 CapMetro: fail 429 Client Error: Too Many Requests for url: https://mtminc.wd1.myworkdayjobs.com/wday/cxs
+DEBUG https://tjpdc.org/apply/ || Employment Opportunities LATEST JOB POSTINGS No results Regional Planner III The TJPDC is seeking an experienced planner with specialized knowledge/experience in transportation, multi-modal, and land use planning. Under supervision and direction of the Director of Transportation, the Planner III is expected to develop and manage short and long-rang || 
+9/24 Charlottesville-Albemarle MPO: fail Careers page opened, but its list of openings could not be recognised
+10/24 Asian Development Bank: fail 403 Client Error: Forbidden for url: https://www.adb.org/
+11/24 Georgia Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://georgia.wd5.myworkdayjobs.com/wday/cx
+12/24 Institute for Transportation and Development Polic: ok 1
+13/24 Ebp US: fail 403 Client Error: Forbidden for url: https://www.ebp.global/us-en/careers
+14/24 UC Davis Institute of Transportation Studies: fail HTTP 403
+DEBUG https://www.transportation.institute.ufl.edu/2025/10/22/how-uf-cultivated-a-passion-that-continues-to-drive-seckin-ozkuls-career/ || By Ines Aviles-Spadoni, M.S., M.A., Research/Communications Coordinator, UFTI Seckin Ozkul, Ph.D., assistant professor and director, Supply Chain Innovation Lab, University of South Florida Sometimes, a single class in college can spark a career built on innovation, inspirational leadership, and real-world impact. For Seckin Ozkul, Ph.D., P.E., ass || The gator engineering experience>https://www.transportation.institute.ufl.edu/ ; UF College of Engineering>https://www.eng.ufl.edu/ ; Research>https://www.transportation.institute.ufl.edu/research/ ; Annual Research-to-Practice Transit Symposium>ws-and-events/annual-research-to-practice-transit-symposium/ ; The gator engineering experience>ds/sites/203/2025/10/seckin-at-supply-chain-management-1.jpg ; The gator engineering experience>ent/uploads/sites/203/2025/10/seckin-pharma-master-class.jpg
+15/24 University of Florida Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
+16/24 Allegiant Air: fail 403 Client Error: Forbidden for url: https://www.allegiantair.com/careers
+17/24 Landrum & Brown: fail 403 Client Error: Forbidden for url: https://www.landrumbrown.com/careers/
+18/24 Bentley Systems: fail 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/
+19/24 Mercado Libre (US): fail HTTP 403
+20/24 Mastercard: fail 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday
+21/24 Airlines for America: fail HTTPSConnectionPool(host='employee-alaskaair.icims.com', port=443): Max retries exceeded w
+22/24 Burns & McDonnell: ok 64
+23/24 Charlotte Area Transit System: fail 403 Client Error: Forbidden for url: https://www.charlottenc.gov/CATS
+24/24 South Carolina Department of Transportation: ok 150
+Trying again after a pause: 6
+24/24 Airlines for America: fail HTTPSConnectionPool(host='employee-alaskaair.icims.com', port=443): Max retries exceeded w
+24/24 Georgia Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://georgia.wd5.myworkdayjobs.com/wday/cx
+24/24 Bentley Systems: fail 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/
+24/24 CapMetro: fail 429 Client Error: Too Many Requests for url: https://mtminc.wd1.myworkdayjobs.com/wday/cxs
+24/24 Mastercard: fail 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday
+24/24 Brookhaven National Laboratory: fail 429 Client Error: Too Many Requests for url: https://bnl.wd1.myworkdayjobs.com/wday/cxs/bn
+{'shard': '5/8', 'read': 24}
+1/23 Nevada Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.dot.nv.gov/
+2/23 Capital Regional Planning Commission: fail No page with job openings found on the official website
+3/23 Sarasota/Manatee MPO: ok 1
+4/23 Fresno Council of Governments: ok 4
+5/23 State Planning Council: fail No page with job openings found on the official website
+6/23 Charlotte Regional Transportation Planning Organiz: fail No page with job openings found on the official website
+7/23 Miami-Dade Department of Transportation and Public: fail 403 Client Error: Forbidden for url: https://www.miamidade.gov/global/humanresources/jobs/
+8/23 Ames National Laboratory: fail 429 Client Error: Too Many Requests for url: https://isu.wd1.myworkdayjobs.com/wday/cxs/is
+9/23 UCLA Institute of Transportation Studies: fail The recorded website does not mention this organization
+DEBUG https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=admin&mode=location || Search Jobs - TxDOT Careers Find Job title, skill, keyword Near Location Location My Location Postal Code City, state, country Filter Results Jobs 4 Job search results 4 Events 0 Filters Jobs 4 Job search results 4 Events 0 Locations 0 United States ( 4 ) TX, United States ( 4 ) Austin, TX, United States ( 1 ) Channing, TX, United States ( 1 ) Swee || 
+10/23 United Nations: fail HTTP 403
+11/23 Puerto Rico Metropolitan Planning Organization: fail HTTPSConnectionPool(host='act.dtop.pr.gov', port=443): Max retries exceeded with url: / (C
+12/23 TYLin (T.Y. Lin International): fail 403 Client Error: Forbidden for url: https://www.tylin.com/careers
+13/23 Texas Department of Transportation: ok 1
+DEBUG https://resapp.swri.org/ResApp/Job_Search.aspx || Job Search You can create a new profile or log-in if you already have a profile. ? Help Job Posting Search Enter search criteria below to search our job postings. STEP 1: Choose an Employment Status Salaried Hourly Internships Seeking individuals with a bachelor's, master's, or doctorate. Technical, professional, and management positions available. || 
+14/23 Ecolane: fail No page with job openings found on the official website
+15/23 S&P Global Ratings: fail 403 Client Error: Forbidden for url: https://www.spglobal.com/
+16/23 Breeze Airways: fail 403 Client Error: Forbidden for url: https://www.flybreeze.com/careers
+DEBUG https://www.intervistas.com/careers/ || Careers We exist to facilitate human connection and strengthen global networks. See what it’s like to be part of our dynamic, purpose-driven team Overview InterVISTAS was started to help transform and guide our industry towards a more sustainable and prosperous future. At the core of our identity lies a passion for our work, a deep sense of purpose || 
+17/23 Alta Planning + Design: fail HTTP 403
+DEBUG https://www.mmi.mit.edu/jobs || Mobility Initiative Guest Area Please enter the password below. Go || 
+DEBUG https://www.swri.org/careers || Careers | Southwest Research Institute Skip to main content Advanced science. Applied technology. Search Home Careers Image Image Image Image Image Previous Pause Next Careers Become an SwRI Problem Solver Our scientists and engineers develop premier solutions for clients in government and industry. People are drawn to Southwest Research Institute  || President's Message>https://www.swri.org/about-us/presidents-message ; Chemistry & Chemical Engineering>g/markets/chemistry-materials/chemistry-chemical-engineering ; Space Research & Technology>//www.swri.org/markets/earth-space/space-research-technology ; Fluids Engineering>//www.swri.org/markets/energy-environment/fluids-engineering ; Reliability Engineering Services>/manufacturing-construction/reliability-engineering-services
+DEBUG https://www.intervistas.com/services/economics-finance/ || Service Area Economics & Finance Overview InterVISTAS provides a comprehensive range of economics and finance services, producing strategic intelligence on major trends and issues within the aviation, transportation, and tourism industries. We have a number of specialists in economics, statistics, business administration, finance, planning, account || Press Release George Hohlacov joins InterVISTAS Consulting as Senior Vice President February 27, 2024>lacov-joins-intervistas-consulting-as-senior-vice-president/
+18/23 InterVISTAS: fail Careers page opened, but its list of openings could not be recognised
+19/23 Metropolitan Washington Airports Authority: fail 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/m
+DEBUG https://www.swri.org/careers/career-fairs || Career Fairs | Southwest Research Institute Skip to main content Advanced science. Applied technology. Search Home Careers Career Fairs Career Fairs Image Connecting with students pursuing innovation that benefits the world SwRI recruits at colleges and universities across the country to offer current students summer and year-round internships, as  || President's Message>https://www.swri.org/about-us/presidents-message ; Chemistry & Chemical Engineering>g/markets/chemistry-materials/chemistry-chemical-engineering ; Space Research & Technology>//www.swri.org/markets/earth-space/space-research-technology ; Fluids Engineering>//www.swri.org/markets/energy-environment/fluids-engineering ; Reliability Engineering Services>/manufacturing-construction/reliability-engineering-services
+20/23 Southwest Research Institute: ok 10
+DEBUG https://www.mmi.mit.edu/careers || Quick Links: Undergraduate Graduate Admissions Courses Activities Careers Career Opportunities MIT’s transportation students go on to positions in industry, government, and academia (see list below)—most with help from on-campus recruiting, career fairs, and MIT’s career services offices. The Institute provides students with personalized counseling || Senior Fellows>https://www.mmi.mit.edu/seniorfellows ; RESEARCH>https://www.mmi.mit.edu/research
+21/23 Hawaii Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+22/23 Regional Transportation Commission of Southern Nev: fail 403 Client Error: Forbidden for url: https://www.rtcsnv.com/
+DEBUG https://www.mmi.mit.edu/about/careers || About ABOUT Our Mission The MIT Mobility Initiative (MMI) is a global platform to accelerate a safe, clean and inclusive mobility system through research, education, entrepreneurship and engagement ​ The MMI is structured around 4 Pillars: Research Catalyze cross-disciplinary research that provides insight to strategic challenges for industry and s || Senior Fellows>https://www.mmi.mit.edu/seniorfellows ; RESEARCH>https://www.mmi.mit.edu/research
+23/23 MIT mobility and transit research: fail Careers page opened, but its list of openings could not be recognised
+Trying again after a pause: 4
+23/23 Metropolitan Washington Airports Authority: fail 429 Client Error: Too Many Requests for url: https://mwaa.wd1.myworkdayjobs.com/wday/cxs/m
+23/23 Puerto Rico Metropolitan Planning Organization: fail HTTPSConnectionPool(host='act.dtop.pr.gov', port=443): Max retries exceeded with url: / (C
+23/23 Ames National Laboratory: fail 429 Client Error: Too Many Requests for url: https://isu.wd1.myworkdayjobs.com/wday/cxs/is
+23/23 Hawaii Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+{'shard': '6/8', 'read': 23}
+1/23 New Hampshire Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.dot.nh.gov/
+2/23 Baltimore Regional Transportation Board: fail 403 Client Error: Forbidden for url: https://www.baltometro.org/
+3/23 Space Coast Transportation Planning Organization: fail 403 Client Error: Forbidden for url: https://www.spacecoasttpo.com/
+4/23 Princeton Plasma Physics Laboratory: fail 403 Client Error: Forbidden for url: https://www.pppl.gov/careers
+5/23 Metra: fail 403 Client Error: Forbidden for url: https://metra.com/careers
+6/23 Akron Metropolitan Area Transportation Study: fail No page with job openings found on the official website
+7/23 Rhode Island Public Transit Authority: fail 403 Client Error: Forbidden for url: https://www.ripta.com/
+8/23 Stanislaus COG: fail The site asks for a human check or blocks robots
+9/23 Portland State TREC: fail No page with job openings found on the official website
+10/23 OECD: fail 403 Client Error: Forbidden for url: https://www.oecd.org/
+11/23 Arizona State University (civil engineering, trans: fail 429 Client Error: Too Many Requests for url: https://asu.wd1.myworkdayjobs.com/wday/cxs/as
+12/23 Utah Department of Transportation: fail The NEOGOV board could not be read
+13/23 Hillsborough Area Regional Transit: ok 4
+14/23 Iteris: ok 6
+15/23 Dewberry: fail HTTPSConnectionPool(host='careers-dewberry.icims.com', port=443): Max retries exceeded wit
+16/23 Mobileye: ok 10
+17/23 Visa: fail No page with job openings found on the official website
+18/23 Campbell-Hill Aviation Group: fail No page with job openings found on the official website
+DEBUG https://www.iihs.org/about/careers || Careers The Insurance Institute for Highway Safety (IIHS) is an independent, nonprofit scientific and educational organization dedicated to reducing deaths, injuries and property damage from motor vehicle crashes through research and evaluation and through education of consumers, policymakers and safety professionals. The Highway Loss Data Institut || For research partners>https://www.iihs.org/about/for-research-partners
+19/23 Insurance Institute for Highway Safety: fail Careers page opened, but its list of openings could not be recognised
+20/23 Boeing: fail 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs
+21/23 Greater Orlando Aviation Authority: fail HTTPSConnectionPool(host='orlandoairports.net', port=443): Max retries exceeded with url: 
+22/23 Greenville-Pickens Area Transportation Study: fail HTTPSConnectionPool(host='gpats.org', port=443): Max retries exceeded with url: / (Caused 
+23/23 Iowa Department of Transportation: ok 147
+Trying again after a pause: 5
+23/23 Dewberry: fail HTTPSConnectionPool(host='careers-dewberry.icims.com', port=443): Max retries exceeded wit
+23/23 Arizona State University (civil engineering, trans: fail 429 Client Error: Too Many Requests for url: https://asu.wd1.myworkdayjobs.com/wday/cxs/as
+23/23 Greater Orlando Aviation Authority: fail HTTPSConnectionPool(host='orlandoairports.net', port=443): Max retries exceeded with url: 
+23/23 Boeing: fail 429 Client Error: Too Many Requests for url: https://boeing.wd1.myworkdayjobs.com/wday/cxs
+23/23 Greenville-Pickens Area Transportation Study: fail HTTPSConnectionPool(host='gpats.org', port=443): Max retries exceeded with url: / (Caused 
+{'shard': '7/8', 'read': 23}
+{'last_run': '2026-12-30T17:59:23Z', 'checked': 34, 'failed': 156, 'new': 109, 'closed': 0, 'minutes': 3.7, 'last_full_run': '2026-12-30T16:53:41Z'}

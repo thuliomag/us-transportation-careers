@@ -1372,5 +1372,139 @@
   "url": "https://iata.csod.com/ux/ats/careersite/1/home?c=iata",
   "js": true,
   "track": "aviation"
+ },
+ "sandia-national-laboratories": {
+  "ats": "dejobs",
+  "base": "https://sandia.jobs"
+ },
+ "dot-ia": {
+  "ats": "neogov",
+  "agency": "iowa"
+ },
+ "dot-la": {
+  "ats": "neogov",
+  "agency": "louisiana"
+ },
+ "dot-mt": {
+  "ats": "generic",
+  "url": "https://www.mdt.mt.gov/jobs/"
+ },
+ "dot-sc": {
+  "ats": "neogov",
+  "agency": "sc"
+ },
+ "dot-tx": {
+  "ats": "generic",
+  "url": "https://iabhmv.fa.ocs.oraclegovcloud2.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=engineer&mode=location",
+  "js": true
+ },
+ "dot-wa": {
+  "ats": "neogov",
+  "agency": "washington"
+ },
+ "mpo-06197202": {
+  "ats": "generic",
+  "url": "https://www.fresnocog.org/careers/"
+ },
+ "mpo-12197804": {
+  "ats": "generic",
+  "url": "https://www.mympo.org/get-involved/careers"
+ },
+ "mpo-15197500": {
+  "ats": "generic",
+  "url": "https://oahumpo.org/about-oahumpo/career-opportunities/"
+ },
+ "mpo-22196200": {
+  "ats": "generic",
+  "url": "https://www.norpc.org/work-with-us/employment-opportunities/"
+ },
+ "mpo-26199000": {
+  "ats": "generic",
+  "url": "https://www.gvmc.org/employment-opportunities"
+ },
+ "mpo-34199300": {
+  "ats": "generic",
+  "url": "http://www.sjtpo.org/about/careers/"
+ },
+ "mpo-35197200": {
+  "ats": "generic",
+  "url": "https://www.mrcog-nm.gov/Jobs.aspx?JobID=211&CommunityJobs=False&UniqueId=98",
+  "js": true
+ },
+ "mpo-42197400": {
+  "ats": "generic",
+  "url": "https://www.spcregion.org/about/corporation-board-of-directors/employment/"
+ },
+ "san-diego-metropolitan-transit-system": {
+  "ats": "generic",
+  "url": "https://myjobs.adp.com/sandiegometro/cx",
+  "js": true
+ },
+ "king-county-metro": {
+  "ats": "neogov",
+  "agency": "kingcounty"
+ },
+ "hillsborough-area-regional-transit": {
+  "ats": "generic",
+  "url": "https://myjobs.adp.com/hartexternaljobs?__tx_annotation=false&c=2174807&d=ExternalCareerSite&&sor=adprm",
+  "js": true
+ },
+ "nj-transit": {
+  "ats": "generic",
+  "url": "https://www.njtransit.com/careers"
+ },
+ "pittsburgh-regional-transit": {
+  "ats": "generic",
+  "url": "https://careers.rideprt.org/"
+ },
+ "abq-ride": {
+  "ats": "neogov",
+  "agency": "cabq"
+ },
+ "city-of-fremont": {
+  "ats": "neogov",
+  "agency": "fremontca"
+ },
+ "chesterfield-county": {
+  "ats": "neogov",
+  "agency": "chesterfieldco"
+ },
+ "institute-for-transportation-and-development-policy": {
+  "ats": "generic",
+  "url": "https://itdp.org/careers/"
+ },
+ "southwest-research-institute": {
+  "ats": "generic",
+  "url": "https://www.swri.org/careers/careers-faqs"
+ },
+ "hntb": {
+  "ats": "dejobs",
+  "base": "https://hntb.jobs"
+ },
+ "stantec": {
+  "ats": "dejobs",
+  "base": "https://stantec.jobs"
+ },
+ "kimley-horn": {
+  "ats": "generic",
+  "url": "https://www.kimley-horn.com/about-us/diversity-inclusion/equal-employment-opportunity/"
+ },
+ "burns-mcdonnell": {
+  "ats": "dejobs",
+  "base": "https://burnsmcd.jobs"
+ },
+ "mobileye": {
+  "ats": "generic",
+  "url": "https://careers.mobileye.com/jobs"
+ },
+ "itau-usa": {
+  "ats": "generic",
+  "url": "https://vemproitau.gupy.io/",
+  "track": "finance_pt"
+ },
+ "bradesco-bank": {
+  "ats": "generic",
+  "url": "https://bradescobank.com/en/careers/",
+  "track": "finance_pt"
  }
 }
