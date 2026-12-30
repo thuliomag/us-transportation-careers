@@ -102,7 +102,7 @@ let F=EMPTY(),view=[0,0,975,610];
 const VIS=['Sponsorship available','Sponsorship not available','US citizenship required','Permanent residency required','Security clearance required','Work authorization requirements not disclosed'];
 const MULTI=[
  ['type','Employer type',TYPES,j=>[j.type]],['area','Professional area',[P,D,R],j=>[j.primary_category,...j.secondary_categories||[]]],['spec','Specialization',SPEC,j=>j.specializations],
- ['region','Census region',Object.keys(REG),j=>[...new Set(places(j).map(regOf))]],['state','State',null,places],['arr','Work arrangement',['Remote','Hybrid','On-site','Flexible',nd],j=>[j.work_arrangement||nd]],
+ ['region','Census region',Object.keys(REG),j=>[...new Set(places(j).map(regOf))]],['state','State',null,j=>places(j)],['arr','Work arrangement',['Remote','Hybrid','On-site','Flexible',nd],j=>[j.work_arrangement||nd]],
  ['sen','Seniority',['Entry Level','Associate','Mid-Level','Senior','Principal','Lead','Manager','Director','Research Scientist','Senior Research Scientist'],j=>[j.seniority]],
  ['edu','Education',["Bachelor's","Master's",'PhD','PhD Preferred','PhD Required','No specific degree requirement',nd],j=>j.education||[nd]],
  ['emp','Employment type',['Full-Time','Part-Time','Contract','Temporary','Permanent','Fellowship','Research Appointment',nd],j=>[j.employment_type||nd]],['visa','Visa and work authorization',VIS,j=>j.visa||[VIS[5]]]];

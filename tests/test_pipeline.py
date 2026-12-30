@@ -60,3 +60,12 @@ def test_own_careers_page_and_new_systems():
     assert d("https://recruiting2.ultipro.com/ABC1000/JobBoard/12345678-1234-1234-1234-123456789012/?q=")["ats"]=="ultipro"
     assert d("https://recruiting.paylocity.com/recruiting/jobs/All/12345678-1234-1234-1234-123456789012/Acme")["ats"]=="paylocity"
     assert d("https://apply.workable.com/acme/")["board"]=="acme" and d("https://acme.applytojob.com/apply")["ats"]=="jazzhr" and d("https://uta.peopleadmin.com/postings/1")["ats"]=="peopleadmin"
+
+def test_page_opens():
+    import pathlib, pytest; pw=pytest.importorskip("playwright.sync_api"); root=pathlib.Path(__file__).resolve().parents[1]
+    with pw.sync_playwright() as p:
+        try: b=p.chromium.launch()
+        except Exception: pytest.skip("no browser")
+        g=b.new_page(); err=[]; g.on("pageerror",lambda e:err.append(str(e)))
+        g.route("http://page.test/**",lambda r:r.fulfill(path=str(root/("web/index.html" if r.request.url.endswith(("test/","#jobs")) else r.request.url.split("page.test/")[1].split("?")[0]))))
+        g.goto("http://page.test/#jobs"); g.wait_for_selector("#jt",timeout=8000); assert not err; b.close()

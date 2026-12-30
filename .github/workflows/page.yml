@@ -1,0 +1,19 @@
+name: Update the page
+on:
+  push: {branches: [main], paths: ["web/**", ".github/workflows/page.yml"]}
+  workflow_dispatch:
+permissions: {contents: read, pages: write, id-token: write}
+concurrency: {group: page, cancel-in-progress: true}
+jobs:
+  page:
+    runs-on: ubuntu-latest
+    environment: {name: github-pages, url: "${{ steps.pages.outputs.page_url }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: mkdir -p site/data && cp web/index.html site/ && cp data/{jobs,employers,states,leads,meta}.json site/data/
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: site}
+      - id: pages
+        uses: actions/deploy-pages@v4
