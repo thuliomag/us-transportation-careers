@@ -2,7 +2,7 @@
 
 Finds US transportation planning, modeling and research jobs on employers' official hiring portals, once a week, and shows them on a map.
 
-Website: https://thuliomag.github.io/us-transportation-careers/
+Website: `https://<owner>.github.io/us-transportation-careers/` (the owner is the GitHub account that holds this repository). To continue the project, start with `CLAUDE.md`.
 
 ## When it searches
 
