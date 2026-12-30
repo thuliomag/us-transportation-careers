@@ -3,7 +3,7 @@ The JSON files are the source of truth, so edits made to them (which employers a
 and text) are kept. The run only changes search results, live fields of a job, and jobs it added itself."""
 import argparse, collections, datetime as dt, json, os, pathlib, re, threading, time, traceback
 from concurrent.futures import ThreadPoolExecutor
-from pipeline import classify as C; from pipeline import adapters as A; from pipeline.adapters import ADAPTERS, get, parse_neogov; from pipeline import adapters_extra as X; from pipeline.records import build, key, norm, in_us, spot
+from pipeline import classify as C; from pipeline import adapters as A; from pipeline.adapters import ADAPTERS, get, parse_neogov; from pipeline import adapters_extra as X; from pipeline.records import build, key, norm, in_us, spot, CITY, FOREIGN as A_FOREIGN
 D=pathlib.Path(__file__).resolve().parents[1]/"data"
 class Obj:                                   # attribute view of an employer record, as records.build expects
     def __init__(s,e): s.e=e
@@ -24,8 +24,9 @@ def check(e,conf,js,old):
     c=conf.get(e["employer_id"]); src=None
     if c:
         try: c=tune(c,e); return c,ADAPTERS[c["ats"]](c),None
-        except Exception:
-            if not(e.get("official_website") or e.get("careers_url")): raise
+        except Exception as x:
+            first=x
+            if "stopped answering" in str(x) or not(e.get("official_website") or e.get("careers_url")): raise
     starts=[]; err=None
     for g in HINTS.get(e["employer_id"],[]):
         if "start" in g: starts.append(g["start"]); continue
@@ -37,7 +38,7 @@ def check(e,conf,js,old):
         except Exception as x: err=err or x
     n,src=X.discover(e,js,starts)
     n=tune(n,e)
-    if n==c: raise RuntimeError("The hiring portal did not answer")
+    if n==c: raise first
     return n,ADAPTERS[n["ats"]](n),src
 def still_open(j):
     """For boards that can only be searched by keyword: open the posting itself before calling it gone."""
@@ -51,6 +52,11 @@ HINTS=load("hints.json",{})      # addresses worth trying first; each is used on
 def strict(e): return e.get("track") in("aviation","finance_pt") or e["employer_type"] in("International Organization","Development Bank")
 def wanted(raw,e):
     d=raw.get("_text") or raw.get("description") or ""
+    m=re.search(r"/job/(.+)",raw["url"]); w=re.sub(r"\W+","-",raw["title"]).strip("-")[:12]      # some addresses start with the city
+    if m and not raw.get("location") and w and w in m[1]: 
+        c=m[1].split(w)[0].replace("-"," ").strip()
+        if A_FOREIGN.search(c): return False
+        if c in CITY: raw["location"]=f"{c}, {CITY[c]}"
     if not raw.get("location") and d: raw["location"]=spot(d)
     loc=raw.get("location")
     if not loc and d and not in_us(d[:3000]): return False
@@ -81,7 +87,7 @@ def _run(only=None,limit=None,js=True,workers=8,now=None,failed=False,shard=None
     E=load("employers.json"); J={j["job_id"]:j for j in load("jobs.json")}; conf=load("portals.json",{}); hist=load("search_history.json",[]); meta=load("meta.json",{})
     by={e["employer_id"]:e for e in E}     # rules get better over time: drop earlier automatic finds that no longer pass
     J={i:j for i,j in J.items() if j.get("classified_by")!="title rules" or j["employer_id"] in by and C.is_relevant(j["official_job_title"],j.get("description") or "",by[j["employer_id"]].get("track")) and (j.get("state") or in_us(j.get("location_note") or (j.get("description") or "")[:3000]))}
-    todo=[e for e in E if (not only or e["employer_id"] in only) and (not failed or not e["search_status"].startswith("Searched") or e.get("last_error"))][:limit]; res={}; t0=time.time(); PROGRESS['total']=len(todo)
+    todo=[e for e in E if (not only or e["employer_id"] in only) and (not failed or not e["search_status"].startswith("Searched") or e.get("last_error"))][:limit]; todo.sort(key=lambda e:e.get("last_checked") or ""); res={}; t0=time.time(); PROGRESS['total']=len(todo)
     KNOWN.clear(); KNOWN.update((j["employer_id"],norm(j["official_job_id"])) for j in J.values() if j.get("evidence")=="full" or j.get("classified_by")!="title rules")
     def one(e):
         X.budget(420)

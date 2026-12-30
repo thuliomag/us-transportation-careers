@@ -73,6 +73,7 @@ def neogov(c):
             new=[x for x in parse_neogov(first if (p,q)==(1,None) else _neo(c,p,q)) if x["official_job_id"] not in out]
             if not new: break
             out.update({x["official_job_id"]:x for x in new})
+            if len(new)<10 or (q is None and total and len(out)>=total): break
     return list(out.values())
 def _neo(c,p,q): return get("https://www.governmentjobs.com/careers/home/index",params={"agency":c["agency"],"sort":"PositionTitle","isDescendingSort":"false","page":p,**({"keyword":q} if q else {})},headers={"X-Requested-With":"XMLHttpRequest"}).text
 def parse_neogov(h):
