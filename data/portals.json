@@ -52,11 +52,31 @@
  "jpmorganchase": {
   "ats": "oracle",
   "host": "jpmc.fa.oraclecloud.com",
-  "site": "CX_1001"
+  "site": "CX_1001",
+  "queries": [
+   "transportation",
+   "mobility",
+   "transit",
+   "traffic",
+   "travel demand",
+   "Portuguese",
+   "Brazil"
+  ],
+  "track": "finance"
  },
  "fitch-ratings": {
   "ats": "successfactors",
-  "base": "https://careers.fitch.group"
+  "base": "https://careers.fitch.group",
+  "queries": [
+   "transportation",
+   "mobility",
+   "transit",
+   "traffic",
+   "travel demand",
+   "Portuguese",
+   "Brazil"
+  ],
+  "track": "finance"
  },
  "cambridge-systematics": {
   "ats": "jobvite",
@@ -117,7 +137,7 @@
  },
  "slac-national-accelerator-laboratory": {
   "ats": "generic",
-  "url": "https://careers.slac.stanford.edu/jobs-slac/educational-and-outreach-programs"
+  "url": "https://careers.slac.stanford.edu/jobs-slac/faculty-and-senior-management"
  },
  "savannah-river-national-laboratory": {
   "ats": "oracle",
@@ -228,7 +248,7 @@
  },
  "dot-mn": {
   "ats": "generic",
-  "url": "https://www.dot.state.mn.us/careers/job-openings.html"
+  "url": "https://www.dot.state.mn.us/careers/index.html"
  },
  "dot-mo": {
   "ats": "generic",
@@ -524,8 +544,9 @@
   "url": "https://its.ucdavis.edu/about-us/careers"
  },
  "center-for-urban-transportation-research-usf": {
-  "ats": "generic",
-  "url": "https://www.cutr.usf.edu/contact/job-opportunities/"
+  "ats": "oracle",
+  "host": "fa-ewkd-saasfaprod1.fa.ocs.oraclecloud.com",
+  "site": "USF"
  },
  "georgia-tech-transportation-programs": {
   "ats": "generic",
@@ -545,11 +566,13 @@
  },
  "world-bank": {
   "ats": "generic",
-  "url": "https://www.worldbank.org/ext/en/jobs"
+  "url": "https://www.worldbank.org/ext/en/jobs",
+  "track": "finance"
  },
  "inter-american-development-bank": {
   "ats": "generic",
-  "url": "https://iadb.impactpool.org/vacancies"
+  "url": "https://iadb.impactpool.org/vacancies",
+  "track": "finance"
  },
  "transportation-research-board": {
   "ats": "phenom",
@@ -620,7 +643,7 @@
  },
  "vhb": {
   "ats": "generic",
-  "url": "https://www.vhb.com/job-search-temporarily-unavailable/"
+  "url": "https://www.vhb.com/early-career/"
  },
  "icf": {
   "ats": "phenom",
@@ -760,19 +783,32 @@
  "goldman-sachs": {
   "ats": "generic",
   "url": "https://higher.gs.com/results?search=transportation&page=1&sort=RELEVANCE",
-  "js": true
+  "js": true,
+  "track": "finance"
  },
  "moodys-ratings": {
   "ats": "generic",
-  "url": "https://careers.moodys.com/en/category/early-career-opportunities-and-programs-jobs/49841/9442032/1"
+  "url": "https://careers.moodys.com/en/category/early-career-opportunities-and-programs-jobs/49841/9442032/1",
+  "track": "finance"
  },
  "morgan-stanley": {
   "ats": "successfactors",
-  "base": "https://careers.morganstanley.com.cn"
+  "base": "https://careers.morganstanley.com.cn",
+  "queries": [
+   "transportation",
+   "mobility",
+   "transit",
+   "traffic",
+   "travel demand",
+   "Portuguese",
+   "Brazil"
+  ],
+  "track": "finance"
  },
  "wells-fargo": {
   "ats": "generic",
-  "url": "https://www.wellsfargojobs.com/en/early-careers/"
+  "url": "https://www.wellsfargojobs.com/en/early-careers/",
+  "track": "finance"
  },
  "capital-one": {
   "ats": "workday",
@@ -784,15 +820,356 @@
    "mobility",
    "transit",
    "traffic",
-   "travel demand"
-  ]
+   "travel demand",
+   "Portuguese",
+   "Brazil"
+  ],
+  "track": "finance"
  },
  "kbra": {
   "ats": "greenhouse",
-  "board": "krollbondratingagency"
+  "board": "krollbondratingagency",
+  "track": "finance"
  },
  "macquarie-group": {
   "ats": "generic",
-  "url": "https://recruitment.macquarie.com/en_US/careers/FeaturedJobs"
+  "url": "https://recruitment.macquarie.com/en_US/careers/FeaturedJobs",
+  "track": "finance"
+ },
+ "dot-az": {
+  "ats": "neogov",
+  "agency": "azdps"
+ },
+ "dot-nc": {
+  "ats": "workday",
+  "host": "nc.wd108.myworkdayjobs.com",
+  "tenant": "nc",
+  "site": "NC_Careers",
+  "queries": [
+   "transportation",
+   "mobility",
+   "transit",
+   "traffic",
+   "travel demand"
+  ]
+ },
+ "mpo-12197703": {
+  "ats": "generic",
+  "url": "https://metroplanorlando.gov/about-us/job-opportunities/",
+  "js": true
+ },
+ "bay-area-rapid-transit-bart": {
+  "ats": "neogov",
+  "agency": "bartca"
+ },
+ "los-angeles-world-airports": {
+  "ats": "neogov",
+  "agency": "lacity"
+ },
+ "santa-clara-valley-transportation-authority": {
+  "ats": "neogov",
+  "agency": "vtasantaclara"
+ },
+ "pierce-transit": {
+  "ats": "neogov",
+  "agency": "piercetransit"
+ },
+ "mbta": {
+  "ats": "neogov",
+  "agency": "mbtama"
+ },
+ "trimet": {
+  "ats": "neogov",
+  "agency": "trimet"
+ },
+ "metro-transit-minneapolis-st-paul": {
+  "ats": "neogov",
+  "agency": "metrocouncil"
+ },
+ "city-of-hallandale-beach": {
+  "ats": "neogov",
+  "agency": "cohb"
+ },
+ "josephine-county": {
+  "ats": "neogov",
+  "agency": "josephine"
+ },
+ "city-of-mesa": {
+  "ats": "neogov",
+  "agency": "mesaaz"
+ },
+ "city-of-norfolk": {
+  "ats": "neogov",
+  "agency": "norfolk"
+ },
+ "city-of-elk-grove": {
+  "ats": "neogov",
+  "agency": "elkgrove"
+ },
+ "city-of-flagstaff": {
+  "ats": "neogov",
+  "agency": "flagstaff"
+ },
+ "city-of-miami-beach": {
+  "ats": "neogov",
+  "agency": "miamibeach"
+ },
+ "city-of-alpharetta": {
+  "ats": "neogov",
+  "agency": "alpharetta"
+ },
+ "charlotte-county": {
+  "ats": "neogov",
+  "agency": "charlottecountyfl"
+ },
+ "city-of-suffolk": {
+  "ats": "neogov",
+  "agency": "suffolkva"
+ },
+ "city-of-oakland": {
+  "ats": "neogov",
+  "agency": "oaklandca"
+ },
+ "etc-institute": {
+  "ats": "generic",
+  "url": "https://etcinstitute.isolvedhire.com/jobs/",
+  "js": true
+ },
+ "united-airlines": {
+  "ats": "phenom",
+  "base": "https://careers.united.com/us/en",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "southwest-airlines": {
+  "ats": "phenom",
+  "base": "https://careers.southwestair.com/us/en",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "jetblue-airways": {
+  "ats": "successfactors",
+  "base": "https://careers.jetblue.com",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "frontier-airlines": {
+  "ats": "ultipro",
+  "host": "recruiting2.ultipro.com",
+  "tenant": "FRO1003FTAIR",
+  "board": "1efcf859-1b48-4a31-b014-ef62bdcab988",
+  "track": "aviation"
+ },
+ "sun-country-airlines": {
+  "ats": "ultipro",
+  "host": "recruiting2.ultipro.com",
+  "tenant": "SUN1000SUNCO",
+  "board": "5882c1c5-18e3-8740-5e61-37d8f7574d64",
+  "track": "aviation"
+ },
+ "embraer-us-operations-and-eve-air-mobility": {
+  "ats": "breezy",
+  "board": "embraer",
+  "track": "aviation"
+ },
+ "bombardier-us": {
+  "ats": "successfactors",
+  "base": "https://jobs.bombardier.com",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "ge-aerospace": {
+  "ats": "phenom",
+  "base": "https://careers.geaerospace.com/global/en",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "archer-aviation": {
+  "ats": "greenhouse",
+  "board": "archer",
+  "track": "aviation"
+ },
+ "wisk-aero": {
+  "ats": "workday",
+  "host": "wisk.wd108.myworkdayjobs.com",
+  "tenant": "wisk",
+  "site": "Wisk_Careers",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "beta-technologies": {
+  "ats": "greenhouse",
+  "board": "betatechnologiesinc",
+  "track": "aviation"
+ },
+ "ricondo-associates": {
+  "ats": "jazzhr",
+  "board": "ricondoassociatesinc",
+  "track": "aviation"
+ },
+ "oag": {
+  "ats": "generic",
+  "url": "https://www.oag.com/careers",
+  "js": true,
+  "track": "aviation"
+ },
+ "expedia-group": {
+  "ats": "workday",
+  "host": "expedia.wd108.myworkdayjobs.com",
+  "tenant": "expedia",
+  "site": "search",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "hopper": {
+  "ats": "ashby",
+  "board": "hopper",
+  "track": "aviation"
+ },
+ "airports-council-international-north-america": {
+  "ats": "generic",
+  "url": "https://airportscouncil.org/intelligence/careers/",
+  "js": true,
+  "track": "aviation"
+ },
+ "dallas-fort-worth-international-airport": {
+  "ats": "phenom",
+  "base": "https://careers.dfwairport.com/us/en",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "san-diego-county-regional-airport-authority": {
+  "ats": "workable",
+  "board": "san-diego-county-regional-airport-authority",
+  "track": "aviation"
+ },
+ "nubank-us": {
+  "ats": "ashby",
+  "board": "nubank",
+  "track": "finance_pt"
+ },
+ "xp-us": {
+  "ats": "greenhouse",
+  "board": "xpinc",
+  "track": "finance_pt"
+ },
+ "btg-pactual-us": {
+  "ats": "greenhouse",
+  "board": "btgpactual",
+  "track": "finance_pt"
+ },
+ "bb-americas-bank-banco-do-brasil": {
+  "ats": "generic",
+  "url": "https://www.bbamericas.com/en/careers/",
+  "track": "finance_pt"
+ },
+ "inter-co-us": {
+  "ats": "greenhouse",
+  "board": "inter",
+  "track": "finance_pt"
+ },
+ "ebanx": {
+  "ats": "greenhouse",
+  "board": "ebanx",
+  "track": "finance_pt"
+ },
+ "santander-us": {
+  "ats": "generic",
+  "url": "https://www.santandercareers.com/search-jobs?acm=ALL&alrpm=ALL&ascf=[%7B%22key%22:%22custom_fields.CareerAreaMappings%22,%22value%22:%22Commercial+Banking%22%7D]",
+  "track": "finance_pt"
+ },
+ "dlocal": {
+  "ats": "generic",
+  "url": "https://app.nodi.global/company/dlocal",
+  "track": "finance_pt"
+ },
+ "wise-us": {
+  "ats": "generic",
+  "url": "https://wise.jobs/",
+  "track": "finance_pt"
+ },
+ "bloomberg": {
+  "ats": "avature",
+  "base": "https://bloomberg.avature.net/careers",
+  "queries": [
+   "data scientist",
+   "analytics",
+   "economist",
+   "research",
+   "Portuguese"
+  ],
+  "track": "finance_pt"
  }
 }
