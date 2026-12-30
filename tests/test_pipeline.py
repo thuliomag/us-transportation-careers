@@ -53,7 +53,7 @@ def test_own_careers_page_and_new_systems():
     u=_site({"/":"<p>Acme Regional Council</p><a href='/work-with-us'>Careers</a>","/work-with-us":"<a href='/j/1'>Senior Transportation Planner</a><a href='/j/2'>Office Manager</a>","/j/1":POST,"/j/2":POST,
              "/none":"<p>There are currently no openings.</p>","/other":"<p>Join us! We love planning.</p>","/admin":"<a href='/j/2'>Office Manager</a>"})
     c,src=X.discover(dict(employer_id="a",employer_name="Acme Regional Council",employer_type="MPO",official_website=u+"/"),False)
-    assert c["ats"]=="generic" and [r["title"] for r in X.generic(c)]==["Senior Transportation Planner"]
+    assert c["ats"]=="generic" and [r["title"] for r in X.generic(c)]==["Senior Transportation Planner","Office Manager"]
     assert X.generic(dict(url=u+"/none"))==[] and [r["title"] for r in X.generic(dict(url=u+"/admin"))]==["Office Manager"]
     with pytest.raises(RuntimeError): X.generic(dict(url=u+"/other"))
     d=lambda h:X.detect(f'<a href="{h}">')

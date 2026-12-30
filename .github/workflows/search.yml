@@ -35,7 +35,7 @@ jobs:
       - run: pip install -q requests beautifulsoup4 playwright && playwright install --with-deps chromium > /dev/null
       - name: Read this group of employers
         continue-on-error: true
-        timeout-minutes: 30
+        timeout-minutes: 50
         run: python -u -m pipeline.run --workers 6 --shard ${{ matrix.part }}/8 ${{ needs.plan.outputs.flags }} 2>&1 | tee data/log-${{ matrix.part }}.txt
       - uses: actions/upload-artifact@v4
         if: always()

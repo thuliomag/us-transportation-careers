@@ -4,12 +4,13 @@ Any error is raised: the caller records the employer as "Search unsuccessful", n
 import html, os, re, threading, time, requests
 from bs4 import BeautifulSoup
 UA={"User-Agent":"transport-careers/1.0 (personal job search; contact: set CONTACT_EMAIL)".replace("set CONTACT_EMAIL",os.getenv("CONTACT_EMAIL","not set"))}
-_down={}; _next={}; _lk=threading.Lock()
+waited=threading.local(); _down={}; _next={}; _lk=threading.Lock()
+def reset(): _down.clear()
 def polite(url):
     """One request at a time per hiring system, spaced out, so shared portals are not overloaded."""
     h=requests.utils.urlparse(url).netloc; g=next((x for x in("governmentjobs.com","myworkdayjobs.com","icims.com","oraclecloud.com","usajobs.gov") if h.endswith(x)),h); gap={"governmentjobs.com":4,"myworkdayjobs.com":2.5}.get(g,1)
     with _lk: t=max(time.time(),_next.get(g,0)); _next[g]=t+gap
-    time.sleep(max(0,t-time.time()))
+    w=max(0,t-time.time()); time.sleep(w); waited.s=getattr(waited,"s",0)+w
 def send(method,url,**k):
     """Waits and tries again when a portal asks for a pause or drops the connection; any other refusal is final."""
     g=requests.utils.urlparse(url).netloc

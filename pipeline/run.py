@@ -3,7 +3,7 @@ The JSON files are the source of truth, so edits made to them (which employers a
 and text) are kept. The run only changes search results, live fields of a job, and jobs it added itself."""
 import argparse, collections, datetime as dt, json, os, pathlib, re, threading, time, traceback
 from concurrent.futures import ThreadPoolExecutor
-from pipeline import classify as C; from pipeline.adapters import ADAPTERS, get, parse_neogov; from pipeline import adapters_extra as X; from pipeline.records import build, key, norm, in_us, spot
+from pipeline import classify as C; from pipeline import adapters as A; from pipeline.adapters import ADAPTERS, get, parse_neogov; from pipeline import adapters_extra as X; from pipeline.records import build, key, norm, in_us, spot
 D=pathlib.Path(__file__).resolve().parents[1]/"data"
 class Obj:                                   # attribute view of an employer record, as records.build expects
     def __init__(s,e): s.e=e
@@ -97,10 +97,12 @@ def _run(only=None,limit=None,js=True,workers=8,now=None,failed=False,shard=None
         if shard:
             k,n=map(int,shard.split("/")); todo=todo[k::n]; out=open(D/f"shard-{k}.jsonl","w"); lock=threading.Lock(); do=one
             def one(e):
-                do(e)
+                do(e)          # a later line for the same employer replaces the earlier one
                 with lock: out.write(json.dumps([e["employer_id"],res[e["employer_id"]]])+"\n"); out.flush()
         with ThreadPoolExecutor(workers) as ex:
             list(ex.map(one,todo))
+            again=[e for e in todo if res[e["employer_id"]][0]=="fail" and re.search(r"429|timed out|Max retries|slow to finish|stopped answering|did not answer",res[e["employer_id"]][1])]
+            if again and (shard or not only): print("Trying again after a pause:",len(again),flush=True); time.sleep(150); A.reset(); list(ex.map(one,again))
             for _ in range(workers): ex.submit(lambda:(X.close_browser(),time.sleep(.2)))
         if shard: return dict(shard=shard,read=len(res))
     new=[];closed=[]

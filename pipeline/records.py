@@ -5,7 +5,8 @@ STATES=dict(zip("Alabama,Alaska,Arizona,Arkansas,California,Colorado,Connecticut
 CITY={"Miami":"FL","Durham":"NC","Palo Alto":"CA","San Francisco":"CA","Washington DC":"DC","New York":"NY","New York City":"NY","Coral Gables":"FL","Seattle":"WA","Austin":"TX","Boston":"MA","Dallas":"TX","Atlanta":"GA","Chicago":"IL","Orlando":"FL"}
 def place(loc,emp):
     loc=(loc or "").split(";")[0].split("|")[0].strip(); m=re.match(r"(?:USA?|United States)\s*[,-]\s*(.+)",loc); loc=m[1] if m else loc
-    if loc in CITY: return loc,CITY[loc]
+    c0=loc.split(',')[0].strip()
+    if loc in CITY or (c0 in CITY and not re.search(r',\s*([A-Z]{2})\b(?<!US)',loc)): return c0,CITY[c0]
     m=re.search(r"\b([A-Z]{2})\b(?!\w)",loc); st=m[1] if m and m[1] in STATES.values() else next((a for n,a in STATES.items() if n in loc),None)
     city=loc.split(",")[0].strip() if "," in loc and not re.search(r"\d",loc.split(",")[0]) else None
     return (city,st) if st else (city or emp.city, emp.state if emp.employer_type in("MPO","State Government","Local Government","Transit Agency") else None)
