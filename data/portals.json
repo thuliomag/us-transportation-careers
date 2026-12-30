@@ -522,10 +522,6 @@
   "host": "fa-evii-saasfaprod1.fa.ocs.oraclecloud.com",
   "site": "CX_1"
  },
- "cota": {
-  "ats": "jobvite",
-  "board": "transdevna-careers"
- },
  "milwaukee-county-transit-system": {
   "ats": "dayforce",
   "path": "en-US/mcts/CANDIDATEPORTAL"
@@ -667,10 +663,6 @@
  "foursquare-itp": {
   "ats": "jazzhr",
   "board": "foursquareitp"
- },
- "modern-mobility-partners": {
-  "ats": "generic",
-  "url": "https://wallethub.com/jobs/"
  },
  "high-street-consulting-group": {
   "ats": "paylocity",
@@ -839,10 +831,6 @@
   "ats": "generic",
   "url": "https://recruitment.macquarie.com/en_US/careers/FeaturedJobs",
   "track": "finance"
- },
- "dot-az": {
-  "ats": "neogov",
-  "agency": "azdps"
  },
  "dot-nc": {
   "ats": "workday",
@@ -1182,10 +1170,6 @@
   "url": "https://calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#depid=141",
   "js": true
  },
- "dot-id": {
-  "ats": "neogov",
-  "agency": "issc"
- },
  "dot-ky": {
   "ats": "generic",
   "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/49/home?c=kypersonnelcabinet",
@@ -1204,10 +1188,6 @@
   "ats": "generic",
   "url": "https://www.dot.nm.gov/careers/"
  },
- "dot-nd": {
-  "ats": "neogov",
-  "agency": "ndcourts"
- },
  "mpo-01197700": {
   "ats": "generic",
   "url": "https://www.rpcgb.org/employment-1"
@@ -1216,10 +1196,6 @@
   "ats": "adp",
   "cid": "ab55dc9a-f5f8-4aac-abb8-57472a6ef163",
   "cc": "19000101_000003"
- },
- "mpo-06197001": {
-  "ats": "neogov",
-  "agency": "mtcca"
  },
  "mpo-06197002": {
   "ats": "generic",
@@ -1566,10 +1542,6 @@
   "ats": "lever",
   "board": "lochgroup"
  },
- "transmart-technologies": {
-  "ats": "clearcompany",
-  "board": "careers-content"
- },
  "transpro-consulting": {
   "ats": "generic",
   "url": "https://recruiterflow.com/transproconsulting/jobs?utm_source=transpro_website&utm_medium=open_positions",
@@ -1839,16 +1811,6 @@
   "ats": "generic",
   "url": "https://www.rctc.org/employment/"
  },
- "california-high-speed-rail-authority": {
-  "ats": "dejobs",
-  "base": "https://aecom.jobs"
- },
- "northern-virginia-transportation-commission": {
-  "ats": "ultipro",
-  "host": "recruiting.ultipro.com",
-  "tenant": "KEO1000KCS",
-  "board": "1e6b743f-ed4b-4dd4-9c03-44d18e048af1"
- },
  "northern-virginia-transportation-authority": {
   "ats": "generic",
   "url": "https://thenovaauthority.org/careers"
@@ -1857,10 +1819,6 @@
   "ats": "generic",
   "url": "https://css-rtachicago-prd.inforcloudsuite.com/hcm/Jobs/list/JobPosting.SearchForJobsResults?csk.JobBoard=EXTERNAL&csk.HROrganization=1&menu=JobsNavigationMenu.JobSearch",
   "js": true
- },
- "new-york-city-department-of-transportation": {
-  "ats": "dejobs",
-  "base": "https://cuny.jobs"
  },
  "los-angeles-department-of-transportation": {
   "ats": "neogov",
@@ -1900,10 +1858,6 @@
   "ats": "lever",
   "board": "CatalystMobility"
  },
- "resources-for-the-future": {
-  "ats": "jazzhr",
-  "board": "cmccfoundation"
- },
  "smart-growth-america": {
   "ats": "generic",
   "url": "https://www.smartgrowthamerica.org/get-involved/career/open-positions/housing-research-manager/"
@@ -1911,10 +1865,6 @@
  "center-for-neighborhood-technology": {
   "ats": "generic",
   "url": "https://cnt.org/careers-and-opportunities"
- },
- "aashto": {
-  "ats": "clearcompany",
-  "board": "careers-content"
  },
  "association-of-metropolitan-planning-organizations": {
   "ats": "generic",
@@ -1932,26 +1882,6 @@
   "ats": "taleo",
   "host": "aa243.taleo.net",
   "section": "ex",
-  "queries": [
-   "customer insights",
-   "survey",
-   "data scientist",
-   "operations research",
-   "network planning",
-   "forecasting",
-   "research scientist",
-   "economist"
-  ],
-  "track": "aviation"
- },
- "metropolitan-nashville-airport-authority": {
-  "ats": "greenhouse",
-  "board": "clearfield",
-  "track": "aviation"
- },
- "flightaware": {
-  "ats": "phenom",
-  "base": "https://careers.rtx.com/global/en",
   "queries": [
    "customer insights",
    "survey",

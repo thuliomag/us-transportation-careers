@@ -19,7 +19,7 @@ https://thuliomag.github.io/us-transportation-careers/#overview
 
 For each employer the collector uses the portal remembered in `data/portals.json`. If there is none, it goes from the official website to
 the careers page and recognizes the hiring system: Workday, NEOGOV, Greenhouse, Lever, Ashby, SmartRecruiters, iCIMS, Jobvite,
-BambooHR, ClearCompany, Oracle, SuccessFactors, UKG, Paylocity, Workable, JazzHR, PeopleAdmin, Phenom, Avature, Eightfold or USAJOBS.
+BambooHR, ClearCompany, Breezy, Recruitee, Cornerstone, Taleo, Clinch, Paycor, ADP, Dayforce, DirectEmployers, Oracle, SuccessFactors, UKG, Paylocity, Workable, JazzHR, PeopleAdmin, Phenom, Avature, Eightfold or USAJOBS.
 `data/hints.json` holds addresses worth trying first. A plain careers page is read directly. A national GovernmentJobs search follows.
 
 ## What a run may and may not change
@@ -38,6 +38,17 @@ Install Python 3.12, download this folder and open `start-windows.bat` or `start
     python -m pipeline.run              # full search in the terminal
     python -m pipeline.run --only rsg   # one employer
     python -m pipeline.run --failed     # only employers not read yet
+
+### Reading the employers that refuse GitHub
+
+Many websites refuse visits from cloud servers such as GitHub's, although they open normally at home. To read them from your own computer:
+
+1. Install [GitHub Desktop](https://desktop.github.com) and [Python](https://www.python.org/downloads/), clone this repository, and press **Fetch origin / Pull origin**.
+2. Open `read-from-home.bat` (Windows) or `read-from-home.command` (Mac) and wait for "Done".
+3. In GitHub Desktop, press **Commit to main** and **Push origin**. The website updates in about a minute.
+
+Jobs found this way stay on the website when a later weekly search cannot reach the employer; each keeps the date it was last seen.
+Once a month is enough. If a site also refuses at home, or its robots.txt says no, it is left alone.
 
 `docker compose up` uses PostgreSQL and runs daily by itself (set `POSTGRES_PASSWORD` in `.env`). `schema.sql` is the database schema.
 Tests: `python -m pytest`.

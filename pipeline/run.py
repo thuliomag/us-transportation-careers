@@ -39,6 +39,7 @@ def check(e,conf,js,old):
     n,src=X.discover(e,js,starts)
     n=tune(n,e)
     if n==c: raise first
+    if not X.owns(e,n): raise RuntimeError("The job board linked from the official website belongs to another organization")
     return n,ADAPTERS[n["ats"]](n),src
 def still_open(j):
     """For boards that can only be searched by keyword: open the posting itself before calling it gone."""
@@ -49,7 +50,7 @@ def still_open(j):
         return True if j["official_job_title"][:25].lower() in t else None
     except Exception as x: return False if getattr(getattr(x,"response",None),"status_code",0) in(404,410) else None
 HINTS=load("hints.json",{})      # addresses worth trying first; each is used only if it answers with postings
-def strict(e): return e.get("track") in("aviation","finance_pt") or e["employer_type"] in("International Organization","Development Bank")
+def strict(e): return e.get("track") in("aviation","finance_pt") or e.get("worldwide") or e["employer_type"] in("International Organization","Development Bank")
 def wanted(raw,e):
     d=raw.get("_text") or raw.get("description") or ""
     m=re.search(r"/job/(.+)",raw["url"]); w=re.sub(r"\W+","-",raw["title"]).strip("-")[:12]      # some addresses start with the city

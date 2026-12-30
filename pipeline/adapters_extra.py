@@ -5,6 +5,7 @@ from urllib.parse import urljoin, urlparse, parse_qs, quote
 import requests; from bs4 import BeautifulSoup
 from pipeline.adapters import UA, get, text, pay, ADAPTERS, parse_neogov
 from pipeline import classify as C
+from pipeline import records as R
 KEYWORDS=["transportation","mobility","transit","traffic","travel demand"]
 JOBWORD=re.compile(r"planner|engineer|analyst|manager|model(l)?er|scientist|director|specialist|coordinator|researcher|research|postdoc|economist|associate|fellow|\blead\b|administrator|consultant|professor|officer",re.I)
 WALL=re.compile(r"verify (that )?you are (a )?human|just a moment|access denied|request was blocked|captcha|unusual traffic",re.I)
@@ -48,13 +49,19 @@ def page(u,js=False):
     if WALL.search(text(h)[:600]): raise RuntimeError("The site asks for a human check or blocks robots")
     return h,f
 
+def label(a):
+    """(title, place) of a job link. Many sites put title, place and job type inside the same link, as separate pieces."""
+    g=a.find(["h1","h2","h3","h4","h5","h6"]); parts=[re.sub(r"\s+"," ",x) for x in a.stripped_strings]; whole=re.sub(r"\s+"," ",a.get_text(" ",strip=True))
+    t=re.sub(r"\s+"," ",g.get_text(" ",strip=True)) if g else next((x for x in parts if len(x)>5 and C.ROLE.search(x)),"") if len(parts)>1 else whole
+    if len(t)<6 or not C.ROLE.search(t) or (not g and len(parts)>1 and not any(R.SPOT.search(x) or re.fullmatch(r"(?i)(full|part)[- ]?time|remote|hybrid|location\W*|career area\W*.*",x) for x in parts if x!=t)): return whole,None
+    rest=" ; ".join(x for x in parts if x not in t); m=R.SPOT.search(rest); return t,m and f"{m[1]}, {R.STATES.get(m[2],m[2])}"
 def links(h,base,pattern):
     """Every anchor whose address matches; the link text is the job title."""
     out={}
     for a in BeautifulSoup(h,"html.parser").find_all("a",href=True):
-        m=re.search(pattern,a["href"]); t=a.get_text(" ",strip=True)
+        m=re.search(pattern,a["href"]); t,place=label(a)
         if not m or len(t)<6 or t.lower() in("apply now","view job","read more","learn more","apply"): continue
-        box=a.find_parent(["tr","li","article"]); out.setdefault(m[1],dict(official_job_id=m[1],title=t[:200],url=urljoin(base,a["href"]).split("?")[0] if "?" in a["href"] and m[1] in a["href"].split("?")[0] else urljoin(base,a["href"]),location=None,**pay(box.get_text(" ",strip=True) if box else "")))
+        box=a.find_parent(["tr","li","article"]); out.setdefault(m[1],dict(official_job_id=m[1],title=t[:200],url=urljoin(base,a["href"]).split("?")[0] if "?" in a["href"] and m[1] in a["href"].split("?")[0] else urljoin(base,a["href"]),location=place,**pay(box.get_text(" ",strip=True) if box else "")))
     return out
 def by_keyword(c,make,pattern,js=False):
     out={}
@@ -149,7 +156,7 @@ def body(h):
     b=BeautifulSoup(h,"html.parser"); [x.decompose() for x in b.find_all(["nav","header","footer","script","style","noscript"])]; return text(str(b.find("main") or b))
 def generic(c):
     """A careers page with no recognised hiring system. It only counts as read when it shows real postings or says there are none."""
-    js=c.get("js",False); h,f=page(c["url"],js); out={}; proof=False; own=urlparse(f).path.rstrip("/"); cand={}; listpage=bool(re.search(r"job|career|employ|opening|position|opportunit|vacanc|recruit|requisition",f,re.I)) or bool(BOARD.search(f))
+    js=c.get("js",False); h,f=page(c["url"],js); out={}; PLACE={}; proof=False; own=urlparse(f).path.rstrip("/"); cand={}; listpage=bool(re.search(r"job|career|employ|opening|position|opportunit|vacanc|recruit|requisition",f,re.I)) or bool(BOARD.search(f))
     pages=[(h,f)]; seen={f.split("#")[0]}
     for _ in range(5):
         nx=next((v for a in BeautifulSoup(pages[-1][0],"html.parser").find_all("a",href=True) for v in[urljoin(pages[-1][1],a["href"]).split("#")[0]] if v not in seen and urlparse(v).netloc==urlparse(f).netloc and (re.fullmatch(r"(next|next page|older|›|»|>|→)\W*",a.get_text(" ",strip=True).lower()) or "next" in (a.get("rel") or []) or re.search(r"\bnext\b",(a.get("aria-label") or "").lower())) and v.startswith("http")),None)
@@ -158,7 +165,7 @@ def generic(c):
         try: pages.append(page(nx,js))
         except Exception: break
     for a,f in [(a,g) for k,g in pages for a in BeautifulSoup(k,"html.parser").find_all("a",href=True)]:
-        t=re.sub(r"\s+"," ",a.get_text(" ",strip=True)); u=urljoin(f,a["href"]).split("#")[0]; pdf=bool(re.search(r"\.(pdf|docx?)(\?|$)",u,re.I))
+        t,place=label(a); u=urljoin(f,a["href"]).split("#")[0]; PLACE.setdefault(u,place); pdf=bool(re.search(r"\.(pdf|docx?)(\?|$)",u,re.I))
         if DULL.match(t):
             t=""
             for p in list(a.parents)[:5]:
@@ -179,7 +186,7 @@ def generic(c):
                 b=text(page(u)[0]); ok=jobish(b)
                 if not ok and js and tries<5: tries+=1; b=text(page(u,True)[0]); ok=jobish(b)
             if not ok: continue
-            proof=True; out[u]=dict(official_job_id=re.sub(r"\W+","-",urlparse(u).path+urlparse(u).query).strip("-")[-90:] or "page",title=t,url=u,location=None,description=b[:3000],**({"_text":b} if b else {}),**pay(b))
+            proof=True; out[u]=dict(official_job_id=re.sub(r"\W+","-",urlparse(u).path+urlparse(u).query).strip("-")[-90:] or "page",title=t,url=u,location=PLACE.get(u),description=b[:3000],**({"_text":b} if b else {}),**pay(b))
         except Exception: continue
     f=pages[0][1]; b=body(h)
     if not proof and listpage and js and len(b)<45: proof=True          # an employment page with nothing on it
@@ -250,6 +257,15 @@ def named(e,h):
     """Guards against a wrong or expired web address: the page must mention a distinctive word of the name."""
     w=[x for x in re.findall(r"[a-z]{3,}|[A-Z]{2,}",e["employer_name"].replace("&"," ")) if 1]; w={x.lower() for x in re.findall(r"[A-Za-z]{3,}",e["employer_name"])}-STOP; t=text(h).lower(); ini="".join(x[0] for x in re.findall(r"[A-Z][a-z]+",e["employer_name"])).lower(); dom=re.sub(r"^www\.","",urlparse(e.get("official_website") or "").netloc).split(".")[0].lower()
     return not w or any(x in t for x in w) or any(len(x)>3 and re.search(rf"\b{re.escape(x)}\b",t) for x in(ini,dom))
+SLUG=("neogov","greenhouse","lever","jobvite","jazzhr","dejobs","clearcompany","breezy","bamboohr","workable","ashby","recruitee","smartrecruiters")
+def owns(e,c):
+    """A site can link to a contractor's or partner's job board. A board with a readable name has to carry the employer's name, or name the employer on its page."""
+    if c["ats"] not in SLUG: return True
+    k=re.sub(r"\W","",str(c.get("board") or c.get("agency") or c.get("base") or "").lower()); name=re.sub(r"\s*\(.*?\)","",e["employer_name"]).strip()
+    w={x.lower() for x in re.findall(r"[A-Za-z]{3,}",name)}-STOP-{x.lower() for n in R.STATES for x in n.split()}; ini="".join(x[0] for x in re.findall(r"[A-Z][A-Za-z]*",name)).lower(); dom=[x for x in re.sub(r"^www\.","",urlparse(e.get("official_website") or "").netloc).split(".")[:-1] if len(x)>2 and x not in("com","gov","state","www")]
+    if any(x in k for x in w) or (len(ini)>2 and ini in k) or any(x in k for x in dom): return True
+    try: return name.lower() in text(page({"neogov":"https://www.governmentjobs.com/careers/{}","greenhouse":"https://job-boards.greenhouse.io/{}","lever":"https://jobs.lever.co/{}","jobvite":"https://jobs.jobvite.com/{}/jobs","jazzhr":"https://{}.applytojob.com/apply"}[c["ats"]].format(c.get("board") or c.get("agency")))[0]).lower()
+    except Exception: return False
 def sitemap(f):
     """Careers pages listed in the site's own map."""
     o=urlparse(f); root=f"{o.scheme}://{o.netloc}"; todo=[root+"/sitemap.xml"]; hit=[]; n=0
