@@ -12,11 +12,11 @@ def load(n,default=None): p=D/n; return json.loads(p.read_text()) if p.exists() 
 def dump(n,rows): (D/n).write_text("[\n"+",\n".join(json.dumps(r,ensure_ascii=False) for r in rows)+"\n]\n" if isinstance(rows,list) else json.dumps(rows,ensure_ascii=False,indent=1)+"\n")
 FED={"us-department-of-transportation":"Department of Transportation","us-department-of-energy":"Department of Energy","turner-fairbank-highway-research-center":"Federal Highway","volpe-national-transportation-systems-center":"Volpe","office-of-the-assistant-secretary-for-research-and-technology":"Research and Technology","us-army-corps-of-engineers":"Army Corps of Engineers"}
 COMPLETE={"greenhouse","lever","clearcompany","ashby","bamboohr","jobvite","ultipro","paylocity","workable","recruitee","breezy","jazzhr"}      # the whole board is read, so an absent job really is gone
-TRACKS=dict(aviation=["customer insights","survey","data scientist","operations research","network planning","forecasting","research scientist","economist"],finance_pt=["data scientist","analytics","economist","research","Portuguese"],finance=X.KEYWORDS+["Portuguese","Brazil"])
+TRACKS=dict(general=X.KEYWORDS+["survey methodologist"],freight=["data scientist","operations research","network planning","economist","transportation planning"],aviation=["customer insights","survey","data scientist","operations research","network planning","forecasting","research scientist","economist"],finance_pt=["data scientist","analytics","economist","research","Portuguese"],finance=X.KEYWORDS+["Portuguese","Brazil"])
 def tune(c,e):
     t=e.get("track")
     if not t: return c
-    if c["ats"] in("workday","dejobs","successfactors","icims","phenom","avature","eightfold","oracle","peopleadmin"): c={**c,"queries":TRACKS[t]}
+    if c["ats"] in("workday","csod","taleo","clinch","google","dejobs","successfactors","icims","phenom","avature","eightfold","oracle","peopleadmin"): c={**c,"queries":TRACKS[t]}
     return {**c,"track":t}
 def check(e,conf,js,old):
     """Returns (config, raw postings). Tries the remembered portal first and rediscovers it once if that fails."""
@@ -34,7 +34,7 @@ def check(e,conf,js,old):
         try:
             if g["ats"]=="neogov" and not X.named(e,get(f"https://www.governmentjobs.com/careers/{g['agency']}").text): continue
             g=tune(g,e); r=ADAPTERS[g["ats"]](g)
-            if r: return g,r,None
+            if r or g["ats"]=="generic": return g,r,None
         except Exception as x: err=err or x
     n,src=X.discover(e,js,starts)
     n=tune(n,e)
@@ -88,6 +88,8 @@ def _run(only=None,limit=None,js=True,workers=8,now=None,failed=False,shard=None
     by={e["employer_id"]:e for e in E}     # rules get better over time: drop earlier automatic finds that no longer pass
     J={i:j for i,j in J.items() if j.get("classified_by")!="title rules" or j["employer_id"] in by and C.is_relevant(j["official_job_title"],j.get("description") or "",by[j["employer_id"]].get("track")) and (j.get("state") or in_us(j.get("location_note") or (j.get("description") or "")[:3000]))}
     todo=[e for e in E if (not only or e["employer_id"] in only) and (not failed or not e["search_status"].startswith("Searched") or e.get("last_error"))][:limit]; todo.sort(key=lambda e:e.get("last_checked") or ""); res={}; t0=time.time(); PROGRESS['total']=len(todo)
+    from collections import Counter
+    cfgs=[(i,json.dumps({a:b for a,b in c.items() if a in("ats","host","base","board","tenant")},sort_keys=True)) for i,c in conf.items() if c["ats"] in("workday","icims","ultipro","oracle","greenhouse","lever") ]; many=Counter(k for _,k in cfgs); X.TAKEN.clear(); X.TAKEN.update({k:i for i,k in cfgs if many[k]==1})
     KNOWN.clear(); KNOWN.update((j["employer_id"],norm(j["official_job_id"])) for j in J.values() if j.get("evidence")=="full" or j.get("classified_by")!="title rules")
     def one(e):
         X.budget(420)
@@ -134,7 +136,7 @@ def _run(only=None,limit=None,js=True,workers=8,now=None,failed=False,shard=None
         else:
             conf[e["employer_id"]]=a; touched={put(r,e) for r in raws}-{None}; e.pop("last_error",None); e.pop("last_failed",None)
             if src: e["careers_url"]=src
-            e.update(ats_provider=e.get("ats_provider") or {"neogov":"NEOGOV","usajobs_web":"USAJOBS","icims":"iCIMS","bamboohr":"BambooHR","generic":"Own website"}.get(a["ats"],a["ats"].title()),link_checked=True,last_checked=now)
+            e.update(ats_provider=e.get("ats_provider") or {"neogov":"NEOGOV","usajobs_web":"USAJOBS","icims":"iCIMS","bamboohr":"BambooHR","generic":"Own website","csod":"Cornerstone","taleo":"Taleo","clinch":"PageUp","paycor":"Paycor","google":"Own website","adp":"ADP","ultipro":"UKG"}.get(a["ats"],a["ats"].title()),link_checked=True,last_checked=now)
             hist.append(dict(employer_id=e["employer_id"],search_timestamp=now,search_success=True,search_result_count=len(raws)))
             e["_n"]=len(raws)
         for j in live:

@@ -10,7 +10,7 @@ TITLE_RULES = [(r"travel (demand )?model|demand model|forecast|modeler","Travel 
  (r"transit|bus rapid|rail plan|service plan","Transit Planning"),(r"schedul","Transit Operations"),(r"regional plan","Regional Planning"),(r"urban|city plan|land use","Urban Planning"),(r"freight|goods movement","Freight"),
  (r"econom","Transportation Economics"),(r"policy","Transportation Policy"),(r"autonomous|automated vehicle|\bAV\b","Autonomous Vehicles"),(r"connected vehicle|intelligent transportation|\bITS\b","Connected Vehicles"),
  (r"simulation|digital twin|micro.?sim","Transportation Simulation"),(r"traffic|transportation engineer","Traffic Engineering"),(r"\bGIS\b|geospatial","GIS"),(r"machine learning|\bAI\b","AI / Machine Learning"),
- (r"postdoc|research","Transportation Research"),(r"electrif|\bEV\b|charging","Transportation Electrification"),(r"bicycle|pedestrian|active transp|micromobil","Micromobility"),(r"survey","Survey Design / Collection"),
+ (r"postdoc|research","Transportation Research"),(r"electrif|\bEV\b|charging","Transportation Electrification"),(r"bicycle|pedestrian|active transp|micromobil","Micromobility"),(r"survey|behaviou?ral (scien|research)","Survey Design / Collection"),
  (r"transportation (planner|planning)|mobility plan|transportation analyst","Transportation Planning")]
 RELEVANT = re.compile(r"transport(?!er)|\btransit\b|mobility|traffic(?!k)|travel (demand|model|behavior|forecast)|freight|regional plann|corridor|active transp|micromobil|multimodal|vision zero|long.range plan",re.I)
 FAMILY = re.compile(r"data scien|research scien|researcher|postdoc|model(l)?er|econom|policy|planner|operations research|simulation|applied scien|statistic|geospatial|behavior(al)? scien",re.I)
@@ -22,16 +22,20 @@ MULT = {"annual":1,"monthly":12,"biweekly":26,"weekly":52,"hourly":2080}
 # Two extra fields the candidate asked for. Each has its own idea of a relevant title.
 AIR=re.compile(r"(customer|passenger|travell?er|consumer|guest|market|user|ux|cx|behaviou?r\w*) (experience |digital )?(\w+ )?(insight|research|analytic|science|intelligence|listening|behavio)|voice of (the )?customer|survey|behaviou?ral|data scien|decision scien|operations research|\bOR\b (scientist|analyst)|network (planning|strategy|analy)|schedule planning|demand (forecast|model|plan)|revenue (management|analy|scien)|pricing (scien|analy)|forecast|airport plann|aviation (plann|research|analy|econom|consult|forecast)|air(line|port|space)? (plann|econom|research|analy)|air service|research scien|econom(ist|ics)|statistic|urban air mobility|advanced air mobility|airspace|ecosystem analyst|market analy|mobility",re.I)
 FIN=re.compile(r"data scien|data analy|analytics|quantitative|\bquant\b|econom(ist|ic)|statistic|research(er)? |research$|(customer|user|market|consumer|credit|business|investment|strategy|product|risk|pricing) (insight|research|analy|model)|modeling|modell?er|forecast|decision scien|machine learning|applied scien|project finance|infrastructure (finance|invest|research)|geospatial",re.I)
+FRT=re.compile(r"data scien|operations research|network (plan|design|model|strateg|optimi)|forecast|econom|statistic|research|transportation (plan|model|analy|polic|data|strateg)|decision scien|public (policy|affairs) analy|simulation|optimi[sz]ation|geospatial|pricing (analy|scien)",re.I)
+SURVEY=re.compile(r"survey (method|scien|stat|research|design|manager|director)|travel survey|survey (?:and|&) |behaviou?ral (scien|research|econom)",re.I)
 NOT_AIR=re.compile(r"supply chain|procure|manufactur|mainten|avionics|propulsion|aerodynam|software|embedded|flight (attendant|test|ops)|pilot|weapon|missile|cyber|tooling|quality|wiring|materials|stress|demand planner|production|payload|satellite|systems? engineer|test engineer|tax|audit",re.I)
 NOT_FIN=re.compile(r"software|infrastructure engineer|devops|security|\btax\b|audit|\bAML\b|\bKYC\b|compliance|teller|loan officer|help ?desk|customer support|branch",re.I)
 PT=re.compile(r"(fluen|proficien|speak|bilingual|language|knowledge|command|written|verbal|native|skills?)[^.]{0,80}\bportuguese\b|\bportuguese\b[^.]{0,60}(fluen|proficien|speak|required|preferred|a plus|desirable|language|skills|advantage)",re.I)
-ROLE=re.compile(r"planner|engineer|analyst|manager|model(l)?er|scientist|director|specialist|coordinator|researcher|research|postdoc|economist|fellow|\blead\b|leader|administrator|consultant|professor|officer|supervisor|strategist|president|\bvp\b|developer|controller|associate|scholar",re.I)
+ROLE=re.compile(r"planner|ologist\b|statistician|expert\b|engineer|analyst|manager|model(l)?er|scientist|director|specialist|coordinator|researcher|research|postdoc|economist|fellow|\blead\b|leader|administrator|consultant|professor|officer|supervisor|strategist|president|\bvp\b|developer|controller|associate|scholar",re.I)
 def is_relevant(title, text="", track=None):
     """A clear transportation title, or a research/data/policy title whose text is genuinely about transportation."""
     title=STRIP.sub(" ",title)
     if not ROLE.search(title) or re.search(r"case study|transport officer|safety officer|call center|warranty|funding opportunit|\bfunds?$",title,re.I): return False
     if EXCLUDE.search(title) or re.search(r"\b0\s*(-|–|to)\s*[1-3]\+? years",text or ""): return False
     if track=="aviation": return bool(AIR.search(title) and not NOT_AIR.search(title) and not re.search(r"spare parts|parts (forecast|planning|inventory)|inventory forecast|supply chain organization",text or "",re.I))
+    if track=="freight": return bool(FRT.search(title) and not NOT_AIR.search(title))
+    if track=="general" and SURVEY.search(title): return True
     if track=="finance_pt": return bool(FIN.search(title) and not NOT_FIN.search(title))
     if track=="finance" and FIN.search(title) and not NOT_FIN.search(title) and PT.search(title+" "+(text or "")): return True
     return bool(RELEVANT.search(title) or (FAMILY.search(title) and len({x.group(0).lower() for x in CONTEXT.finditer(text or "")})>=2))

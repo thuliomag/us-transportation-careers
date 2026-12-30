@@ -54,7 +54,7 @@ def links(h,base,pattern):
     for a in BeautifulSoup(h,"html.parser").find_all("a",href=True):
         m=re.search(pattern,a["href"]); t=a.get_text(" ",strip=True)
         if not m or len(t)<6 or t.lower() in("apply now","view job","read more","learn more","apply"): continue
-        box=a.find_parent(["tr","li","article"]); out.setdefault(m[1],dict(official_job_id=m[1],title=t[:200],url=urljoin(base,a["href"]).split("?")[0] if "?" in a["href"] and "id=" not in a["href"].lower() else urljoin(base,a["href"]),location=None,**pay(box.get_text(" ",strip=True) if box else "")))
+        box=a.find_parent(["tr","li","article"]); out.setdefault(m[1],dict(official_job_id=m[1],title=t[:200],url=urljoin(base,a["href"]).split("?")[0] if "?" in a["href"] and m[1] in a["href"].split("?")[0] else urljoin(base,a["href"]),location=None,**pay(box.get_text(" ",strip=True) if box else "")))
     return out
 def by_keyword(c,make,pattern,js=False):
     out={}
@@ -125,9 +125,23 @@ def tidy(j):
         j["title"]=re.sub(r"\s*(Req ?id|Requisition).*$|\s*\([^)]*\)\s*$","",t,flags=re.I).strip(" ,-–")
     return j
 def _dejobs(c): return by_keyword(c,lambda q:f"{c['base']}/jobs/?q={quote(q)}",r"/([0-9A-Fa-f]{32})/job",True)
+def csod(c): return by_keyword(c,lambda q:f"https://{c['host']}/ux/ats/careersite/{c['site']}/home?c={c['c']}&sq={quote(q)}",r"/requisition/(\d+)",True)
+def taleo(c): return by_keyword(c,lambda q:f"https://{c['host']}/careersection/{c['section']}/jobsearch.ftl?lang=en&keyword={quote(q)}",r"jobdetail\.ftl\?job=([\w-]+)",True)
+def clinch(c):
+    """PageUp career sites (jobs/search). Read page by page because their keyword box is applied by the browser."""
+    out={}
+    for q in c.get("queries",["transportation","mobility","traffic"]):
+        for n in (1,2,3):
+            h,f=page(f"{c['base']}/jobs/search?page={n}&query={quote(q)}",True); new={k:v for k,v in links(h,f,r"/jobs/(?!search|saved)([\w-]{12,})/?$").items() if k not in out}
+            if not new: break
+            out.update(new)
+    if not out: raise RuntimeError("Careers page opened, but its list of openings could not be recognised")
+    return list(out.values())
+def paycor(c): h,f=page(f"https://recruitingbypaycor.com/career/CareerHome.action?clientId={c['client']}",True); return list(links(h,f,r"[?&]id=(\w{8,})").values())
+def google(c): return by_keyword(dict(queries=c.get("queries",["transportation","mobility data scientist","travel demand","maps traffic research"])),lambda q:f"https://www.google.com/about/careers/applications/jobs/results?q={quote(q)}&location=United%20States",r"jobs/results/(\d+)-",True)
 def dayforce(c): h,f=page(f"https://jobs.dayforcehcm.com/{c['path']}",True); return list(links(h,f,r"/jobs/(\d+)").values())
 def jobish(b): return sum(bool(re.search(w,b,re.I)) for w in(r"qualif|requirements",r"\bapply\b|application",r"salary|compensation|benefits|\$\d",r"responsibilit|duties|you will",r"full.time|part.time|position"))>=4
-NONE_OPEN=re.compile(r"(do|does) not (currently )?have any|none (currently|at this time)|\bno (\w+[ -]){0,4}(openings?|positions?|vacanc\w+|opportunities|postings?|jobs)\b|not (currently |actively |presently )*(hiring|accepting (job )?applications|recruiting)|(0|zero) (jobs|openings|results|positions)|check back (later|soon|for|again)|fully staffed|no results (were )?found|nothing (is )?(currently )?(available|open)|don.?t have any (open|current|job)",re.I)
+NONE_OPEN=re.compile(r"(openings|positions):?\s*(none|false)\b|(do|does) not (currently )?have any|none (currently|at this time)|\bno (\w+[ -]){0,4}(openings?|positions?|vacanc\w+|opportunities|postings?|jobs)\b|not (currently |actively |presently )*(hiring|accepting (job )?applications|recruiting)|(0|zero) (jobs|openings|results|positions)|check back (later|soon|for|again)|fully staffed|no results (were )?found|nothing (is )?(currently )?(available|open)|don.?t have any (open|current|job)",re.I)
 JOBWORD2=re.compile(JOBWORD.pattern+r"|supervisor|operator|technician|mechanic|intern\b|internship|assistant|clerk|driver|worker|representative|accountant|attorney|inspector|chief|designer|developer|nurse|custodian|foreman|trainee|superintendent|planning|laborer|coordinator|president|controller|auditor|buyer|architect|programmer|agent|dispatcher|electrician|welder|cleaner",re.I)
 NAV=re.compile(r"board of|directory|research (center|reports|library|areas)|director.s (update|corner|report|message)|privacy|our (team|leadership|research|people)|administrator.s|login|sign in|committee|scholarship|meet (the|our)|staff list|about |contact|executive leadership",re.I)
 DULL=re.compile(r"^(apply( now| here| online)?|(view|see|read|full|download|printable|open)?\W*(the |full |complete )?(job|position)?\W*(description|details?|posting|announcement|more|pdf|job|printable)?|learn more|view)$",re.I)
@@ -136,13 +150,21 @@ def body(h):
 def generic(c):
     """A careers page with no recognised hiring system. It only counts as read when it shows real postings or says there are none."""
     js=c.get("js",False); h,f=page(c["url"],js); out={}; proof=False; own=urlparse(f).path.rstrip("/"); cand={}; listpage=bool(re.search(r"job|career|employ|opening|position|opportunit|vacanc|recruit|requisition",f,re.I)) or bool(BOARD.search(f))
-    for a in BeautifulSoup(h,"html.parser").find_all("a",href=True):
+    pages=[(h,f)]; seen={f.split("#")[0]}
+    for _ in range(5):
+        nx=next((v for a in BeautifulSoup(pages[-1][0],"html.parser").find_all("a",href=True) for v in[urljoin(pages[-1][1],a["href"]).split("#")[0]] if v not in seen and urlparse(v).netloc==urlparse(f).netloc and (re.fullmatch(r"(next|next page|older|›|»|>|→)\W*",a.get_text(" ",strip=True).lower()) or "next" in (a.get("rel") or []) or re.search(r"\bnext\b",(a.get("aria-label") or "").lower())) and v.startswith("http")),None)
+        if not nx: break
+        seen.add(nx)
+        try: pages.append(page(nx,js))
+        except Exception: break
+    for a,f in [(a,g) for k,g in pages for a in BeautifulSoup(k,"html.parser").find_all("a",href=True)]:
         t=re.sub(r"\s+"," ",a.get_text(" ",strip=True)); u=urljoin(f,a["href"]).split("#")[0]; pdf=bool(re.search(r"\.(pdf|docx?)(\?|$)",u,re.I))
         if DULL.match(t):
             t=""
             for p in list(a.parents)[:5]:
                 g=p.find(["h2","h3","h4","h5","h6","strong","b"]) if p.name not in("body","html","main") else None
                 if g and JOBWORD2.search(g.get_text()): t=re.sub(r"\s+"," ",g.get_text(" ",strip=True)); break
+            if not t and not pdf and re.search(r"/\d*-?[a-z]+(-[a-z0-9]+)+/?$",u): t=re.sub(r"^\d+-","",u.rstrip("/").rsplit("/",1)[-1]).replace("-"," ").title()
             if not t and pdf: t=re.sub(r"[_+%20-]+"," ",re.sub(r"\.(pdf|docx?).*","",u.rsplit("/",1)[-1],flags=re.I)); t=re.sub(r"\s*(final|updated|posting|job|description|jd|\d{4,}|(january|february|march|april|may|june|july|august|september|october|november|december)\s*\d*)\b"," ",t,flags=re.I).strip()
         if not(5<len(t)<140) or not u.startswith("http") or (urlparse(u).path.rstrip("/")==own and "?" not in u) or not JOBWORD2.search(t) or NAV.search(t) or re.search(r"linkedin|facebook|twitter|mailto|instagram|youtube",u): continue
         cand.setdefault(u,t)
@@ -159,7 +181,8 @@ def generic(c):
             if not ok: continue
             proof=True; out[u]=dict(official_job_id=re.sub(r"\W+","-",urlparse(u).path+urlparse(u).query).strip("-")[-90:] or "page",title=t,url=u,location=None,description=b[:3000],**({"_text":b} if b else {}),**pay(b))
         except Exception: continue
-    b=body(h)
+    f=pages[0][1]; b=body(h)
+    if not proof and listpage and js and len(b)<45: proof=True          # an employment page with nothing on it
     if not proof and listpage and len(b)>400 and (jobish(b) or BOARD.search(f)):      # postings written out on the page itself
         for g in BeautifulSoup(h,"html.parser").find_all(["h2","h3","h4","h5","strong","summary","button","a"]):
             t=re.sub(r"\s+"," ",g.get_text(" ",strip=True)).strip(" :–-")
@@ -181,7 +204,7 @@ def amazon(c):
     for q in ["transportation planning","transportation science","network planning transportation"]:
         for j in get("https://www.amazon.jobs/en/search.json",params=dict(base_query=q,country="USA",result_limit=100)).json()["jobs"]: out[j["id_icims"]]=dict(official_job_id=j["id_icims"],title=j["title"],url="https://www.amazon.jobs"+j["job_path"],location=(j.get("normalized_location") or "").replace(", USA",""),description=text(j.get("description")))
     return list(out.values())
-ADAPTERS.update(amazon=amazon,dejobs=dejobs,adp=adp,ultipro=ultipro,paylocity=paylocity,workable=workable,recruitee=recruitee,breezy=breezy,jazzhr=jazzhr,peopleadmin=peopleadmin,phenom=phenom,avature=avature,eightfold=eightfold,dayforce=dayforce,clearcompany=clearcompany,successfactors=successfactors,icims=icims,jobvite=jobvite,ashby=ashby,bamboohr=bamboohr,oracle=oracle,usajobs_web=usajobs_web,generic=generic)
+ADAPTERS.update(amazon=amazon,csod=csod,taleo=taleo,clinch=clinch,paycor=paycor,google=google,dejobs=dejobs,adp=adp,ultipro=ultipro,paylocity=paylocity,workable=workable,recruitee=recruitee,breezy=breezy,jazzhr=jazzhr,peopleadmin=peopleadmin,phenom=phenom,avature=avature,eightfold=eightfold,dayforce=dayforce,clearcompany=clearcompany,successfactors=successfactors,icims=icims,jobvite=jobvite,ashby=ashby,bamboohr=bamboohr,oracle=oracle,usajobs_web=usajobs_web,generic=generic)
 
 SIGNS=[(r"https?://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:wday/cxs/[\w-]+/)?(?:[a-z]{2}-[A-Z]{2}/)?([\w-]+)",lambda m:dict(ats="workday",host=f"{m[1]}.{m[2]}.myworkdayjobs.com",tenant=m[1],site=m[3],queries=KEYWORDS)),
  (r"(?:governmentjobs|schooljobs)\.com/careers/([\w-]+)",lambda m:None if m[1]=="home" else dict(ats="neogov",agency=m[1])),
@@ -199,24 +222,42 @@ SIGNS=[(r"https?://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:wday/cxs/[\w-]+/)?(?
  (r"(https?://[\w-]+\.peopleadmin\.com)",lambda m:None if "//www." in m[1] else dict(ats="peopleadmin",base=m[1].replace("http:","https:"))),
  (r"workforcenow\.adp\.com/[^\"' ]*?[?&]cid=([\w-]+)(?:[^\"' ]*?ccId=(\w+))?",lambda m:dict(ats="adp",cid=m[1],cc=m[2] or "19000101_000001")),
  (r"(https?://(?!www\.)[\w-]+\.jobs)(?=[/\"'?# ]|$)",lambda m:None if "amazon.jobs" in m[1] else dict(ats="dejobs",base=m[1])),
+ (r"https?://([\w-]+\.csod\.com)/ux/ats/careersite/(\d+)/home\?c=([\w-]+)",lambda m:dict(ats="csod",host=m[1],site=m[2],c=m[3])),
+ (r"https?://([\w-]+\.taleo\.net)/careersection/([\w-]+)/",lambda m:None if m[2] in("theme","iam") else dict(ats="taleo",host=m[1],section=m[2])),
+ (r"recruitingbypaycor\.com/career/\w+\.action\?[^\"' ]*?clientId=(\w+)",lambda m:dict(ats="paycor",client=m[1])),
  (r"jobs\.dayforcehcm\.com/((?:[a-z]{2}-[A-Z]{2}/)?[\w-]+/[\w-]+)",lambda m:dict(ats="dayforce",path=m[1])),
  (r"(https?://[\w-]+\.avature\.net/(?:[a-z]{2}_[A-Z]{2}/)?[\w-]+)",lambda m:dict(ats="avature",base=m[1])),
  (r"https?://([\w-]+)\.eightfold\.ai/careers\?[^\"' ]*domain=([\w.-]+)",lambda m:dict(ats="eightfold",host=m[1]+".eightfold.ai",domain=m[2]))]
 # hiring systems without their own reader: the board address itself is read as a page
-BOARD=re.compile(r"taleo\.net|paycomonline|workforcenow\.adp|recruiting\.adp|myjobs\.adp|csod\.com|pageuppeople|interfolio|rippling\.com|teamtailor|applicantpro|isolvedhire|applicantstack|hirebridge|selectminds|silkroad|gupy\.io|kula\.ai|myjobs\.adp|oplign|brassring|kronos|saashr|applitrack|eightfold|jobapscloud|calcareers|calopps|hrsmart|prismhr|trakstar|recruiterbox|hiringthing|gusto\.com/boards|zohorecruit|jobaps",re.I)
-def detect(h,url=""):
+BOARD=re.compile(r"hibob|inhire\.app|taleo\.net|paycomonline|workforcenow\.adp|recruiting\.adp|myjobs\.adp|csod\.com|pageuppeople|interfolio|rippling\.com|teamtailor|applicantpro|isolvedhire|applicantstack|hirebridge|selectminds|silkroad|gupy\.io|kula\.ai|myjobs\.adp|oplign|brassring|kronos|saashr|applitrack|eightfold|jobapscloud|calcareers|calopps|hrsmart|prismhr|trakstar|recruiterbox|hiringthing|gusto\.com/boards|zohorecruit|jobaps",re.I)
+TAKEN={}
+def mine(c,me): k=json.dumps({a:b for a,b in c.items() if a in("ats","host","base","board","tenant")},sort_keys=True); return TAKEN.get(k,me)==me
+def detect(h,url="",me=None):
     s=H.unescape(url+" "+h).replace("\\/","/")
     for p,f in SIGNS:
         for m in re.finditer(p,s):
             c=f(m)
-            if c: return c
+            if c and (me is None or mine(c,me)): return c
     if url and re.search(r"cdn\.phenompeople|phenom-?people",s): p=re.match(r"(https?://[^/]+(?:/[a-z]{2,6}/[a-z]{2})?)",url)[1]; return dict(ats="phenom",base=p)
+    if url and re.search(r"/jobs/search/?$",urlparse(url).path) and re.search(r"career-pages\.com|clinch|pageuppeople",s): p=urlparse(url); return dict(ats="clinch",base=f"{p.scheme}://{p.netloc}")
     if re.search(r"rmkcdn\.successfactors|jobs2web",s) and url: p=urlparse(url); return dict(ats="successfactors",base=f"{p.scheme}://{p.netloc}")
 CAREER=re.compile(r"(search|see|view|browse|explore|find)( (all|our|current|open|available))* (jobs|openings|positions|opportunities)|open roles|career|employment|job (opening|opportunit|board|posting)|^jobs?$|join (us|our team)|work (with|for|at) |vacanc|opportunities|human resources|current openings|open positions",re.I)
 STOP=set("the of and for area metropolitan planning organization regional council government governments commission transportation association department state city county mpo cog study national company group us services center institute university".split())
 def named(e,h):
     """Guards against a wrong or expired web address: the page must mention a distinctive word of the name."""
-    w=[x for x in re.findall(r"[a-z]{3,}|[A-Z]{2,}",e["employer_name"].replace("&"," ")) if 1]; w={x.lower() for x in re.findall(r"[A-Za-z]{3,}",e["employer_name"])}-STOP; t=text(h).lower(); return not w or any(x in t for x in w)
+    w=[x for x in re.findall(r"[a-z]{3,}|[A-Z]{2,}",e["employer_name"].replace("&"," ")) if 1]; w={x.lower() for x in re.findall(r"[A-Za-z]{3,}",e["employer_name"])}-STOP; t=text(h).lower(); ini="".join(x[0] for x in re.findall(r"[A-Z][a-z]+",e["employer_name"])).lower(); dom=re.sub(r"^www\.","",urlparse(e.get("official_website") or "").netloc).split(".")[0].lower()
+    return not w or any(x in t for x in w) or any(len(x)>3 and re.search(rf"\b{re.escape(x)}\b",t) for x in(ini,dom))
+def sitemap(f):
+    """Careers pages listed in the site's own map."""
+    o=urlparse(f); root=f"{o.scheme}://{o.netloc}"; todo=[root+"/sitemap.xml"]; hit=[]; n=0
+    while todo and n<5:
+        u=todo.pop(0); n+=1
+        if not allowed(u): continue
+        try: x=get(u).text
+        except Exception: continue
+        L=re.findall(r"<loc>\s*([^<\s]+)",x); todo+=[l for l in L if l.endswith(".xml") and re.search("page|sitemap",l)][:4]
+        hit+=[l for l in L if re.search(r"/(careers?|jobs?|employment|join-?(us|our-team)|work-(with|for)-us|(job|career|employment)-(openings?|opportunit\w+)|open-positions|vacancies)[^/]*/?$",l,re.I)]
+    return sorted(set(hit),key=len)[:4]
 def discover(e,use_js=True,starts=()):
     seen=set(); q=[(u,1) for u in starts]; first=None; err=None
     if e.get("careers_url") and "governmentjobs.com" not in urlparse(e["careers_url"]).netloc: q.append((e["careers_url"],2))
@@ -229,7 +270,7 @@ def discover(e,use_js=True,starts=()):
     while q and len(seen)<14:
         u,d=q.pop(0); k=u.split("#")[0].rstrip("/")
         if k in seen: continue
-        seen.add(k); c=detect("",u)
+        seen.add(k); c=detect("",u,e.get("employer_id"))
         if c: return c,u
         try: h,f=page(u)
         except Exception as x:
@@ -243,7 +284,7 @@ def discover(e,use_js=True,starts=()):
             try: h,f=page(u,True)
             except Exception: pass
         if d==0 and not named(e,h): err=RuntimeError("The recorded website does not mention this organization"); continue
-        c=detect(h if d else "",f)
+        c=detect(h if d else "",f,e.get("employer_id"))
         if c: return c,f
         if d: pages.append(f)
         nxt=[]
@@ -251,13 +292,16 @@ def discover(e,use_js=True,starts=()):
             t=a.get_text(" ",strip=True); v=urljoin(f,a["href"])
             if v.startswith("http") and ((CAREER.search(t) or re.search(r"career|employment|/jobs?(/|$)|job-opp|vacanc",v,re.I)) or BOARD.search(v)) and not re.search(r"jobdetail|viewRequisition|/jobs/\d+\?|[?&]jobId=\d|linkedin|facebook|indeed|twitter|\.pdf$|/news/|/blog/",v): nxt.append((-1 if BOARD.search(v) or re.search(r"(search|see|view|browse|explore|find|current|open|available)( (all|our|current|open|available))* (jobs|openings|positions|opportunities|roles)",t,re.I) else 0 if re.search("career|job|employ",t,re.I) else 1,v))
         for _,v in sorted(set(nxt))[:8]: q.append((v,d+1))
+        if d==0 and not nxt:
+            try: q+=[(x,1) for x in sitemap(f)]
+            except Exception: pass
         if d==0 and not nxt: q+=[(urljoin(f,p),1) for p in("/careers","/jobs","/employment","/about/careers")]
     rank=lambda u:(not BOARD.search(u),not re.search(r"opening|opportunit|current|vacanc|positions|search|jobs",u,re.I),not re.search("career|employ|job",u,re.I)); last=None
     for u in sorted(dict.fromkeys(pages),key=rank)[:5]:
         for js in ((False,True) if use_js else (False,)):
             try:
                 if js:
-                    h,f=page(u,True); c=detect(h,f)
+                    h,f=page(u,True); c=detect(h,f,e.get("employer_id"))
                     if c: return c,u
                 g=dict(ats="generic",url=u,**({"js":True} if js else {})); generic(g); return g,u
             except Exception as x: last=x

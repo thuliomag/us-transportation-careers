@@ -74,3 +74,14 @@ def test_aviation_and_finance_rules():
     from pipeline import classify as C
     assert C.is_relevant("Analyst, Customer Experience Insights","","aviation") and not C.is_relevant("Analyst - Forecast Modeling","planning of spare parts forecasting","aviation")
     assert C.is_relevant("Senior Data Scientist","","finance_pt") and not C.is_relevant("Senior Software Engineer","","finance_pt") and not C.is_relevant("Senior Data Scientist","")
+
+def test_more_systems_and_discovery():
+    from pipeline import adapters_extra as X, classify as C
+    d=lambda h,me=None:X.detect(f'<a href="{h}">',"",me)
+    assert d("https://ab.csod.com/ux/ats/careersite/4/home?c=ab")["c"]=="ab" and d("https://ab.taleo.net/careersection/ex/jobsearch.ftl")["section"]=="ex"
+    assert d("https://recruitingbypaycor.com/career/CareerHome.action?clientId=8a78")["ats"]=="paycor"
+    X.TAKEN['{"ats": "greenhouse", "board": "other"}']="someone"; assert d("https://boards.greenhouse.io/other","me") is None and d("https://boards.greenhouse.io/other","someone"); X.TAKEN.clear()
+    u=_site({"/":"<p>INCOG serves Tulsa</p>","/sitemap.xml":"<urlset><url><loc>BASE/about/careers</loc></url></urlset>","/list":"<a href='/j/1'>Office Manager</a><a href='/list2'>Next</a>","/list2":"<a href='/j/2'>Senior Transportation Planner</a>","/j/1":POST,"/j/2":POST,"/about/careers":"<a href='/j/2'>Senior Transportation Planner</a>"})
+    assert X.named(dict(employer_name="Indian Nations Council of Governments",official_website="https://www.incog.org"),"<p>INCOG serves Tulsa</p>")
+    assert {r["title"] for r in X.generic(dict(url=u+"/list"))}=={"Office Manager","Senior Transportation Planner"}
+    assert C.is_relevant("Survey Methodologist","","general") and not C.is_relevant("Transportation Supervisor","","freight") and C.is_relevant("Network Planning Manager","","freight")
