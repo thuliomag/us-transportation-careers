@@ -115,7 +115,16 @@ def eightfold(c):
 def adp(c):
     d=get("https://workforcenow.adp.com/mascsr/default/careercenter/public/events/staffing/v1/job-requisitions",params={"cid":c["cid"],"ccId":c["cc"],"lang":"en_US","locale":"en_US","$top":"100"},headers={"Accept":"application/json"}).json(); base=f"https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid={c['cid']}&ccId={c['cc']}&lang=en_US"
     return [dict(official_job_id=str(j["itemID"]),title=j["requisitionTitle"],url=f"{base}&jobId={j.get('customFieldGroup',{}).get('stringFields',[{}])[0].get('stringValue') or j['itemID']}",location=re.sub(r", US$","",((((j.get("requisitionLocations") or [{}])[0].get("nameCode") or {}).get("shortName")) or "")) or None,date_posted=(j.get("postDate") or "")[:10] or None) for j in d.get("jobRequisitions",[])]
-def dejobs(c): return by_keyword(c,lambda q:f"{c['base']}/jobs/?q={quote(q)}",r"/([0-9A-Fa-f]{32})/job",True)
+def dejobs(c): return [tidy(j) for j in _dejobs(c)]
+def tidy(j):
+    """These sites run title, number and place together; the address holds the place on its own."""
+    m=re.search(r"\.jobs/([a-z0-9-]+?)-([a-z]{2,3})/[^/]+/[0-9A-Fa-f]{32}",j["url"])
+    if m:
+        city=m[1].replace("-"," ").title(); j["location"]=f"{city}, {m[2].upper()}"; t=re.sub(r"\s*,\s*[A-Z]{2,3}$","",j["title"]); n=len(city)
+        if re.sub(r"\W","",t[-n:]).lower()==re.sub(r"\W","",city).lower(): t=t[:-n]
+        j["title"]=re.sub(r"\s*(Req ?id|Requisition).*$|\s*\([^)]*\)\s*$","",t,flags=re.I).strip(" ,-–")
+    return j
+def _dejobs(c): return by_keyword(c,lambda q:f"{c['base']}/jobs/?q={quote(q)}",r"/([0-9A-Fa-f]{32})/job",True)
 def dayforce(c): h,f=page(f"https://jobs.dayforcehcm.com/{c['path']}",True); return list(links(h,f,r"/jobs/(\d+)").values())
 def jobish(b): return sum(bool(re.search(w,b,re.I)) for w in(r"qualif|requirements",r"\bapply\b|application",r"salary|compensation|benefits|\$\d",r"responsibilit|duties|you will",r"full.time|part.time|position"))>=4
 NONE_OPEN=re.compile(r"(do|does) not (currently )?have any|none (currently|at this time)|\bno (\w+[ -]){0,4}(openings?|positions?|vacanc\w+|opportunities|postings?|jobs)\b|not (currently |actively |presently )*(hiring|accepting (job )?applications|recruiting)|(0|zero) (jobs|openings|results|positions)|check back (later|soon|for|again)|fully staffed|no results (were )?found|nothing (is )?(currently )?(available|open)|don.?t have any (open|current|job)",re.I)

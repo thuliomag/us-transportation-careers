@@ -6,11 +6,13 @@ CITY={"Miami":"FL","Durham":"NC","Palo Alto":"CA","San Francisco":"CA","Washingt
 def place(loc,emp):
     loc=(loc or "").split(";")[0].split("|")[0].strip(); m=re.match(r"(?:USA?|United States)\s*[,-]\s*(.+)",loc); loc=m[1] if m else loc
     c0=loc.split(',')[0].strip()
+    if re.match(r'washington,?\s*(d\.?\s?c|district)|washington$',loc,re.I): return 'Washington','DC'
     if loc in CITY or (c0 in CITY and not re.search(r',\s*([A-Z]{2})\b(?<!US)',loc)): return c0,CITY[c0]
     m=re.search(r"\b([A-Z]{2})\b(?!\w)",loc); st=m[1] if m and m[1] in STATES.values() else next((a for n,a in STATES.items() if n in loc),None)
     city=loc.split(",")[0].strip() if "," in loc and not re.search(r"\d",loc.split(",")[0]) else None
-    return (city,st) if st else (city or emp.city, emp.state if emp.employer_type in("MPO","State Government","Local Government","Transit Agency") else None)
-FOREIGN=re.compile(r"canada|,\s*(BC|ON|QC|AB)\b|vancouver(?!,? (wa|washington))|benelux|nordic|karlsruhe|birmingham, (uk|eng)|ontario|quebec|british columbia|alberta|united kingdom|\bUK\b|england|london|ireland|india|bangalore|bengaluru|hyderabad|pune|philippines|manila|australia|sydney|melbourne|new zealand|germany|berlin|munich|france|paris|spain|poland|romania|portugal|italy|netherlands|sweden|denmark|norway|finland|china|shanghai|beijing|japan|tokyo|korea|singapore|hong kong|taiwan|mexico(?! beach)|brazil|colombia|chile|argentina|peru|israel|dubai|emirates|saudi|qatar|egypt|kenya|nigeria|south africa|turkey|vietnam|thailand|malaysia|indonesia|hungary|czech|switzerland|austria|belgium|s[aã]o paulo|bogot|toronto|montr[eé]al|buenos aires|montevideo|barcelona|madrid|toulouse|hamburg",re.I)
+    local=emp.employer_type in("MPO","State Government","Local Government","Transit Agency")      # a company's head office is not a job location
+    return (city,st) if st else (city or (emp.city if local else None), emp.state if local else None)
+FOREIGN=re.compile(r"canada|,\s*(?!USA)[A-Z]{3}$|,\s*(SK|MB|NS|NB|NL|NT|YT|PE)\b|,\s*(BC|ON|QC|AB)\b|vancouver(?!,? (wa|washington))|benelux|nordic|karlsruhe|birmingham, (uk|eng)|ontario|quebec|british columbia|alberta|united kingdom|\bUK\b|england|london|ireland|india|bangalore|bengaluru|hyderabad|pune|philippines|manila|australia|sydney|melbourne|new zealand|germany|berlin|munich|france|paris|spain|poland|romania|portugal|italy|netherlands|sweden|denmark|norway|finland|china|shanghai|beijing|japan|tokyo|korea|singapore|hong kong|taiwan|mexico(?! beach)|brazil|colombia|chile|argentina|peru|israel|dubai|emirates|saudi|qatar|egypt|kenya|nigeria|south africa|turkey|vietnam|thailand|malaysia|indonesia|hungary|czech|switzerland|austria|belgium|s[aã]o paulo|bogot|toronto|montr[eé]al|buenos aires|montevideo|barcelona|madrid|toulouse|hamburg",re.I)
 US=re.compile(r"united states|\bUSA?\b|\bU\.S\.|\b("+"|".join(STATES)+r")\b|,\s*("+"|".join(STATES.values())+r")\b|\b("+"|".join(CITY)+r")\b")
 def in_us(loc,strict=False):
     """strict: for employers based abroad or hiring worldwide, a US place has to be named."""
@@ -55,6 +57,10 @@ def build(raw,emp,now,old=None):
         ed=[]
         if re.search(r"ph\.?\s?d",d,re.I): ed.append("PhD")
         if ed: j["education"]=ed
+    if old and old.get("classified_by")=="title rules" and not j.get("state") and raw.get("location"):
+        c,s_=place(raw["location"],emp)
+        if s_: j.update(state=s_,city=c); j.pop("location_note",None)
+    if not j.get("state") and not j.get("location_note") and not old: j["location_note"]="Location not shown in the list; see the posting"
     j.pop("verification_override",None); j.pop("date_closed",None); j["last_verified"]=now
     j["salary_min"]=C.annual(j.get("pay_min"),j.get("pay_unit")); j["salary_max"]=C.annual(j.get("pay_max"),j.get("pay_unit")); j["salary_type"]=j.get("pay_unit")
     if raw.get("_text"): apply_text(j,raw["_text"])

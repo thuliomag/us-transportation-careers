@@ -40,6 +40,15 @@ Install Python 3.12, download this folder and open `start-windows.bat` or `start
 `docker compose up` uses PostgreSQL and runs daily by itself (set `POSTGRES_PASSWORD` in `.env`). `schema.sql` is the database schema.
 Tests: `python -m pytest`.
 
+## Coverage
+
+`data/employers.json` lists every employer with its last result. Some employers are never read automatically because their site refuses
+automated visits (HTTP 403, 429, a human check or robots.txt). They are marked "Search unsuccessful" and never counted as having no jobs;
+the Coverage page links to them so they can be checked by hand.
+
+Aviation employers are searched for traveler behavior, survey, data science, demand, network and airport planning roles. Brazilian banks and
+fintechs are searched for data, economics and research roles in the United States only.
+
 ## Limits
 
 Relevance, category, seniority and match score of new jobs come from rules on the title and text (`pipeline/classify.py`), so some

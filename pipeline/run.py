@@ -82,7 +82,7 @@ def _run(only=None,limit=None,js=True,workers=8,now=None,failed=False,shard=None
     by={e["employer_id"]:e for e in E}     # rules get better over time: drop earlier automatic finds that no longer pass
     J={i:j for i,j in J.items() if j.get("classified_by")!="title rules" or j["employer_id"] in by and C.is_relevant(j["official_job_title"],j.get("description") or "",by[j["employer_id"]].get("track")) and (j.get("state") or in_us(j.get("location_note") or (j.get("description") or "")[:3000]))}
     todo=[e for e in E if (not only or e["employer_id"] in only) and (not failed or not e["search_status"].startswith("Searched") or e.get("last_error"))][:limit]; res={}; t0=time.time(); PROGRESS['total']=len(todo)
-    KNOWN.clear(); KNOWN.update((j["employer_id"],norm(j["official_job_id"])) for j in J.values())
+    KNOWN.clear(); KNOWN.update((j["employer_id"],norm(j["official_job_id"])) for j in J.values() if j.get("evidence")=="full" or j.get("classified_by")!="title rules")
     def one(e):
         X.budget(420)
         try: r=check(e,conf,js,None); enrich(e,r); res[e["employer_id"]]=("ok",*r)

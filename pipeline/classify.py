@@ -25,9 +25,11 @@ FIN=re.compile(r"data scien|data analy|analytics|quantitative|\bquant\b|econom(i
 NOT_AIR=re.compile(r"supply chain|procure|manufactur|mainten|avionics|propulsion|aerodynam|software|embedded|flight (attendant|test|ops)|pilot|weapon|missile|cyber|tooling|quality|wiring|materials|stress|demand planner|production|payload|satellite|systems? engineer|test engineer|tax|audit",re.I)
 NOT_FIN=re.compile(r"software|infrastructure engineer|devops|security|\btax\b|audit|\bAML\b|\bKYC\b|compliance|teller|loan officer|help ?desk|customer support|branch",re.I)
 PT=re.compile(r"(fluen|proficien|speak|bilingual|language|knowledge|command|written|verbal|native|skills?)[^.]{0,80}\bportuguese\b|\bportuguese\b[^.]{0,60}(fluen|proficien|speak|required|preferred|a plus|desirable|language|skills|advantage)",re.I)
+ROLE=re.compile(r"planner|engineer|analyst|manager|model(l)?er|scientist|director|specialist|coordinator|researcher|research|postdoc|economist|fellow|\blead\b|leader|administrator|consultant|professor|officer|supervisor|strategist|president|\bvp\b|developer|controller|associate|scholar",re.I)
 def is_relevant(title, text="", track=None):
     """A clear transportation title, or a research/data/policy title whose text is genuinely about transportation."""
     title=STRIP.sub(" ",title)
+    if not ROLE.search(title) or re.search(r"case study|transport officer|safety officer|call center|warranty|funding opportunit|\bfunds?$",title,re.I): return False
     if EXCLUDE.search(title) or re.search(r"\b0\s*(-|–|to)\s*[1-3]\+? years",text or ""): return False
     if track=="aviation": return bool(AIR.search(title) and not NOT_AIR.search(title))
     if track=="finance_pt": return bool(FIN.search(title) and not NOT_FIN.search(title))
