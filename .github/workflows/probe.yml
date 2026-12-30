@@ -1,0 +1,19 @@
+name: Look at an address
+on:
+  push: {branches: [main], paths: [".github/probe.txt"]}
+permissions: {contents: write}
+concurrency: {group: probe, cancel-in-progress: false}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests beautifulsoup4 playwright && playwright install --with-deps chromium > /dev/null
+      - run: python -m pipeline.probe
+        continue-on-error: true
+      - run: |          # the report goes to its own branch, away from the site
+          git config user.name "search" ; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp probe-result.txt /tmp/; git checkout -q --orphan probe; git rm -rfq . ; cp /tmp/probe-result.txt . ; git add probe-result.txt; git commit -qm "Report"; git push -qf origin probe
