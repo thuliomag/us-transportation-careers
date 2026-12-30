@@ -2064,12 +2064,6 @@
   "ats": "greenhouse",
   "board": "esri"
  },
- "northern-virginia-transportation-commission": {
-  "ats": "ultipro",
-  "host": "recruiting.ultipro.com",
-  "tenant": "KEO1000KCS",
-  "board": "1e6b743f-ed4b-4dd4-9c03-44d18e048af1"
- },
  "montgomery-county-department-of-transportation": {
   "ats": "neogov",
   "agency": "montgomerycountymd"
@@ -2090,21 +2084,6 @@
  "houston-airports": {
   "ats": "neogov",
   "agency": "houston",
-  "track": "aviation"
- },
- "flightaware": {
-  "ats": "phenom",
-  "base": "https://careers.rtx.com/global/en",
-  "queries": [
-   "customer insights",
-   "survey",
-   "data scientist",
-   "operations research",
-   "network planning",
-   "forecasting",
-   "research scientist",
-   "economist"
-  ],
   "track": "aviation"
  }
 }

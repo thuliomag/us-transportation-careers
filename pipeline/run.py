@@ -29,6 +29,7 @@ def check(e,conf,js,old):
             if "stopped answering" in str(x) or not(e.get("official_website") or e.get("careers_url")): raise
     starts=[]; err=None
     for g in HINTS.get(e["employer_id"],[]):
+        if "not" in g: continue
         if "start" in g: starts.append(g["start"]); continue
         g=dict(g)
         try:
@@ -39,7 +40,7 @@ def check(e,conf,js,old):
     n,src=X.discover(e,js,starts)
     n=tune(n,e)
     if n==c: raise first
-    if not X.owns(e,n): raise RuntimeError("The job board linked from the official website belongs to another organization")
+    if not X.owns(e,n) or any(g.get("not") and g["not"] in json.dumps(n) for g in HINTS.get(e["employer_id"],[])): raise RuntimeError("The job board linked from the official website belongs to another organization")
     return n,ADAPTERS[n["ats"]](n),src
 def still_open(j):
     """For boards that can only be searched by keyword: open the posting itself before calling it gone."""

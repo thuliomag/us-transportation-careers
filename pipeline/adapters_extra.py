@@ -263,6 +263,8 @@ def owns(e,c):
     if c["ats"] not in SLUG: return True
     k=re.sub(r"\W","",str(c.get("board") or c.get("agency") or c.get("base") or "").lower()); name=re.sub(r"\s*\(.*?\)","",e["employer_name"]).strip()
     w={x.lower() for x in re.findall(r"[A-Za-z]{3,}",name)}-STOP-{x.lower() for n in R.STATES for x in n.split()}; ini="".join(x[0] for x in re.findall(r"[A-Z][A-Za-z]*",name)).lower(); dom=[x for x in re.sub(r"^www\.","",urlparse(e.get("official_website") or "").netloc).split(".")[:-1] if len(x)>2 and x not in("com","gov","state","www")]
+    st=e.get("state") or ""; full=next((n for n,a in R.STATES.items() if a==st),"").replace(" ","").lower()
+    if e.get("employer_type") in("State Government","Transit Agency") and full and (k.startswith(full) or k in(st.lower(),"stateof"+full,st.lower()+"gov")): return True      # one board for the whole state government
     if any(x in k for x in w) or (len(ini)>2 and ini in k) or any(x in k for x in dom): return True
     try: return name.lower() in text(page({"neogov":"https://www.governmentjobs.com/careers/{}","greenhouse":"https://job-boards.greenhouse.io/{}","lever":"https://jobs.lever.co/{}","jobvite":"https://jobs.jobvite.com/{}/jobs","jazzhr":"https://{}.applytojob.com/apply"}[c["ats"]].format(c.get("board") or c.get("agency")))[0]).lower()
     except Exception: return False

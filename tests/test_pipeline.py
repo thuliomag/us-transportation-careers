@@ -85,3 +85,15 @@ def test_more_systems_and_discovery():
     assert X.named(dict(employer_name="Indian Nations Council of Governments",official_website="https://www.incog.org"),"<p>INCOG serves Tulsa</p>")
     assert {r["title"] for r in X.generic(dict(url=u+"/list"))}=={"Office Manager","Senior Transportation Planner"}
     assert C.is_relevant("Survey Methodologist","","general") and not C.is_relevant("Transportation Supervisor","","freight") and C.is_relevant("Network Planning Manager","","freight")
+
+def test_board_belongs_to_the_employer_and_titles_are_clean():
+    from bs4 import BeautifulSoup
+    from pipeline import adapters_extra as X, records as R, classify as C
+    nyc=dict(employer_name="New York City Department of Transportation",employer_type="Local Government",state="NY",official_website="https://nyc.gov/dot")
+    assert not X.owns(nyc,dict(ats="dejobs",base="https://cuny.jobs"))
+    assert X.owns(dict(employer_name="Colorado Department of Transportation",employer_type="State Government",state="CO"),dict(ats="neogov",agency="colorado"))
+    a=BeautifulSoup("<a><h3>Transportation Planner</h3><span>On-call</span><span>Chicago, IL</span></a>","html.parser").a
+    assert X.label(a)==("Transportation Planner","Chicago, IL")
+    assert R.town("Programming Houston")=="Houston" and R.town("East Boston")=="East Boston"
+    for t in["Roadway Engineer - Transportation Market","Senior Vertical Transportation Consultant","Senior Consultant - Tax Mobility"]: assert not C.is_relevant(t)
+    for t in["Planner - Transportation Market","Roadway Safety Planner, Transportation","Survey Methodologist, Travel Survey"]: assert C.is_relevant(t,"","general")

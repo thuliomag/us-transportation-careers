@@ -24,10 +24,13 @@ def in_us(loc,strict=False):
 def key(eid,oid): return hashlib.sha1(f"{eid}|{oid}".encode()).hexdigest()[:10]
 norm=lambda i: re.sub(r"-\d$","",i)        # NEOGOV shows the same job as 5410851 and 5410851-0
 SPOT=re.compile(r"\b((?:[A-Z][a-zA-Z.'-]+ ){0,2}[A-Z][a-zA-Z.'-]+),\s*("+"|".join(list(STATES)+list(STATES.values()))+r")\b")
-JOBWORDS=re.compile(r'^((Full|Part|Time|Remote|Hybrid|Project|Program|Senior|Lead|Principal|Engineer|Engineering|Manager|Planner|Leader|Analyst|Director|Transportation|Location|Office|Address|In|Job|City|Locations|US|USA|Primary)\s+)+(?=[A-Z])')
+JOBWORDS=re.compile(r'^((Programming|Analysis|Planning|Programs|Services|Development|Policy|Modeling|Research|Data|Design|Operations|Consultant|Specialist|Coordinator|Scientist|City of|Full|Part|Time|Remote|Hybrid|Project|Program|Senior|Lead|Principal|Engineer|Engineering|Manager|Planner|Leader|Analyst|Director|Transportation|Location|Office|Address|In|Job|City|Locations|US|USA|Primary)\s+)+(?=[A-Z])')
+def town(c):
+    """'Programming Houston' -> 'Houston': job words can run into the city when a page is read as plain text."""
+    c=JOBWORDS.sub("",c); return c.title() if c.isupper() else c
 def spot(t):
     """The first US place named in a posting, when the list page did not show one."""
-    m=re.search(r"(?:locations?|office|based in|job site)\W{1,4}(.{0,120})",t,re.I); m=(m and SPOT.search(m[1])) or SPOT.search(t[:2500]); return f"{JOBWORDS.sub('',m[1])}, {STATES.get(m[2],m[2])}" if m else None
+    m=re.search(r"(?:locations?|office|based in|job site)\W{1,4}(.{0,120})",t,re.I); m=(m and SPOT.search(m[1])) or SPOT.search(t[:2500]); return f"{town(m[1])}, {STATES.get(m[2],m[2])}" if m else None
 def apply_text(j,t):
     """Facts stated in the full posting, for jobs that were found by the search rather than read by hand."""
     if j.get("classified_by")!="title rules": return

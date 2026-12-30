@@ -2320,6 +2320,9 @@
  "flightaware": [
   {
    "start": "https://www.flightaware.com/about/careers/"
+  },
+  {
+   "not": "careers.rtx.com"
   }
  ],
  "cota": [
@@ -2335,6 +2338,9 @@
  "northern-virginia-transportation-commission": [
   {
    "start": "https://novatransit.org/about/careers/"
+  },
+  {
+   "not": "KEO1000KCS"
   }
  ],
  "resources-for-the-future": [
