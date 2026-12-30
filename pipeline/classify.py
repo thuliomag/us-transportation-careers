@@ -2,8 +2,8 @@
 from __future__ import annotations
 import datetime as dt, re
 P,D,R = "Transportation Planning & Policy","Data Science, Modeling & Analytics","Research, Engineering & Emerging Technologies"
-SPEC2CAT = {**dict.fromkeys(["Transportation Planning","Transportation Policy","Transportation Economics","Urban Planning","Regional Planning","Transit Planning","Freight","Micromobility"],P),
- **dict.fromkeys(["Travel Demand Modeling","Activity-Based Modeling","Transportation Data Science","Travel Behavior","Survey Design / Collection","GIS","AI / Machine Learning"],D),
+SPEC2CAT = {**dict.fromkeys(["Transportation Planning","Transportation Policy","Transportation Economics","Urban Planning","Regional Planning","Transit Planning","Freight","Micromobility","Air Travel & Aviation"],P),
+ **dict.fromkeys(["Travel Demand Modeling","Activity-Based Modeling","Transportation Data Science","Travel Behavior","Survey Design / Collection","GIS","AI / Machine Learning","Financial Data & Economics"],D),
  **dict.fromkeys(["Transportation Research","Autonomous Vehicles","Connected Vehicles","Transportation Simulation","Traffic Engineering","Transit Operations","Transportation Electrification","Emerging Technologies"],R)}
 # (pattern on title, specialization): used for newly crawled jobs
 TITLE_RULES = [(r"travel (demand )?model|demand model|forecast|modeler","Travel Demand Modeling"),(r"activity.based","Activity-Based Modeling"),(r"data scien|analytics","Transportation Data Science"),
@@ -15,15 +15,40 @@ TITLE_RULES = [(r"travel (demand )?model|demand model|forecast|modeler","Travel 
 RELEVANT = re.compile(r"transport(?!er)|\btransit\b|mobility|traffic|travel (demand|model|behavior|forecast)|freight|regional plann|corridor|active transp|micromobil|multimodal|vision zero|long.range plan",re.I)
 FAMILY = re.compile(r"data scien|research scien|researcher|postdoc|model(l)?er|econom|policy|planner|operations research|simulation|applied scien|statistic|geospatial|behavior(al)? scien",re.I)
 CONTEXT = re.compile(r"transportation (plan|system|data|model|research|polic|engineer)|travel (demand|behavior|time|survey|model)|traffic (model|flow|safety|simul|data)|urban mobility|mobility (data|service|research|system)|ride.?(hail|shar)|public transit|transit (agenc|plan)|marketplace|econometric",re.I)
-EXCLUDE = re.compile(r"\bintern(s|ship)?\b|\bco-?op\b|driver\b|operator|mechanic|custodian|dispatch|electrician|laborer|technician|\bclerk|travel (nurse|baseball|agent)|orientation and mobility|entry.level|early career|structur|bridge|geotech|fabrication|inspect|construction|lifeguard|school bus|crossing guard|assistant transportation planner|transportation (security|assistant|aide|officer)|patient|\bnurse|physical therap|early mobility|(global|internal|talent|economic|upward) mobility|(site|web|network|air|foot) traffic|air traffic|traffic (signal|control|enforcement|court|officer|maintenance|sign)|freight (broker|handler|sales)|\bsales\b|account (executive|manager)|recruit|warehouse|attorney|counsel|accountant|payroll|roadway design|highway design|\bCADD?\b|surveyor|software engineer|security engineer|firmware|hardware|administrative (assistant|specialist)|trainee|student|supervisor.{0,20}(shift|yard)|cleaner|storekeeper|police|parking|mobile device|mobility (ware|solutions? sales)",re.I)
+EXCLUDE = re.compile(r"\bintern(s|ship)?\b|\bco-?op\b|driver\b|operator|mechanic|custodian|dispatch|electrician|laborer|technician|\bclerk|travel (nurse|baseball|agent)|orientation and mobility|entry.level|early career|structur|bridge|geotech|fabrication|inspect|construction|lifeguard|school bus|crossing guard|assistant transportation planner|transportation (security|assistant|aide|officer)|patient|\bnurse|physical therap|early mobility|(global|internal|talent|economic|upward) mobility|(site|web|network|air|foot) traffic|air traffic|traffic (signal|control|enforcement|court|officer|maintenance|sign)|freight (broker|handler|sales)|\bsales\b|account (executive|manager)|recruit|warehouse|attorney|counsel|accountant|payroll|roadway design|highway design|\bCADD?\b|surveyor|software engineer|security engineer|firmware|hardware|administrative (assistant|specialist)|trainee|student|supervisor.{0,20}(shift|yard)|cleaner|storekeeper|police|parking|mobile device|mobility (ware|solutions? sales)|^transmodeler|maintenance of traffic|\bMOT\b|drainage|hydraul|stormwater|resident engineer|architect(ure)?\b|airway transportation|superintendent|\brepair|splicer|line worker|pattern maker|supervisor i\b|customer service|scholarship|(master.?s|degree|pathway) program|data collector|information editor|orientation & mobility|cation transport|(electron|charge|heat|neutron|particle|radiation|ion|mass|membrane|fluid) transport|transport (phenomena|in )|design (engineer|manager|lead|project)|engineers? and designers|designers?\b|highway/roadway|roadway/highway|electrical engineer|signals discipline|airfield|scheduler|facilities|social innovation|transportation safety & security|rail engineering|product designer|economic mobility|physical transport",re.I)
+STRIP=re.compile(r"(SF|San Francisco)?\s*Municipal Transportation( Agency)?|\(?NY ?HELPS\)?",re.I)
 MULT = {"annual":1,"monthly":12,"biweekly":26,"weekly":52,"hourly":2080}
 
-def is_relevant(title, text=""):
+# Two extra fields the candidate asked for. Each has its own idea of a relevant title.
+AIR=re.compile(r"(customer|passenger|travell?er|consumer|guest|market|user|ux|cx|behaviou?r\w*) (experience |digital )?(\w+ )?(insight|research|analytic|science|intelligence|listening|behavio)|voice of (the )?customer|survey|behaviou?ral|data scien|decision scien|operations research|\bOR\b (scientist|analyst)|network (planning|strategy|analy)|schedule planning|demand (forecast|model|plan)|revenue (management|analy|scien)|pricing (scien|analy)|forecast|airport plann|aviation (plann|research|analy|econom|consult|forecast)|air(line|port|space)? (plann|econom|research|analy)|air service|research scien|econom(ist|ics)|statistic|urban air mobility|advanced air mobility|airspace|ecosystem analyst|market analy|mobility",re.I)
+FIN=re.compile(r"data scien|data analy|analytics|quantitative|\bquant\b|econom(ist|ic)|statistic|research(er)? |research$|(customer|user|market|consumer|credit|business|investment|strategy|product|risk|pricing) (insight|research|analy|model)|modeling|modell?er|forecast|decision scien|machine learning|applied scien|project finance|infrastructure (finance|invest|research)|geospatial",re.I)
+NOT_AIR=re.compile(r"supply chain|procure|manufactur|mainten|avionics|propulsion|aerodynam|software|embedded|flight (attendant|test|ops)|pilot|weapon|missile|cyber|tooling|quality|wiring|materials|stress|demand planner|production|payload|satellite|systems? engineer|test engineer|tax|audit",re.I)
+NOT_FIN=re.compile(r"software|infrastructure engineer|devops|security|\btax\b|audit|\bAML\b|\bKYC\b|compliance|teller|loan officer|help ?desk|customer support|branch",re.I)
+PT=re.compile(r"\bportuguese\b|\bportugu[eê]s\b",re.I)
+def is_relevant(title, text="", track=None):
     """A clear transportation title, or a research/data/policy title whose text is genuinely about transportation."""
-    return bool(not EXCLUDE.search(title) and (RELEVANT.search(title) or (FAMILY.search(title) and len({m.lower() if isinstance(m,str) else m[0].lower() for m in (x.group(0) for x in CONTEXT.finditer(text or ""))})>=2)))
-def specialize(title):
+    title=STRIP.sub(" ",title)
+    if EXCLUDE.search(title) or re.search(r"\b0\s*(-|–|to)\s*[1-3]\+? years",text or ""): return False
+    if track=="aviation": return bool(AIR.search(title) and not NOT_AIR.search(title))
+    if track=="finance_pt": return bool(FIN.search(title) and not NOT_FIN.search(title))
+    if track=="finance" and FIN.search(title) and not NOT_FIN.search(title) and PT.search(title+" "+(text or "")): return True
+    return bool(RELEVANT.search(title) or (FAMILY.search(title) and len({x.group(0).lower() for x in CONTEXT.finditer(text or "")})>=2))
+def specialize(title, track=None):
     out=[s for p,s in TITLE_RULES if re.search(p,title,re.I)]
+    if track=="aviation":
+        if re.search(r"insight|customer|passenger|travell?er|consumer|guest|behavio|user|\bux\b|\bcx\b",title,re.I): out.insert(0,"Travel Behavior")
+        if re.search(r"survey|voice of|listening",title,re.I): out.insert(0,"Survey Design / Collection")
+        out=[x for x in out if x!="Urban Planning"]+["Air Travel & Aviation"]
+    elif track in("finance","finance_pt") and not RELEVANT.search(title): out=["Financial Data & Economics"]+[x for x in out if x=="AI / Machine Learning"]
     return list(dict.fromkeys(out)) or ["Transportation Planning"]
+def visa(text):
+    """Only what the posting says. Silence stays "not disclosed"."""
+    t=text or ""; out=[]
+    if re.search(r"(not|unable to|cannot|won.t|no longer) (currently |be able to )?(offer|provide|sponsor|support|accept)[^.]{0,60}(sponsor|visa|h-?1b)|without (the need for )?(\w+ ){0,4}sponsorship|not (eligible|available) for[^.]{0,30}sponsorship|(no|not accepting)[^.]{0,20}(visa sponsorship|h-?1b)",t,re.I): out.append("Sponsorship not available")
+    elif re.search(r"(visa )?sponsorship (is |may be )?(available|provided|offered)|(will|able to|can|may) (provide |offer )?(visa )?sponsor(ship)?\b",t,re.I): out.append("Sponsorship available")
+    if re.search(r"(must be|requires?|required)[^.]{0,30}(a )?(u\.?s\.?|united states) citizen|(u\.?s\.?|united states) citizenship (is )?(required|and)",t,re.I): out.append("US citizenship required")
+    if re.search(r"(must (have|hold|obtain)|requires?|ability to obtain)[^.]{0,40}(security )?clearance|(secret|top secret|\bQ\b) clearance",t,re.I): out.append("Security clearance required")
+    return out or ["Work authorization requirements not disclosed"]
 def categories(specs):
     c=[SPEC2CAT.get(s,P) for s in specs]; return c[0], [x for x in dict.fromkeys(c) if x!=c[0]]
 def seniority(title):
@@ -57,8 +82,11 @@ def match(job):
         core=job["specializations"][0] in ("Travel Demand Modeling","Activity-Based Modeling")
         pl=1 if core else .85; why.insert(0,"Direct travel demand modeling role" if core else "Includes travel demand modeling work")
     elif has("travel demand","traffic assignment","traveler behavior","travel behavior"): pl=min(1,pl+.25); why.append("Mentions travel demand or traveler behavior")
+    if s&{"Travel Behavior","Survey Design / Collection"} and pl<.5: pl=.5; why.append("Traveler behavior and survey research")
+    if job.get("portuguese"): why.append("Portuguese is an advantage")
     da=.2
     if s&{"Travel Demand Modeling","Transportation Data Science","Activity-Based Modeling","AI / Machine Learning"}: da=.75; why.append("Modeling and data science are central")
+    elif s&{"Financial Data & Economics"}: da=.7; why.append("Data and economic analysis, outside transportation")
     elif s&{"Transportation Simulation","GIS","Travel Behavior","Survey Design / Collection"}: da=.55; why.append("Quantitative or simulation work")
     elif has("data analysis","analyst","economic analysis"): da=.45
     if has("python"," r ","statistic","econometric"): da=min(1,da+.25); why.append("Asks for statistics, Python or R")

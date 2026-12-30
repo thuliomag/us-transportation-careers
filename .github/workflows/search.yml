@@ -7,38 +7,63 @@ on:
 permissions: {contents: write, issues: write, pages: write, id-token: write}
 concurrency: {group: search, cancel-in-progress: false}
 jobs:
-  search:
+  plan:
     if: github.event_name != 'issues' || github.event.issue.title == 'Run a new search'
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    outputs: {skip: "${{ steps.gate.outputs.skip }}", flags: "${{ steps.gate.outputs.flags }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: gate          # a request within 3 hours of a full search is not repeated
+        run: |
+          F=""; if [ "$GITHUB_EVENT_NAME" = push ] && grep -q failed .github/run-mode; then F="--failed"; fi; echo "flags=$F" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_EVENT_NAME" = issues ]; then python3 -c "import json,datetime as d;r=json.load(open('data/meta.json')).get('last_full_run');print('skip='+str(bool(r) and d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(r.replace('Z','+00:00'))<d.timedelta(hours=3)).lower())" >> "$GITHUB_OUTPUT"; fi
+      - name: Close the request
+        if: github.event_name == 'issues'
+        env: {GH_TOKEN: "${{ github.token }}", N: "${{ github.event.issue.number }}"}
+        run: gh issue close "$N" -R "$GITHUB_REPOSITORY"
+  read:
+    needs: plan
+    if: needs.plan.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {part: [0, 1, 2, 3, 4, 5, 6, 7]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests beautifulsoup4 playwright && playwright install --with-deps chromium > /dev/null
+      - name: Read this group of employers
+        continue-on-error: true
+        timeout-minutes: 30
+        run: python -u -m pipeline.run --workers 6 --shard ${{ matrix.part }}/8 ${{ needs.plan.outputs.flags }} 2>&1 | tee data/log-${{ matrix.part }}.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "part-${{ matrix.part }}", path: "data/*-${{ matrix.part }}.*"}
+  publish:
+    needs: [plan, read]
+    if: always() && needs.plan.outputs.skip != 'true' && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
     environment: {name: github-pages, url: "${{ steps.pages.outputs.page_url }}"}
     steps:
       - uses: actions/checkout@v4
         with: {ref: main}
-      - name: Skip if a full search finished in the last 3 hours
-        id: gate
-        if: github.event_name == 'issues'
-        run: python3 -c "import json,datetime as d;r=json.load(open('data/meta.json')).get('last_full_run');print('skip='+str(bool(r) and d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(r.replace('Z','+00:00'))<d.timedelta(hours=3)).lower())" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-python@v5
-        if: steps.gate.outputs.skip != 'true'
-        with: {python-version: "3.12", cache: pip}
-      - name: Search
-        if: steps.gate.outputs.skip != 'true'
+        with: {python-version: "3.12"}
+      - uses: actions/download-artifact@v4
+        with: {path: parts}
+      - name: Combine the results
         continue-on-error: true
+        timeout-minutes: 30
         run: |
-          pip install -q requests beautifulsoup4 playwright && playwright install --with-deps chromium > /dev/null
-          FLAGS=""; if [ "$GITHUB_EVENT_NAME" = push ] && grep -q failed .github/run-mode; then FLAGS="--failed"; fi
-          python -u -m pipeline.run --workers 10 $FLAGS 2>&1 | tee data/run_log.txt
+          pip install -q requests beautifulsoup4 playwright
+          python -u -m pipeline.run --merge parts ${{ needs.plan.outputs.flags }} 2>&1 | tail -40 > merge.txt
+          cat merge.txt; cat parts/*/log-*.txt merge.txt > data/run_log.txt
       - name: Save results
-        if: steps.gate.outputs.skip != 'true'
         run: |
-          git config user.name "search" ; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data && git diff --cached --quiet || git commit -qm "Search results"
+          rm -rf parts merge.txt; git config user.name "search" ; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data && { git diff --cached --quiet || git commit -qm "Search results"; }
           git pull -q --rebase -X theirs && git push -q
-      - name: Close the request
-        if: always() && github.event_name == 'issues'
-        env: {GH_TOKEN: "${{ github.token }}", N: "${{ github.event.issue.number }}"}
-        run: gh issue close "$N" -R "$GITHUB_REPOSITORY"
       - name: Build the page
         run: mkdir -p site/data && cp web/index.html site/ && cp data/{jobs,employers,states,leads,meta}.json site/data/
       - uses: actions/configure-pages@v5

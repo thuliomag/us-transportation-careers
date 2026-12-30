@@ -30,6 +30,11 @@ def render(u):
 def close_browser():
     if getattr(_loc,"b",None): _loc.b.close(); _loc.p.stop(); _loc.b=None
 def budget(sec): _loc.end=time.time()+sec
+_req=requests.Session.request
+def _timed(self,method,url,**k):
+    if time.time()>getattr(_loc,"end",9e18): raise RuntimeError("The site was too slow to finish reading")
+    return _req(self,method,url,**k)
+requests.Session.request=_timed
 def page(u,js=False):
     if time.time()>getattr(_loc,"end",9e18): raise RuntimeError("The site was too slow to finish reading")
     if not allowed(u): raise RuntimeError("robots.txt asks robots not to read this page")
@@ -99,12 +104,16 @@ def phenom(c): return by_keyword(c,lambda q:f"{c['base']}/search-results?keyword
 def avature(c): return by_keyword(c,lambda q:f"{c['base']}/SearchJobs/{quote(q)}",r"/JobDetail/[^\"']*?/?(\d+)/?$")
 def eightfold(c):
     out={}
-    for q in KEYWORDS:
+    for q in c.get("queries",KEYWORDS):
         for j in get(f"https://{c['host']}/api/apply/v2/jobs",params=dict(domain=c["domain"],query=q,num=50,location="United States")).json().get("positions",[]): out[str(j["id"])]=dict(official_job_id=str(j["id"]),title=j["name"],url=j.get("canonicalPositionUrl") or f"https://{c['host']}/careers/job/{j['id']}",location=j.get("location"))
     return list(out.values())
 def dayforce(c): h,f=page(f"https://jobs.dayforcehcm.com/{c['path']}",True); return list(links(h,f,r"/jobs/(\d+)").values())
-def jobish(b): return sum(bool(re.search(w,b,re.I)) for w in(r"qualif|requirements",r"\bapply\b|application",r"salary|compensation|benefits|\$\d",r"responsibilit|duties|you will",r"full.time|part.time|position"))>=3
+def jobish(b): return sum(bool(re.search(w,b,re.I)) for w in(r"qualif|requirements",r"\bapply\b|application",r"salary|compensation|benefits|\$\d",r"responsibilit|duties|you will",r"full.time|part.time|position"))>=4
 NONE_OPEN=re.compile(r"no (current|open|available|job|vacan)[^.]{0,40}(opening|position|vacanc|opportunit|posting)?|not (currently )?(hiring|accepting)|no (job )?(openings|postings|vacancies)|(there are|we have) (currently )?no |0 (jobs|openings|results|positions)|check back (later|soon|for)",re.I)
+def detail(r,c):
+    """Full text of one posting."""
+    if c["ats"]=="workday": u=r["url"].split(f"/{c['site']}/",1)[1]; return text(get(f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}/{u}").json()["jobPostingInfo"]["jobDescription"])
+    b=text(page(r["url"],c["ats"] in("phenom","eightfold","dayforce","clearcompany","oracle","avature"))[0]); return b if jobish(b) else ""
 def generic(c):
     """A careers page with no recognised hiring system. It only counts as read when it shows real postings or says there are none."""
     h,f=page(c["url"],c.get("js",False)); out={}; n=0; seen=0; proof=False; own=urlparse(f).path.rstrip("/"); cand=[]
@@ -114,7 +123,7 @@ def generic(c):
             p=a.find_parent(["li","tr","article"]) or a.find_parent("div"); g=p and p.find(["h2","h3","h4","h5","strong"]); t=g.get_text(" ",strip=True) if g else t
         if not(5<len(t)<140) or not u.startswith("http") or urlparse(u).path.rstrip("/")==own and "?" not in u or not JOBWORD.search(t) or re.search(r"linkedin|facebook|twitter|mailto|instagram",u): continue
         cand.append((t,u))
-    cand=list({u:(t,u) for t,u in cand}.values()); rel=[x for x in cand if C.is_relevant(x[0])]
+    cand=list({u:(t,u) for t,u in cand}.values()); rel=[x for x in cand if C.is_relevant(x[0],"",c.get("track"))]
     for t,u in rel[:20]+[x for x in cand if x not in rel][:0 if rel else 4]:
         try:
             pdf=u.lower().split("?")[0].endswith((".pdf",".docx"))
@@ -123,6 +132,8 @@ def generic(c):
             if not ok: continue
             proof=True; out[u]=dict(official_job_id=re.sub(r"\W+","-",urlparse(u).path+urlparse(u).query).strip("-")[-90:] or "page",title=t,url=u,location=None,description=b[:3000] if b!=t else "",**pay(b))
         except Exception: continue
+    if not proof and not NONE_OPEN.search(text(h)) and c.get("js"):
+        print("DEBUG",f,"||",text(h)[:300],"||"," ; ".join(f"{t}>{u[-60:]}" for t,u in cand[:8]),"||"," ; ".join(f"{a.get_text(' ',strip=True)[:40]}>{a['href'][:80]}" for a in BeautifulSoup(h,"html.parser").find_all("a",href=True) if re.search("job|career|employ|position|apply|opening|recruit",a.get_text()+a["href"],re.I))[:1500],flush=True)
     if not proof and not NONE_OPEN.search(text(h)): raise RuntimeError("Careers page opened, but its list of openings could not be recognised")
     return list(out.values())
 def amazon(c):
@@ -186,6 +197,9 @@ def discover(e,use_js=True,starts=()):
                 try: h,f=page(u,True)
                 except Exception: continue
             else: continue
+        if d==0 and not named(e,h) and use_js:
+            try: h,f=page(u,True)
+            except Exception: pass
         if d==0 and not named(e,h): err=RuntimeError("The recorded website does not mention this organization"); continue
         c=detect(h if d else "",f)
         if c: return c,f
@@ -206,4 +220,5 @@ def discover(e,use_js=True,starts=()):
                 g=dict(ats="generic",url=u,**({"js":True} if js else {})); generic(g); return g,u
             except Exception as x: last=x
     if last: raise last
+    if len(seen)>1 and "404" in str(err): err=RuntimeError("No page with job openings found on the official website")
     raise err if err else RuntimeError("No careers page found from the official website")

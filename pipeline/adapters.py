@@ -1,10 +1,26 @@
 """One small function per hiring system. Each returns a list of dicts:
    official_job_id, title, url, and (only if the source states them) location, description, date_posted, closes_text, pay_min/max/unit, employment_type.
 Any error is raised: the caller records the employer as "Search unsuccessful", never as zero vacancies."""
-import html, os, re, time, requests
+import html, os, re, threading, time, requests
 from bs4 import BeautifulSoup
 UA={"User-Agent":"transport-careers/1.0 (personal job search; contact: set CONTACT_EMAIL)".replace("set CONTACT_EMAIL",os.getenv("CONTACT_EMAIL","not set"))}
-def get(url,**k): time.sleep(1); r=requests.get(url,headers={**UA,**k.pop("headers",{})},timeout=30,**k); r.raise_for_status(); return r
+_next={}; _lk=threading.Lock()
+def polite(url):
+    """One request at a time per hiring system, spaced out, so shared portals are not overloaded."""
+    h=requests.utils.urlparse(url).netloc; g=next((x for x in("governmentjobs.com","myworkdayjobs.com","icims.com","oraclecloud.com","usajobs.gov") if h.endswith(x)),h); gap={"governmentjobs.com":2.5,"myworkdayjobs.com":2.5}.get(g,1)
+    with _lk: t=max(time.time(),_next.get(g,0)); _next[g]=t+gap
+    time.sleep(max(0,t-time.time()))
+def send(method,url,**k):
+    """Waits and tries again when a portal asks for a pause or drops the connection; any other refusal is final."""
+    for n in range(4):
+        polite(url)
+        try: r=requests.request(method,url,**k)
+        except (requests.ConnectionError,requests.Timeout):
+            if n>1: raise
+            time.sleep(15*(n+1)); continue
+        if r.status_code not in(429,503) or n==3: r.raise_for_status(); return r
+        time.sleep(min(60,int(r.headers.get("Retry-After","0")) if r.headers.get("Retry-After","0").isdigit() and r.headers.get("Retry-After")!="0" else 12*(n+1)))
+def get(url,**k): return send("GET",url,headers={**UA,**k.pop("headers",{})},timeout=30,**k)
 def text(h): return re.sub(r"\s+"," ",BeautifulSoup(html.unescape(h or ""),"html.parser").get_text(" ")).strip()
 PAY=re.compile(r"\$([\d,]+(?:\.\d+)?)(?:\s*(?:-|–|—|to)\s*\$?([\d,]+(?:\.\d+)?))?\s*(Annually|Hourly|Monthly|Biweekly|Weekly|USD)?",re.I)
 def pay(t,need_unit=True):
@@ -37,12 +53,12 @@ def workday(c):
     for q in c.get("queries",["transportation"]):
         o=0
         while True:
-            time.sleep(1); r=requests.post(f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}/jobs",json={"appliedFacets":{},"limit":20,"offset":o,"searchText":q},headers=UA,timeout=30); r.raise_for_status(); d=r.json()
+            r=send("POST",f"https://{c['host']}/wday/cxs/{c['tenant']}/{c['site']}/jobs",json={"appliedFacets":{},"limit":20,"offset":o,"searchText":q},headers=UA,timeout=30); d=r.json()
             for j in d["jobPostings"]:
                 i=(j.get("bulletFields") or [j["externalPath"].rsplit("_",1)[-1]])[0]
                 out[i]=dict(official_job_id=i,title=j["title"],url=f"https://{c['host']}/en-US/{c['site']}{j['externalPath']}",location=j.get("locationsText"),date_posted_text=j.get("postedOn"))
             o+=20
-            if o>=d.get("total",0) or not d["jobPostings"]: break
+            if o>=min(d.get("total",0) or 0,200) or not d["jobPostings"]: break
     return list(out.values())
 def neogov(c):
     """Reads the whole board, or searches it by keyword when it is a statewide or citywide board with many postings."""
