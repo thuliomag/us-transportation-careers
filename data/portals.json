@@ -1,0 +1,106 @@
+{
+ "waymo": {
+  "ats": "greenhouse",
+  "board": "waymo"
+ },
+ "zoox": {
+  "ats": "lever",
+  "board": "zoox"
+ },
+ "fehr-peers": {
+  "ats": "lever",
+  "board": "fehrandpeers"
+ },
+ "argonne-national-laboratory": {
+  "ats": "workday",
+  "host": "argonne.wd1.myworkdayjobs.com",
+  "tenant": "argonne",
+  "site": "Argonne_Careers",
+  "queries": [
+   "transportation",
+   "mobility",
+   "vehicle"
+  ]
+ },
+ "national-laboratory-of-the-rockies-formerly-nrel": {
+  "ats": "workday",
+  "host": "nrel.wd5.myworkdayjobs.com",
+  "tenant": "nrel",
+  "site": "NLR",
+  "queries": [
+   "transportation",
+   "mobility",
+   "travel behavior"
+  ]
+ },
+ "mpo-25197300": {
+  "ats": "neogov",
+  "agency": "bostonmpo"
+ },
+ "mpo-08197701": {
+  "ats": "neogov",
+  "agency": "drcog"
+ },
+ "mpo-06197201": {
+  "ats": "neogov",
+  "agency": "sandag"
+ },
+ "mpo-27197300": {
+  "ats": "neogov",
+  "agency": "metrocouncil"
+ },
+ "jpmorganchase": {
+  "ats": "oracle",
+  "host": "jpmc.fa.oraclecloud.com",
+  "site": "CX_1001"
+ },
+ "fitch-ratings": {
+  "ats": "successfactors",
+  "base": "https://careers.fitch.group"
+ },
+ "cambridge-systematics": {
+  "ats": "jobvite",
+  "board": "camsyscareers"
+ },
+ "oak-ridge-national-laboratory": {
+  "ats": "successfactors",
+  "base": "https://jobs.ornl.gov"
+ },
+ "rsg": {
+  "ats": "clearcompany",
+  "board": "rsg"
+ },
+ "kittelson-associates": {
+  "ats": "generic",
+  "url": "https://www.kittelson.com/current-opportunities/",
+  "js": true
+ },
+ "mpo-53199100": {
+  "ats": "neogov",
+  "agency": "psrc"
+ },
+ "ac-transit": {
+  "ats": "neogov",
+  "agency": "actransit"
+ },
+ "mpo-06197501": {
+  "ats": "neogov",
+  "agency": "scag"
+ },
+ "mpo-06196700": {
+  "ats": "neogov",
+  "agency": "sacog"
+ },
+ "los-angeles-metro": {
+  "ats": "neogov",
+  "agency": "lametro"
+ },
+ "mpo-41197900": {
+  "ats": "neogov",
+  "agency": "oregonmetro"
+ },
+ "broward-county-transit": {
+  "ats": "neogov",
+  "agency": "broward"
+ }
+}

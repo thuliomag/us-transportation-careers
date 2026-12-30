@@ -1,0 +1,19 @@
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: careers, POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}", POSTGRES_DB: careers}
+    volumes: [pg:/var/lib/postgresql/data]
+    healthcheck: {test: ["CMD-SHELL","pg_isready -U careers"], interval: 5s, retries: 10}
+  app:
+    build: .
+    ports: ["127.0.0.1:8000:8000"]
+    environment:
+      DATABASE_URL: "postgresql+psycopg://careers:${POSTGRES_PASSWORD}@db/careers"
+      ENABLE_SCHEDULER: "1"
+      TZ: "${TZ:-America/Phoenix}"
+      ALLOW_REMOTE_REFRESH: "1"
+      CONTACT_EMAIL: "${CONTACT_EMAIL:-not set}"
+      USAJOBS_API_KEY: "${USAJOBS_API_KEY:-}"
+      USAJOBS_EMAIL: "${USAJOBS_EMAIL:-}"
+    depends_on: {db: {condition: service_healthy}}
+volumes: {pg: {}}
