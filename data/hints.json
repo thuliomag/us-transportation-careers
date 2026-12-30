@@ -457,7 +457,9 @@
  ],
  "wsp": [
   {
-   "start": "https://www.wsp.com/en-us/careers"
+   "ats": "oracle",
+   "host": "emit.fa.ca3.oraclecloud.com",
+   "site": "CX_2001"
   }
  ],
  "aecom": [
