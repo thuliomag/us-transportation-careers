@@ -504,7 +504,7 @@
  },
  "jacksonville-transportation-authority": {
   "ats": "generic",
-  "url": "https://www.jtafla.com/contact-us/business-opportunities/"
+  "url": "https://www.jtafla.com/contact-us/careers/"
  },
  "septa": {
   "ats": "successfactors",
@@ -644,7 +644,8 @@
  },
  "vhb": {
   "ats": "generic",
-  "url": "https://www.vhb.com/early-career/"
+  "url": "https://www.vhb.com/job-search-temporarily-unavailable/",
+  "js": true
  },
  "icf": {
   "ats": "phenom",
@@ -1132,8 +1133,9 @@
   "track": "finance_pt"
  },
  "bb-americas-bank-banco-do-brasil": {
-  "ats": "generic",
-  "url": "https://www.bbamericas.com/en/careers/",
+  "ats": "adp",
+  "cid": "a6e542c5-876c-4f43-9bf6-62207e2f29e6",
+  "cc": "19000101_000001",
   "track": "finance_pt"
  },
  "inter-co-us": {
@@ -1506,5 +1508,18 @@
   "ats": "generic",
   "url": "https://bradescobank.com/en/careers/",
   "track": "finance_pt"
+ },
+ "dot-al": {
+  "ats": "neogov",
+  "agency": "alabama"
+ },
+ "mpo-21197300": {
+  "ats": "generic",
+  "url": "https://www.kipda.org/about/careers/"
+ },
+ "virginia-tech-transportation-institute": {
+  "ats": "generic",
+  "url": "https://www.vtti.vt.edu/about/employment-opportunities.php",
+  "js": true
  }
 }
