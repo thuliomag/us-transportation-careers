@@ -31,13 +31,14 @@ def is_relevant(title, text="", track=None):
     title=STRIP.sub(" ",title)
     if not ROLE.search(title) or re.search(r"case study|transport officer|safety officer|call center|warranty|funding opportunit|\bfunds?$",title,re.I): return False
     if EXCLUDE.search(title) or re.search(r"\b0\s*(-|–|to)\s*[1-3]\+? years",text or ""): return False
-    if track=="aviation": return bool(AIR.search(title) and not NOT_AIR.search(title))
+    if track=="aviation": return bool(AIR.search(title) and not NOT_AIR.search(title) and not re.search(r"spare parts|parts (forecast|planning|inventory)|inventory forecast|supply chain organization",text or "",re.I))
     if track=="finance_pt": return bool(FIN.search(title) and not NOT_FIN.search(title))
     if track=="finance" and FIN.search(title) and not NOT_FIN.search(title) and PT.search(title+" "+(text or "")): return True
     return bool(RELEVANT.search(title) or (FAMILY.search(title) and len({x.group(0).lower() for x in CONTEXT.finditer(text or "")})>=2))
 def specialize(title, track=None):
     out=[s for p,s in TITLE_RULES if re.search(p,title,re.I)]
     if track=="aviation":
+        if not re.search(r"passenger|travel|demand|network|traffic|air service",title,re.I): out=[x for x in out if x!="Travel Demand Modeling"]
         if re.search(r"insight|customer|passenger|travell?er|consumer|guest|behavio|user|\bux\b|\bcx\b",title,re.I): out.insert(0,"Travel Behavior")
         if re.search(r"survey|voice of|listening",title,re.I): out.insert(0,"Survey Design / Collection")
         out=[x for x in out if x!="Urban Planning"]+["Air Travel & Aviation"]

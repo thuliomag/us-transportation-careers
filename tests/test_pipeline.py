@@ -69,3 +69,8 @@ def test_page_opens():
         g=b.new_page(); err=[]; g.on("pageerror",lambda e:err.append(str(e)))
         g.route("http://page.test/**",lambda r:r.fulfill(path=str(root/("web/index.html" if r.request.url.endswith(("test/","#jobs")) else r.request.url.split("page.test/")[1].split("?")[0]))))
         g.goto("http://page.test/#jobs"); g.wait_for_selector("#jt",timeout=8000); assert not err; b.close()
+
+def test_aviation_and_finance_rules():
+    from pipeline import classify as C
+    assert C.is_relevant("Analyst, Customer Experience Insights","","aviation") and not C.is_relevant("Analyst - Forecast Modeling","planning of spare parts forecasting","aviation")
+    assert C.is_relevant("Senior Data Scientist","","finance_pt") and not C.is_relevant("Senior Software Engineer","","finance_pt") and not C.is_relevant("Senior Data Scientist","")
