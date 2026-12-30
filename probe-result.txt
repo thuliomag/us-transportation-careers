@@ -1,0 +1,69 @@
+
+# https://careers.fedex.com/api/jobs?keywords=data%20scientist&page=1 text
+plain FAILED HTTPError 403 Client Error: Forbidden for url: https://careers.fedex.com/api/jobs?keywords=data%20scientist&page=1
+browser FAILED RuntimeError HTTP 403
+
+# https://jobs.yougov.com/ js
+browser -> https://jobs.yougov.com/ | YouGov Jobs | board=None
+  >https://jobs.yougov.com/
+  Why join YouGov?>https://jobs.yougov.com/
+  Life at YouGov>https://jobs.yougov.com/life
+  Teams>https://jobs.yougov.com/teams
+  Locations>https://jobs.yougov.com/locations
+  Jobs>https://jobs.yougov.com/jobs
+  Early Careers>https://jobs.yougov.com/early-careers
+  Home>https://jobs.yougov.com/
+  Meet our teams>https://jobs.yougov.com/teams
+  Hear what life at YouGov feels like>https://jobs.yougov.com/life
+  Careers>https://jobs.yougov.com
+  TEXT YouGov Jobs YouGov is a global online research company with a social mission Join our global team to help us make millions of people’s opinions heard for the benefit of our local, national, and international communities Connecting data to understand what the w
+
+# https://www.mwcog.org/about-us/human-resources/job-listings/ js
+browser -> https://www.mwcog.org/about-us/human-resources/job-listings/ | Client Challenge | board=None
+  
+  TEXT Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Enter the characters seen in the 
+
+# https://www.jointheportauthority.com/ js
+browser FAILED RuntimeError HTTP 403
+
+# https://www.iihs.org/about/careers text
+plain -> https://www.iihs.org/about/careers | Careers | board=None
+  Skip to content>https://www.iihs.org/about/careers#content
+  Careers>https://www.iihs.org/about/careers
+  TEXT Careers The Insurance Institute for Highway Safety (IIHS) is an independent, nonprofit scientific and educational organization dedicated to reducing deaths, injuries and property damage from motor vehicle crashes through research and evaluation and through education of consumers, policymakers and safety professionals. The Highway Loss Data Institute (HLDI) shares and supports this mission through scientific studies of insurance data representing the human and economic losses resulting from the ownership and operation of different types of vehicles and by publishing insurance loss results by vehicle make and model. Both organizations are wholly supported by auto insurers and insurance associa
+browser -> https://www.iihs.org/about/careers | Careers | board=None
+  Skip to content>https://www.iihs.org/about/careers#content
+  Careers>https://www.iihs.org/about/careers
+  careers@iihs.org>mailto:careers@iihs.org
+  TEXT Careers The Insurance Institute for Highway Safety (IIHS) is an independent, nonprofit scientific and educational organization dedicated to reducing deaths, injuries and property damage from motor vehicle crashes through research and evaluation and through education of consumers, policymakers and safety professionals. The Highway Loss Data Institute (HLDI) shares and supports this mission through scientific studies of insurance data representing the human and economic losses resulting from the ownership and operation of different types of vehicles and by publishing insurance loss results by vehicle make and model. Both organizations are wholly supported by auto insurers and insurance associa
+
+# https://tjpdc.org/apply/ js
+browser -> https://tjpdc.org/apply/ | Apply - Thomas Jefferson Planning District Commission | board=None
+  Employment Opportunities>https://tjpdc.org/apply/
+  Employment at TJPDC>https://tjpdc.org/apply/
+  TEXT Employment Opportunities LATEST JOB POSTINGS No results Regional Planner III The TJPDC is seeking an experienced planner with specialized knowledge/experience in transportation, multi-modal, and land use planning. Under supervision and direction of the Directo
+
+# https://boards-api.greenhouse.io/v1/boards/esri/jobs text
+plain -> https://boards-api.greenhouse.io/v1/boards/esri/jobs |  | board={'ats': 'greenhouse', 'board': 'esri'}
+  
+  TEXT {"jobs":[{"absolute_url":"https://www.esri.com/careers/5307670007?gh_jid=5307670007","data_compliance":[{"type":"gdpr","requires_consent":false,"requires_processing_consent":false,"requires_retention_consent":false,"retention_period":null,"demographic_data_consent_applies":false}],"internal_job_id":4713825007,"location":{"name":"Redlands, CA"},"metadata":[{"id":4480515007,"name":"Division","value":"Product Development","value_type":"single_select"},{"id":4398877007,"name":"Requisition Type","value":"Domestic","value_type":"single_select"},{"id":4398878007,"name":"Short Term","value":"No","value_type":"single_select"},{"id":5066839007,"name":"Job Category","value":["Software Development and E
+
+# https://www.sabre.com/careers/ js
+browser -> https://www.sabre.com/careers/ | [Error Title] | board=None
+  
+  TEXT Request unsuccessful. Incapsula incident ID: 915000180406902044-39398340656563356 frame [Error Title] www.sabre.com - Additional security check is required Why am I seeing this page? The website you are visiting is protected and accelerated by Imperva. Your co
+
+# https://www.ugpti.org/about/jobs.php js
+browser -> https://www.ugpti.org/about/jobs.php | Page Not Found | UGPTI (Upper Great Plains Transportation Institute) | board=None
+  Scholarship Opportunities>https://www.ugpti.org/education/scholarships.php
+  TEXT Page Not Found Sorry, the page you are looking for might have been removed, had its name changed, or is temporarily unavailable. Please use the navigation menu to find the page you are looking for. You may also want to take a look through our site map . If you
+
+# https://memphismpo.org/careers js
+browser -> https://memphismpo.org/careers | Error 404: Page missing | Memphis MPO | board=None
+  Skip to main content>https://memphismpo.org/careers#main-content-wrapper
+  Skip to main navigation>https://memphismpo.org/careers#main-navigation-inner-h
+  Employment>https://memphismpo.org/data/regional-profiles/regional-trends-employment
+  Studies »>https://memphismpo.org/careers
+  Funding Opportunities>https://memphismpo.org/initiatives/fundingopportunities
+  Error 404: Page missing>https://memphismpo.org/careers
+  TEXT Error 404: Page missing | Memphis MPO Skip to main content Skip to main content Error 404: Page missing We apologize, but the page you are looking for cannot be found. It has either been relocated, deleted, or doesn't exist. Please CLICK HERE to go back home o
