@@ -2085,5 +2085,72 @@
   "ats": "neogov",
   "agency": "houston",
   "track": "aviation"
+ },
+ "dot-co": {
+  "ats": "neogov",
+  "agency": "colorado"
+ },
+ "dot-wv": {
+  "ats": "neogov",
+  "agency": "wv"
+ },
+ "town-of-chapel-hill": {
+  "ats": "neogov",
+  "agency": "chapelhill"
+ },
+ "dot-ga": {
+  "ats": "workday",
+  "host": "georgia.wd5.myworkdayjobs.com",
+  "tenant": "georgia",
+  "site": "TGC",
+  "queries": [
+   "transportation",
+   "mobility",
+   "transit",
+   "traffic",
+   "travel demand"
+  ]
+ },
+ "dot-hi": {
+  "ats": "neogov",
+  "agency": "hawaii"
+ },
+ "dot-wy": {
+  "ats": "neogov",
+  "agency": "wyoming"
+ },
+ "mpo-32198300": {
+  "ats": "neogov",
+  "agency": "rtc"
+ },
+ "wsp": {
+  "ats": "oracle",
+  "host": "emit.fa.ca3.oraclecloud.com",
+  "site": "CX_2001"
+ },
+ "amadeus-north-america": {
+  "ats": "workday",
+  "host": "amadeus.wd502.myworkdayjobs.com",
+  "tenant": "amadeus",
+  "site": "jobs",
+  "queries": [
+   "customer insights",
+   "survey",
+   "data scientist",
+   "operations research",
+   "network planning",
+   "forecasting",
+   "research scientist",
+   "economist"
+  ],
+  "track": "aviation"
+ },
+ "arup-us": {
+  "ats": "generic",
+  "url": "https://jobs.arup.com/"
+ },
+ "city-of-san-jose-department-of-transportation": {
+  "ats": "neogov",
+  "agency": "sanjoseca"
  }
 }
