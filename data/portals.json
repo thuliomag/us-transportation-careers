@@ -133,7 +133,8 @@
  },
  "los-alamos-national-laboratory": {
   "ats": "generic",
-  "url": "https://lanl.jobs/"
+  "url": "https://lanl.jobs/career-areas/technicians",
+  "js": true
  },
  "slac-national-accelerator-laboratory": {
   "ats": "generic",
@@ -1171,5 +1172,205 @@
    "Portuguese"
   ],
   "track": "finance_pt"
+ },
+ "dot-ca": {
+  "ats": "generic",
+  "url": "https://calcareers.ca.gov/CalHRPublic/Search/JobSearchResults.aspx#depid=141",
+  "js": true
+ },
+ "dot-id": {
+  "ats": "neogov",
+  "agency": "issc"
+ },
+ "dot-ky": {
+  "ats": "generic",
+  "url": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/49/home?c=kypersonnelcabinet",
+  "js": true
+ },
+ "dot-md": {
+  "ats": "neogov",
+  "agency": "mdotmd"
+ },
+ "dot-ms": {
+  "ats": "generic",
+  "url": "https://mdot.ms.gov/jobs",
+  "js": true
+ },
+ "dot-nm": {
+  "ats": "generic",
+  "url": "https://www.dot.nm.gov/careers/"
+ },
+ "dot-nd": {
+  "ats": "neogov",
+  "agency": "ndcourts"
+ },
+ "mpo-01197700": {
+  "ats": "generic",
+  "url": "https://www.rpcgb.org/employment-1"
+ },
+ "mpo-04197302": {
+  "ats": "adp",
+  "cid": "ab55dc9a-f5f8-4aac-abb8-57472a6ef163",
+  "cc": "19000101_000003"
+ },
+ "mpo-06197001": {
+  "ats": "neogov",
+  "agency": "mtcca"
+ },
+ "mpo-06197002": {
+  "ats": "generic",
+  "url": "https://www.kerncog.org/category/working-with-kern-cog/employment/"
+ },
+ "mpo-09197501": {
+  "ats": "generic",
+  "url": "https://crcogctgov.isolvedhire.com/jobs/",
+  "js": true
+ },
+ "mpo-10197100": {
+  "ats": "generic",
+  "url": "https://wilmapco.org/mop/"
+ },
+ "mpo-12197801": {
+  "ats": "generic",
+  "url": "https://palmbeachmpo.org/careers/",
+  "js": true
+ },
+ "mpo-26197401": {
+  "ats": "generic",
+  "url": "https://www.semcog.org/data-maps/"
+ },
+ "mpo-29197300": {
+  "ats": "generic",
+  "url": "https://www.ewgateway.org/careers/"
+ },
+ "mpo-36197700": {
+  "ats": "generic",
+  "url": "https://www.gtcmpo.org/Employment"
+ },
+ "mpo-36198201": {
+  "ats": "generic",
+  "url": "https://www.nymtc.org/build-america-center-provides-technical-assistance-bil-funding-opportunities"
+ },
+ "mpo-39197302": {
+  "ats": "generic",
+  "url": "https://www.mvrpc.org/job-opportunities"
+ },
+ "mpo-42196402": {
+  "ats": "generic",
+  "url": "https://www.lackawannacounty.org/government/departments/human_resources/employment.php"
+ },
+ "mpo-42196501": {
+  "ats": "generic",
+  "url": "https://www.dvrpc.org/about-us/business-opportunities"
+ },
+ "mpo-42196502": {
+  "ats": "generic",
+  "url": "https://www.tcrpc-pa.org/careers"
+ },
+ "mpo-45197000": {
+  "ats": "generic",
+  "url": "https://centralmidlands.org/about_us/employment_opportunities.php"
+ },
+ "mpo-48197700": {
+  "ats": "generic",
+  "url": "https://www.alamoareampo.org/joinourteam/jobs/"
+ },
+ "mpo-51199100": {
+  "ats": "generic",
+  "url": "https://www.hrtpo.org/Jobs.aspx",
+  "js": true
+ },
+ "orange-county-transportation-authority": {
+  "ats": "generic",
+  "url": "https://octa.net/about/careers/work-for-octa/jobs/octa-careers/"
+ },
+ "pinellas-suncoast-transit-authority": {
+  "ats": "generic",
+  "url": "https://phe.tbe.taleo.net/phe01/ats/careers/v2/searchResults?org=UH9TY5&cws=41"
+ },
+ "greater-cleveland-regional-transit-authority": {
+  "ats": "generic",
+  "url": "https://www.riderta.com/careers"
+ },
+ "indygo": {
+  "ats": "adp",
+  "cid": "45305ce8-e6fb-4092-9bd8-7f67b881b24c",
+  "cc": "19000101_000001"
+ },
+ "kcata": {
+  "ats": "adp",
+  "cid": "7bd3e24e-b803-494f-a51f-054689334d66",
+  "cc": "19000101_000001"
+ },
+ "metro-transit-st-louis-bi-state-development": {
+  "ats": "generic",
+  "url": "https://bistatedev.csod.com/ux/ats/careersite/5/home?c=bistatedev",
+  "js": true
+ },
+ "wego-public-transit": {
+  "ats": "adp",
+  "cid": "676d8aac-7a2c-471a-8aa3-f40367a5c457",
+  "cc": "19000101_000001"
+ },
+ "new-orleans-regional-transit-authority": {
+  "ats": "adp",
+  "cid": "50b1ca67-da09-4488-bdc7-b46a081505e2",
+  "cc": "19000101_000001"
+ },
+ "reno-sparks-indian-colony": {
+  "ats": "generic",
+  "url": "https://rsic.isolvedhire.com/jobs/",
+  "js": true
+ },
+ "spotsylvania-county": {
+  "ats": "neogov",
+  "agency": "spotsy"
+ },
+ "city-and-county-of-honolulu": {
+  "ats": "neogov",
+  "agency": "honolulu"
+ },
+ "city-of-gastonia": {
+  "ats": "neogov",
+  "agency": "gastonianc"
+ },
+ "coconino-county": {
+  "ats": "neogov",
+  "agency": "coconino"
+ },
+ "international-finance-corporation": {
+  "ats": "generic",
+  "url": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home?c=worldbankgroup&sq=transport",
+  "js": true,
+  "track": "finance"
+ },
+ "mitre": {
+  "ats": "workday",
+  "host": "mitre.wd5.myworkdayjobs.com",
+  "tenant": "mitre",
+  "site": "MITRE",
+  "queries": [
+   "transportation",
+   "mobility",
+   "transit",
+   "traffic",
+   "travel demand"
+  ]
+ },
+ "american-express": {
+  "ats": "generic",
+  "url": "https://careers.americanexpress.com/en/sites/CX_1/jobs?keyword=transportation",
+  "js": true,
+  "track": "finance"
+ },
+ "fairfax-county-va": {
+  "ats": "neogov",
+  "agency": "fairfaxcounty"
+ },
+ "iata-miami-and-washington": {
+  "ats": "generic",
+  "url": "https://iata.csod.com/ux/ats/careersite/1/home?c=iata",
+  "js": true,
+  "track": "aviation"
  }
 }
