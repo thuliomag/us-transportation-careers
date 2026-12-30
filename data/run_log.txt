@@ -1,0 +1,426 @@
+1/393 Lawrence Livermore National Laboratory: ok 14
+2/393 National Laboratory of the Rockies (formerly NREL): fail 429 Client Error: Too Many Requests for url: https://nrel.wd5.myworkdayjobs.com/wday/cxs/n
+3/393 Argonne National Laboratory: fail 429 Client Error: Too Many Requests for url: https://argonne.wd1.myworkdayjobs.com/wday/cx
+4/393 Idaho National Laboratory: fail 403 Client Error: Forbidden for url: https://inl.gov/careers/
+5/393 Brookhaven National Laboratory: fail 429 Client Error: Too Many Requests for url: https://bnl.wd1.myworkdayjobs.com/wday/cxs/bn
+6/393 Princeton Plasma Physics Laboratory: fail 403 Client Error: Forbidden for url: https://www.pppl.gov/careers
+7/393 Sandia National Laboratories: fail 404 Client Error: Not Found for url: https://sandia.avature.net/talentcommunity/SearchJobs
+8/393 Thomas Jefferson National Accelerator Facility: fail 403 Client Error: Forbidden for url: https://www.jlab.org/careers
+9/393 Ames National Laboratory: fail 429 Client Error: Too Many Requests for url: https://isu.wd1.myworkdayjobs.com/wday/cxs/is
+10/393 Oak Ridge National Laboratory: ok 64
+11/393 Los Alamos National Laboratory: ok 1
+12/393 Savannah River National Laboratory: ok 5
+13/393 Pacific Northwest National Laboratory: fail HTTP 403
+14/393 Fermi National Accelerator Laboratory: fail 429 Client Error: Too Many Requests for url: https://fermilab.wd5.myworkdayjobs.com/wday/c
+15/393 National Energy Technology Laboratory: ok 1
+16/393 SLAC National Accelerator Laboratory: ok 2
+17/393 US Department of Transportation: ok 38
+18/393 Office of the Assistant Secretary for Research and: ok 0
+19/393 Volpe National Transportation Systems Center: ok 0
+20/393 Turner-Fairbank Highway Research Center: ok 9
+21/393 Transportation Security Administration: ok 18
+22/393 General Services Administration: ok 0
+23/393 Environmental Protection Agency: ok 0
+24/393 US Department of Energy: ok 0
+25/393 National Science Foundation: ok 0
+26/393 US Army Corps of Engineers: ok 0
+27/393 Federal Highway Administration: ok 9
+28/393 Federal Transit Administration: ok 2
+29/393 National Highway Traffic Safety Administration: ok 0
+30/393 Bureau of Transportation Statistics: ok 0
+31/393 Federal Aviation Administration: ok 25
+32/393 Maritime Administration: ok 1
+33/393 Federal Railroad Administration: ok 0
+34/393 Federal Motor Carrier Safety Administration: ok 0
+35/393 Lawrence Berkeley National Laboratory: ok 3
+36/393 Arkansas Department of Transportation: ok 37
+37/393 Florida Department of Transportation: ok 109
+38/393 Georgia Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://georgia.wd5.myworkdayjobs.com/wday/cx
+39/393 Connecticut Department of Transportation: ok 2
+40/393 Illinois Department of Transportation: ok 85
+41/393 Alabama Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+42/393 Delaware Department of Transportation: ok 1
+43/393 Indiana Department of Transportation: ok 104
+44/393 Kansas Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
+45/393 Maine Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.maine.gov/mdot
+46/393 Kentucky Transportation Cabinet: fail Careers page opened, but its list of openings could not be recognised
+47/393 Massachusetts Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.mass.gov/orgs/massachusetts-department-of
+48/393 California Department of Transportation (Caltrans): fail Careers page opened, but its list of openings could not be recognised
+49/393 Idaho Transportation Department: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+50/393 Colorado Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+51/393 Hawaii Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+52/393 Alaska Department of Transportation & Public Facil: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+53/393 Arizona Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
+54/393 Nevada Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.dot.nv.gov/
+55/393 New Hampshire Department of Transportation: fail 403 Client Error: Forbidden for url: https://www.dot.nh.gov/
+56/393 New Jersey Department of Transportation: fail The recorded website does not mention this organization
+57/393 Minnesota Department of Transportation: ok 1
+58/393 Maryland Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+59/393 Iowa Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+60/393 Missouri Department of Transportation: ok 1
+61/393 Nebraska Department of Transportation: ok 83
+62/393 Louisiana Department of Transportation and Develop: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+63/393 Oklahoma Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://okgov.wd1.myworkdayjobs.com/wday/cxs/
+64/393 New Mexico Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
+65/393 Michigan Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+66/393 North Carolina Department of Transportation: fail The recorded website does not mention this organization
+67/393 Oregon Department of Transportation: fail 429 Client Error: Too Many Requests for url: https://oregon.wd5.myworkdayjobs.com/wday/cxs
+68/393 Montana Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
+69/393 North Dakota Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+70/393 South Dakota Department of Transportation: ok 2
+71/393 Ohio Department of Transportation: fail 404 Client Error: Not Found for url: https://www.transportation.ohio.gov/
+72/393 New York State Department of Transportation: ok 10
+73/393 Virginia Department of Transportation: fail HTTPSConnectionPool(host='jobs.virginia.gov', port=443): Max retries exceeded with url: /j
+74/393 Mississippi Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+75/393 Vermont Agency of Transportation: ok 47
+76/393 South Carolina Department of Transportation: fail 404 Client Error: Not Found for url: https://www.scdot.org/careers.html
+77/393 Tennessee Department of Transportation: ok 2
+78/393 Utah Department of Transportation: fail The recorded website does not mention this organization
+79/393 District Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
+80/393 Rhode Island Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+81/393 Texas Department of Transportation: fail Careers page opened, but its list of openings could not be recognised
+82/393 Pennsylvania Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+83/393 Birmingham MPO: fail Careers page opened, but its list of openings could not be recognised
+84/393 Maricopa Association of Governments: fail 403 Client Error: Forbidden for url: https://azmag.gov/About-Us/Careers
+85/393 Wisconsin Department of Transportation: ok 1
+86/393 West Virginia Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+87/393 San Diego Association of Governments: ok 2
+88/393 Washington State Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+89/393 Fresno Council of Governments: fail 403 Client Error: Forbidden for url: https://www.fresnocog.org/
+90/393 Stanislaus COG: fail The site asks for a human check or blocks robots
+91/393 Wyoming Department of Transportation: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+92/393 Kern COG: fail HTTP 403
+93/393 Metropolitan Transportation Commission: fail 403 Client Error: Forbidden for url: https://mtc.ca.gov/about-mtc/careers
+94/393 Central Arkansas Regional Transportation Study: ok 1
+95/393 San Joaquin COG: ok 0
+96/393 Pima Association of Governments: fail Careers page opened, but its list of openings could not be recognised
+97/393 Association of Monterey Bay Area Governments: ok 1
+98/393 Sacramento Area COG: fail The hiring portal did not answer
+99/393 Pikes Peak Area COG: ok 1
+100/393 METROPLAN Orlando: fail The recorded website does not mention this organization
+101/393 South Central Regional Council of Governments (SCR: ok 0
+102/393 Lee County MPO: ok 0
+103/393 Southern California Association of Governments: fail The hiring portal did not answer
+104/393 National Capital Region Transportation Planning Bo: fail Careers page opened, but its list of openings could not be recognised
+105/393 Volusia-Flagler TPO: fail HTTPSConnectionPool(host='www.vftpo.org', port=443): Max retries exceeded with url: / (Cau
+106/393 Forward Pinellas: fail 403 Client Error: Forbidden for url: https://forwardpinellas.org/
+107/393 Hillsborough TPO: fail 403 Client Error: Forbidden for url: https://planhillsborough.org/
+108/393 Broward MPO: ok 0
+109/393 North Florida Transportation Planning Organization: fail 404 Client Error: Not Found for url: https://northfloridatpo.com/careers
+110/393 Miami-Dade TPO: fail Careers page opened, but its list of openings could not be recognised
+111/393 Space Coast Transportation Planning Organization: fail 403 Client Error: Forbidden for url: https://www.spacecoasttpo.com/
+112/393 Community Planning Association of Southwest Idaho: fail The recorded website does not mention this organization
+113/393 Denver Regional COG: fail The hiring portal did not answer
+114/393 Palm Beach TPA: fail Careers page opened, but its list of openings could not be recognised
+115/393 Wilmington Area Planning Council: fail Careers page opened, but its list of openings could not be recognised
+116/393 Polk County Transportation Planning Organization: ok 29
+117/393 Sarasota/Manatee MPO: fail Careers page opened, but its list of openings could not be recognised
+118/393 Des Moines Area MPO: ok 0
+119/393 Northwest Indiana Regional Planning Commission: ok 104
+120/393 Atlanta Regional Commission (ARC): ok 6
+121/393 Baltimore Regional Transportation Board: fail 403 Client Error: Forbidden for url: https://www.baltometro.org/
+122/393 Boston Region MPO: ok 7
+123/393 Wichita Area MPO: fail Careers page opened, but its list of openings could not be recognised
+124/393 Chicago Metropolitan Agency for Planning: ok 0
+125/393 Louisville/Jefferson County KY-IN MPO: fail Careers page opened, but its list of openings could not be recognised
+126/393 Oahu MPO: fail Careers page opened, but its list of openings could not be recognised
+127/393 Capital Region COG: fail Careers page opened, but its list of openings could not be recognised
+/home/runner/work/us-transportation-careers/us-transportation-careers/pipeline/adapters.py:8: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  def text(h): return re.sub(r"\s+"," ",BeautifulSoup(html.unescape(h or ""),"html.parser").get_text(" ")).strip()
+/home/runner/work/us-transportation-careers/us-transportation-careers/pipeline/adapters_extra.py:194: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  for a in BeautifulSoup(h,"html.parser").find_all("a",href=True):
+128/393 Capital Regional Planning Commission: fail 404 Client Error: Not Found for url: https://www.crpcla.org/careers
+129/393 Grand Valley Metropolitan Council: fail Careers page opened, but its list of openings could not be recognised
+130/393 Pioneer Valley MPO: ok 3
+131/393 Metropolitan Area Planning Agency: ok 1
+132/393 Southeastern Massachusetts MPO: ok 0
+133/393 Regional Planning Commission: fail Careers page opened, but its list of openings could not be recognised
+134/393 North Jersey Transportation Planning Authority: ok 13
+135/393 Central Massachusetts MPO: ok 0
+136/393 Regional Transportation Commission of Southern Nev: fail 403 Client Error: Forbidden for url: https://www.rtcsnv.com/
+137/393 Capital Region Transportation Council: ok 0
+138/393 Syracuse Metropolitan Transportation Council: fail Careers page opened, but its list of openings could not be recognised
+139/393 Southeast Michigan COG: fail Careers page opened, but its list of openings could not be recognised
+140/393 Indianapolis MPO: fail HTTPSConnectionPool(host='www.indympo.org', port=443): Max retries exceeded with url: / (C
+141/393 Greater Buffalo-Niagara Regional Transportation Co: ok 0
+142/393 Mid-Region COG: fail Careers page opened, but its list of openings could not be recognised
+143/393 Capital Area MPO: ok 0
+144/393 Northeast Ohio Areawide Coordinating Agency: fail 403 Client Error: Forbidden for url: https://www.noaca.org/
+145/393 Akron Metropolitan Area Transportation Study: fail 404 Client Error: Not Found for url: https://www.amatsplanning.org/careers
+146/393 Metropolitan Council: fail The hiring portal did not answer
+147/393 Lake Erie West Regional Council: fail HTTPSConnectionPool(host='www.tmacog.org', port=443): Max retries exceeded with url: / (Ca
+148/393 Mid-America Regional Council: fail Careers page opened, but its list of openings could not be recognised
+149/393 Indian Nations COG: fail The recorded website does not mention this organization
+150/393 Association of Central Oklahoma Governments: fail 404 Client Error: Not Found for url: https://www.acogok.org/careers
+151/393 New York Metropolitan Transportation Council: fail Careers page opened, but its list of openings could not be recognised
+152/393 Mid-Ohio Regional Planning Commission: ok 13
+153/393 Charlotte Regional Transportation Planning Organiz: fail 404 Client Error: Not Found for url: https://crtpo.org/careers
+154/393 Genesee Transportation Council: fail Careers page opened, but its list of openings could not be recognised
+155/393 Ohio-Kentucky-Indiana Regional Council of Governme: ok 0
+156/393 Metro: ok 14
+157/393 South Jersey Transportation Planning Organization: fail Careers page opened, but its list of openings could not be recognised
+158/393 East-West Gateway Council of Government: fail Careers page opened, but its list of openings could not be recognised
+159/393 Miami Valley Regional Planning Commission: fail Careers page opened, but its list of openings could not be recognised
+160/393 Harrisburg Area Transportation Study: fail Careers page opened, but its list of openings could not be recognised
+161/393 Lehigh Valley Transportation Study: ok 0
+162/393 Southwestern Pennsylvania Commission: fail Careers page opened, but its list of openings could not be recognised
+163/393 Lancaster County MPO: fail Careers page opened, but its list of openings could not be recognised
+164/393 Greater Nashville Regional Council: ok 10
+165/393 State Planning Council: fail 404 Client Error: Not Found for url: https://planning.ri.gov/careers
+166/393 Knoxville Regional Transportation Planning Organiz: fail 404 Client Error: Not Found for url: https://knoxtpo.org/careers
+167/393 El Paso MPO: ok 0
+168/393 Houston-Galveston Area Council: fail 403 Client Error: Forbidden for url: https://www.h-gac.com/careers
+169/393 Memphis Urban Area MPO: fail Careers page opened, but its list of openings could not be recognised
+170/393 Greenville-Pickens Area Transportation Study: fail 404 Client Error: Not Found for url: https://gpats.org/careers
+171/393 Charleston Area Transportation Study: ok 2
+172/393 Capital Area MPO: ok 3
+173/393 Mountainland Association of Governments: ok 2
+174/393 Columbia Area Transportation Study: fail robots.txt asks robots not to read this page
+175/393 Delaware Valley Regional Planning Commission: fail Careers page opened, but its list of openings could not be recognised
+176/393 Wasatch Front Regional Council: ok 0
+177/393 Rio Grande Valley MPO: fail 403 Client Error: Forbidden for url: https://www.rgvmpo.org/
+178/393 Puerto Rico Metropolitan Planning Organization: fail HTTPSConnectionPool(host='act.dtop.pr.gov', port=443): Max retries exceeded with url: / (C
+179/393 Richmond Area MPO: ok 1
+180/393 Lackawanna/Luzerne MPO: fail Careers page opened, but its list of openings could not be recognised
+181/393 Metra: fail 403 Client Error: Forbidden for url: https://metra.com/careers
+182/393 Valley Metro (bus and rail): ok 11
+183/393 Los Angeles Metro: ok 16
+184/393 Charlottesville-Albemarle MPO: fail Careers page opened, but its list of openings could not be recognised
+185/393 Southeastern Wisconsin Regional Planning Commissio: ok 0
+186/393 Pace Suburban Bus: ok 25
+187/393 San Francisco Municipal Transportation Agency (Mun: ok 33
+188/393 Hampton Roads Transportation Planning Organization: fail Careers page opened, but its list of openings could not be recognised
+189/393 North Central Texas COG: ok 1
+190/393 Chicago Transit Authority: ok 0
+191/393 Sacramento Regional Transit District: ok 3
+192/393 Alamo Area MPO: fail Careers page opened, but its list of openings could not be recognised
+193/393 AC Transit: ok 6
+194/393 Puget Sound Regional Council: ok 1
+195/393 Golden Gate Bridge, Highway and Transportation Dis: ok 8
+196/393 Caltrain: ok 15
+197/393 Community Transit: fail HTTPSConnectionPool(host='careers-commtrans.icims.com', port=443): Max retries exceeded wi
+198/393 Sound Transit: ok 62
+199/393 Bay Area Rapid Transit (BART): fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+200/393 Santa Clara Valley Transportation Authority: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+201/393 Regional Transportation District: ok 3
+202/393 Los Angeles World Airports: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+203/393 Dallas Area Rapid Transit: ok 6
+204/393 Houston METRO: ok 20
+205/393 Trinity Metro: fail 429 Client Error: Too Many Requests for url: https://dart.wd1.myworkdayjobs.com/wday/cxs/d
+206/393 CapMetro: fail 429 Client Error: Too Many Requests for url: https://mtminc.wd1.myworkdayjobs.com/wday/cxs
+207/393 San Diego Metropolitan Transit System: fail Careers page opened, but its list of openings could not be recognised
+208/393 Miami-Dade Department of Transportation and Public: fail 403 Client Error: Forbidden for url: https://www.miamidade.gov/global/humanresources/jobs/
+209/393 Orange County Transportation Authority: fail Careers page opened, but its list of openings could not be recognised
+210/393 Metropolitan Transportation Authority: fail 403 Client Error: Forbidden for url: https://careers.mta.org/
+211/393 VIA Metropolitan Transit: ok 0
+212/393 Pierce Transit: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+213/393 Jacksonville Transportation Authority: ok 0
+214/393 SEPTA: ok 54
+215/393 Hillsborough Area Regional Transit: fail Careers page opened, but its list of openings could not be recognised
+216/393 Broward County Transit: fail The hiring portal did not answer
+217/393 Pinellas Suncoast Transit Authority: fail Careers page opened, but its list of openings could not be recognised
+218/393 WMATA: ok 12
+219/393 LYNX: ok 1
+220/393 King County Metro: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+221/393 COTA: ok 0
+222/393 Utah Transit Authority: fail 403 Client Error: Forbidden for url: https://careers.rideuta.com/
+223/393 NJ Transit: fail Careers page opened, but its list of openings could not be recognised
+224/393 MBTA: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+225/393 Maryland Transit Administration: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+226/393 MARTA: ok 14
+227/393 Milwaukee County Transit System: ok 11
+228/393 Greater Cleveland Regional Transit Authority: fail Careers page opened, but its list of openings could not be recognised
+229/393 TriMet: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+230/393 Metro Transit St. Louis (Bi-State Development): fail Careers page opened, but its list of openings could not be recognised
+231/393 Rhode Island Public Transit Authority: fail 403 Client Error: Forbidden for url: https://www.ripta.com/
+232/393 Memphis Area Transit Authority: ok 13
+233/393 KCATA: fail Careers page opened, but its list of openings could not be recognised
+234/393 IndyGo: fail Careers page opened, but its list of openings could not be recognised
+235/393 Metro Transit (Minneapolis–St. Paul): fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+236/393 Amtrak: ok 63
+237/393 New Orleans Regional Transit Authority: fail Careers page opened, but its list of openings could not be recognised
+238/393 Spotsylvania County: fail No official website recorded
+239/393 Pittsburgh Regional Transit: fail Careers page opened, but its list of openings could not be recognised
+240/393 Charlotte Area Transit System: fail 403 Client Error: Forbidden for url: https://www.charlottenc.gov/CATS
+241/393 City of Hallandale Beach: fail No official website recorded
+242/393 WeGo Public Transit: fail Careers page opened, but its list of openings could not be recognised
+243/393 Reno-Sparks Indian Colony: fail No official website recorded
+244/393 City of Norfolk: fail No official website recorded
+245/393 City and County of Honolulu: fail No official website recorded
+246/393 Regional Transportation Commission of Southern Nev: fail 403 Client Error: Forbidden for url: https://www.rtcsnv.com/
+247/393 Josephine County: fail No official website recorded
+248/393 City of Mesa: fail No official website recorded
+249/393 City of Gastonia: fail No official website recorded
+250/393 Town of Chapel Hill: fail No official website recorded
+251/393 Chesterfield County: fail No official website recorded
+252/393 City of Elk Grove: fail No official website recorded
+253/393 City of Flagstaff: fail No official website recorded
+254/393 Sarasota County Government: fail No official website recorded
+255/393 City of Miami Beach: fail No official website recorded
+256/393 ABQ RIDE: fail HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with ur
+257/393 UC Davis Institute of Transportation Studies: ok 1
+258/393 University of Texas at Arlington, Civil Engineerin: fail robots.txt asks robots not to read this page
+259/393 Arizona State University (civil engineering, trans: fail 429 Client Error: Too Many Requests for url: https://asu.wd1.myworkdayjobs.com/wday/cxs/as
+260/393 University of Texas at Austin Center for Transport: fail 404 Client Error: Not Found for url: https://ctr.utexas.edu/careers
+261/393 UCLA Institute of Transportation Studies: fail 404 Client Error: Not Found for url: https://its.ucla.edu/careers
+262/393 City of Alpharetta: fail No official website recorded
+263/393 University of Michigan Transportation Research Ins: fail 403 Client Error: Forbidden for url: https://www.umtri.umich.edu/
+264/393 City of Fremont: fail No official website recorded
+265/393 Texas A&M Transportation Institute: fail 429 Client Error: Too Many Requests for url: https://tamus.wd1.myworkdayjobs.com/wday/cxs/
+266/393 Coconino County: fail No official website recorded
+267/393 University of Florida Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
+268/393 Portland State TREC: fail 404 Client Error: Not Found for url: https://trec.pdx.edu/careers
+269/393 MIT mobility and transit research: ok 1
+270/393 Center for Urban Transportation Research (USF): ok 1
+271/393 Charlotte County: fail No official website recorded
+272/393 Institute for Transportation, Iowa State: fail 404 Client Error: Not Found for url: https://www.intrans.iastate.edu/careers
+273/393 City of Suffolk: fail No official website recorded
+274/393 City of Oakland: fail No official website recorded
+275/393 Rutgers CAIT: fail 403 Client Error: Forbidden for url: https://cait.rutgers.edu/
+276/393 Georgia Tech transportation programs: ok 2
+277/393 Northwestern University Transportation Center: ok 4
+278/393 Asian Development Bank: fail 403 Client Error: Forbidden for url: https://www.adb.org/
+279/393 ITRE, NC State University: fail 404 Client Error: Not Found for url: https://itre.ncsu.edu/careers
+280/393 Upper Great Plains Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
+281/393 OECD: fail 403 Client Error: Forbidden for url: https://www.oecd.org/
+282/393 International Transport Forum: fail 403 Client Error: Forbidden for url: https://www.itf-oecd.org/
+283/393 UC Berkeley Institute of Transportation Studies / : ok 3
+284/393 RAND Corporation: fail 403 Client Error: Forbidden for url: https://www.rand.org/
+285/393 United Nations: fail HTTP 403
+286/393 Mathematica: fail 403 Client Error: Forbidden for url: https://www.mathematica.org/career-opportunities
+287/393 International Finance Corporation: fail Careers page opened, but its list of openings could not be recognised
+288/393 Leonard Transportation Center (CSUSB): ok 1
+289/393 World Bank: ok 0
+290/393 Inter-American Development Bank: ok 4
+291/393 Transportation Research Board: ok 18
+292/393 National Academies of Sciences, Engineering, and M: ok 18
+293/393 Urban Institute: ok 6
+294/393 Shared-Use Mobility Center: ok 1
+295/393 MITRE: fail 403 Client Error: Forbidden for url: https://www.mitre.org/
+296/393 WSP: fail 403 Client Error: Forbidden for url: https://www.wsp.com/en-us/careers
+297/393 Jacobs: fail robots.txt asks robots not to read this page
+298/393 Virginia Tech Transportation Institute: fail Careers page opened, but its list of openings could not be recognised
+299/393 Eno Center for Transportation: ok 2
+300/393 University of Washington transportation programs: fail Careers page opened, but its list of openings could not be recognised
+301/393 AECOM: ok 781
+302/393 HNTB: fail 429 Client Error: Too Many Requests for url: https://hntb.wd5.myworkdayjobs.com/wday/cxs/h
+303/393 Insurance Institute for Highway Safety: fail Careers page opened, but its list of openings could not be recognised
+304/393 Institute for Transportation and Development Polic: fail Careers page opened, but its list of openings could not be recognised
+305/393 HDR (including HDR Decision Economics): ok 0
+306/393 Michael Baker International: ok 137
+307/393 Parsons: ok 0
+308/393 Arcadis: ok 246
+309/393 TYLin (T.Y. Lin International): fail 403 Client Error: Forbidden for url: https://www.tylin.com/careers
+310/393 Dewberry: fail HTTPSConnectionPool(host='careers-dewberry.icims.com', port=443): Max retries exceeded wit
+311/393 WGI: fail HTTPSConnectionPool(host='careers-wginc.icims.com', port=443): Max retries exceeded with u
+312/393 Gannett Fleming (GFT): ok 40
+313/393 Stantec: fail Careers page opened, but its list of openings could not be recognised
+314/393 VHB: ok 1
+315/393 AtkinsRéalis: ok 1
+316/393 NORC at the University of Chicago: fail Careers page opened, but its list of openings could not be recognised
+317/393 Fehr & Peers: ok 34
+318/393 RS&H: ok 1
+319/393 Kittelson & Associates: ok 4
+320/393 Nelson\Nygaard: ok 2
+321/393 DKS Associates: fail Careers page opened, but its list of openings could not be recognised
+322/393 TranSystems: ok 40
+323/393 Burns & McDonnell: fail Careers page opened, but its list of openings could not be recognised
+324/393 Steer: fail 403 Client Error: Forbidden for url: https://www.steergroup.com/careers
+325/393 Southwest Research Institute: fail Careers page opened, but its list of openings could not be recognised
+326/393 Foursquare ITP: ok 1
+327/393 Ebp US: fail 403 Client Error: Forbidden for url: https://www.ebp.global/us-en/careers
+328/393 Cambridge Systematics: ok 6
+329/393 High Street Consulting Group: ok 0
+330/393 ICF: ok 26
+331/393 RSG: ok 3
+332/393 Alta Planning + Design: ok 1
+333/393 StreetLight Data: fail robots.txt asks robots not to read this page
+334/393 Iteris: ok 1
+335/393 Remix by Via: ok 192
+336/393 INRIX: ok 3
+337/393 Populus: fail 404 Client Error: Not Found for url: https://www.populus.ai/careers
+338/393 Modern Mobility Partners: ok 4
+339/393 Toole Design: ok 4
+340/393 Abt Global: ok 4
+341/393 Westat: ok 0
+342/393 Replica: ok 0
+343/393 Bentley Systems: fail 429 Client Error: Too Many Requests for url: https://bentleysystems.wd5.myworkdayjobs.com/
+344/393 Caliper Corporation: ok 1
+345/393 Swiftly: fail Careers page opened, but its list of openings could not be recognised
+346/393 Waymo: ok 290
+347/393 ETC Institute: fail Careers page opened, but its list of openings could not be recognised
+348/393 Zoox: ok 284
+349/393 Motional: ok 77
+350/393 Ecolane: fail 404 Client Error: Not Found for url: https://www.ecolane.com/careers
+351/393 Nuro: ok 99
+352/393 May Mobility: ok 37
+353/393 TomTom: ok 3
+354/393 Toyota Research Institute: ok 55
+355/393 Aurora Innovation: ok 1
+356/393 Tesla: fail 403 Client Error: Forbidden for url: https://www.tesla.com/careers/search
+357/393 PTV Group (US): ok 4
+358/393 General Motors: fail 404 Client Error: Not Found for url: https://generalmotors.avature.net/en_US/TalentCommuni
+359/393 Honda Research Institute USA: ok 1
+360/393 Rivian: fail 403 Client Error: Forbidden for url: https://events.riviancareers.com/riviancareersinterim
+361/393 Bosch (US): ok 5
+362/393 Toyota Motor North America: ok 25
+363/393 Hyundai Motor America: ok 66
+364/393 Ford: ok 3
+365/393 Uber: fail 406 Client Error: Not Acceptable for url: https://www.uber.com/us/en/careers/list/?query=t
+366/393 Lyft: ok 156
+367/393 Amazon: ok 34
+368/393 Via Transportation: ok 192
+369/393 Kimley-Horn: fail The site was too slow to finish reading
+370/393 Hayden AI: ok 11
+371/393 Qualcomm: fail Careers page opened, but its list of openings could not be recognised
+372/393 Mobileye: fail Careers page opened, but its list of openings could not be recognised
+373/393 HERE Technologies: fail HTTPSConnectionPool(host='careers-here.icims.com', port=443): Max retries exceeded with ur
+374/393 JPMorganChase: ok 370
+375/393 S&P Global Ratings: fail 403 Client Error: Forbidden for url: https://www.spglobal.com/
+376/393 Fitch Ratings: ok 58
+377/393 Mastercard: fail 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday
+378/393 Visa: fail 429 Client Error: Too Many Requests for url: https://visa.wd5.myworkdayjobs.com/wday/cxs/v
+379/393 NVIDIA: ok 1
+380/393 Bank of America: fail 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/gh
+381/393 Citi: fail 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/c
+382/393 Aptiv: ok 2
+383/393 Capital One: ok 119
+384/393 KBRA: ok 65
+385/393 Moody's Ratings: ok 4
+386/393 Morgan Stanley: ok 0
+387/393 RTI International: fail The site was too slow to finish reading
+388/393 Goldman Sachs: ok 4
+389/393 Wells Fargo: ok 2
+390/393 American Express: fail Careers page opened, but its list of openings could not be recognised
+391/393 CDM Smith: fail The site was too slow to finish reading
+392/393 Macquarie Group: ok 2
+393/393 Mead & Hunt: fail The site was too slow to finish reading
+national sweep: transportation modeler 1 HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=transportation+modeler&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ffbccacab70>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))
+national sweep: transit planner 1 HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=transit+planner&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ffbccac8200>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))
+national sweep: senior transportation 1 HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=senior+transportation&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ffbccacbd10>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))
+national sweep: transportation analyst 1 HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=transportation+analyst&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ffba9e8f950>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))
+national sweep: transportation engineer 1 HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=transportation+engineer&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ffbccacb470>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))
+national sweep: transportation planning manager 1 HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=transportation+planning+manager&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ffbccaca210>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))
+national sweep: mobility 1 HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=mobility&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ffba9e8c200>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))
+national sweep: traffic engineer 1 HTTPSConnectionPool(host='www.governmentjobs.com', port=443): Max retries exceeded with url: /jobs?keyword=traffic+engineer&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.governmentjobs.com', port=443) at 0x7ffba9e8eff0>, 'Connection to www.governmentjobs.com timed out. (connect timeout=30)'))
+{'last_run': '2026-12-30T15:46:59Z', 'checked': 169, 'failed': 224, 'new': 454, 'closed': 1, 'minutes': 48.1, 'last_full_run': '2026-12-30T15:46:59Z'}
