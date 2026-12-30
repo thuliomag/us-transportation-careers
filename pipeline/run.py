@@ -27,9 +27,9 @@ def check(e,conf,js,old):
         except Exception:
             if not(e.get("official_website") or e.get("careers_url")): raise
     starts=[]; err=None
-    for g in HINTS.get(e["employer_id"],[])+guesses(e):
+    for g in HINTS.get(e["employer_id"],[]):
         if "start" in g: starts.append(g["start"]); continue
-        g={k:v for k,v in g.items() if k!="guess"}
+        g=dict(g)
         try:
             if g["ats"]=="neogov" and not X.named(e,get(f"https://www.governmentjobs.com/careers/{g['agency']}").text): continue
             g=tune(g,e); r=ADAPTERS[g["ats"]](g)
@@ -48,11 +48,6 @@ def still_open(j):
         return True if j["official_job_title"][:25].lower() in t else None
     except Exception as x: return False if getattr(getattr(x,"response",None),"status_code",0) in(404,410) else None
 HINTS=load("hints.json",{})      # addresses worth trying first; each is used only if it answers with postings
-def guesses(e):
-    """Public agencies often use their web address as their GovernmentJobs name."""
-    if e["employer_type"] not in("MPO","Transit Agency") or not e.get("official_website"): return []
-    w=re.sub(r"^www\.","",X.urlparse(e["official_website"]).netloc).split(".")[0]
-    return [dict(ats="neogov",agency=w,guess=1)] if len(w)>3 else []
 def strict(e): return e.get("track") in("aviation","finance_pt") or e["employer_type"] in("International Organization","Development Bank")
 def wanted(raw,e):
     d=raw.get("_text") or raw.get("description") or ""
@@ -156,19 +151,25 @@ def _run(only=None,limit=None,js=True,workers=8,now=None,failed=False,shard=None
             a["other_locations"]=sorted({", ".join(filter(None,[j.get("city"),j.get("state")])) for j in rest}-{"",", ".join(filter(None,[a.get("city"),a.get("state")]))}|set(a.get("other_locations") or []))[:60]
             for j in rest: J.pop(j["job_id"])
     new=[i for i in new if i in J]
-    sweep_nation(E,J,put,now) if not only and not limit and not failed else None
-    for j in J.values(): j["verification_status"]=C.status(j,today)
-    cnt=collections.Counter(j["employer_id"] for j in J.values() if j["verification_status"] in("Verified Open","Closing Soon"))
-    for e in E:
-        n=cnt[e["employer_id"]]; e["open_count"]=n; r=e.pop("_n",None)
-        if r is not None: e["search_note"]=f"{r} {'posting' if r==1 else 'postings'} returned by the official portal; {n} relevant and open."
-        if n: e["search_status"]="Searched: relevant openings found"
-        elif e["search_status"].startswith("Searched") or r is not None: e["search_status"]="Searched: no relevant openings"
-    ok=sum(v[0]=="ok" for v in res.values())
-    meta.update(last_run=now,checked=ok,failed=len(todo)-ok,new=len(new),closed=len(closed),minutes=round((time.time()-t0)/60,1))
-    if not only and not limit and not failed: meta["last_full_run"]=now
-    meta["runs"]=([dict(at=now,checked=ok,failed=len(todo)-ok,new=len(new),closed=len(closed))]+meta.get("runs",[]))[:60]
-    dump("employers.json",E); dump("jobs.json",list(J.values())); dump("portals.json",conf); dump("search_history.json",hist[-8000:]); dump("meta.json",meta); return meta
+    def finish():
+        for j in J.values(): j["verification_status"]=C.status(j,today)
+        cnt=collections.Counter(j["employer_id"] for j in J.values() if j["verification_status"] in("Verified Open","Closing Soon"))
+        for e in E:
+            n=cnt[e["employer_id"]]; e["open_count"]=n; r=e.pop("_n",None)
+            if r is not None: e["search_note"]=f"{r} {'posting' if r==1 else 'postings'} returned by the official portal; {n} relevant and open."
+            if n: e["search_status"]="Searched: relevant openings found"
+            elif e["search_status"].startswith("Searched") or r is not None: e["search_status"]="Searched: no relevant openings"
+    def save():
+        nonlocal new
+        finish(); new=[i for i in new if i in J]
+        ok=sum(v[0]=="ok" for v in res.values())
+        meta.update(last_run=now,checked=ok,failed=len(todo)-ok,new=len(new),closed=len(closed),minutes=round((time.time()-t0)/60,1))
+        if not only and not limit and not failed: meta["last_full_run"]=now
+        meta["runs"]=([dict(at=now,checked=ok,failed=len(todo)-ok,new=len(new),closed=len(closed))]+meta.get("runs",[]))[:60]
+        dump("employers.json",E); dump("jobs.json",list(J.values())); dump("portals.json",conf); dump("search_history.json",hist[-8000:]); dump("meta.json",meta)
+    base=list(meta.get("runs",[])); save()                                # what was read is safe before the slower national search
+    if not only and not limit and not failed: meta["runs"]=base; sweep_nation(E,J,put,now); save()
+    return meta
 def sweep_nation(E,J,put,now):
     """GovernmentJobs national search: catches public employers whose own board is unknown. New cities and counties are added;
     MPOs and councils missing from the directory are not, because that list was deliberately cut to the largest ones."""
@@ -176,7 +177,7 @@ def sweep_nation(E,J,put,now):
     for q in ["transportation planner","travel demand","transportation modeler","transit planner","senior transportation","transportation analyst","transportation engineer","transportation planning manager","mobility","traffic engineer"]:
         for p in(1,2,3):
             try: r=get("https://www.governmentjobs.com/jobs",params=dict(keyword=q,page=p))
-            except Exception as x: print("national sweep:",q,p,x); break
+            except Exception as x: print("national sweep stopped:",q,p,str(x)[:120]); return
             s=X.BeautifulSoup(r.text,"html.parser")
             for h in s.find_all("h3"):
                 a=h.find("a",href=re.compile(r"/jobs/\d+-\d/"))

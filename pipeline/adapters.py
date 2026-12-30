@@ -4,20 +4,23 @@ Any error is raised: the caller records the employer as "Search unsuccessful", n
 import html, os, re, threading, time, requests
 from bs4 import BeautifulSoup
 UA={"User-Agent":"transport-careers/1.0 (personal job search; contact: set CONTACT_EMAIL)".replace("set CONTACT_EMAIL",os.getenv("CONTACT_EMAIL","not set"))}
-_next={}; _lk=threading.Lock()
+_down={}; _next={}; _lk=threading.Lock()
 def polite(url):
     """One request at a time per hiring system, spaced out, so shared portals are not overloaded."""
-    h=requests.utils.urlparse(url).netloc; g=next((x for x in("governmentjobs.com","myworkdayjobs.com","icims.com","oraclecloud.com","usajobs.gov") if h.endswith(x)),h); gap={"governmentjobs.com":2.5,"myworkdayjobs.com":2.5}.get(g,1)
+    h=requests.utils.urlparse(url).netloc; g=next((x for x in("governmentjobs.com","myworkdayjobs.com","icims.com","oraclecloud.com","usajobs.gov") if h.endswith(x)),h); gap={"governmentjobs.com":4,"myworkdayjobs.com":2.5}.get(g,1)
     with _lk: t=max(time.time(),_next.get(g,0)); _next[g]=t+gap
     time.sleep(max(0,t-time.time()))
 def send(method,url,**k):
     """Waits and tries again when a portal asks for a pause or drops the connection; any other refusal is final."""
+    g=requests.utils.urlparse(url).netloc
+    if _down.get(g,0)>=3: raise RuntimeError(f"{g} stopped answering this machine; it will be tried again in the next search")
     for n in range(4):
         polite(url)
         try: r=requests.request(method,url,**k)
         except (requests.ConnectionError,requests.Timeout):
-            if n>1: raise
-            time.sleep(15*(n+1)); continue
+            if n>0: _down[g]=_down.get(g,0)+1; raise
+            time.sleep(20); continue
+        _down.pop(g,None)
         if r.status_code not in(429,503) or n==3: r.raise_for_status(); return r
         time.sleep(min(60,int(r.headers.get("Retry-After","0")) if r.headers.get("Retry-After","0").isdigit() and r.headers.get("Retry-After")!="0" else 12*(n+1)))
 def get(url,**k): return send("GET",url,headers={**UA,**k.pop("headers",{})},timeout=30,**k)
