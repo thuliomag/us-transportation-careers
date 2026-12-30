@@ -204,7 +204,10 @@ def amazon(c):
     for q in ["transportation planning","transportation science","network planning transportation"]:
         for j in get("https://www.amazon.jobs/en/search.json",params=dict(base_query=q,country="USA",result_limit=100)).json()["jobs"]: out[j["id_icims"]]=dict(official_job_id=j["id_icims"],title=j["title"],url="https://www.amazon.jobs"+j["job_path"],location=(j.get("normalized_location") or "").replace(", USA",""),description=text(j.get("description")))
     return list(out.values())
-ADAPTERS.update(amazon=amazon,csod=csod,taleo=taleo,clinch=clinch,paycor=paycor,google=google,dejobs=dejobs,adp=adp,ultipro=ultipro,paylocity=paylocity,workable=workable,recruitee=recruitee,breezy=breezy,jazzhr=jazzhr,peopleadmin=peopleadmin,phenom=phenom,avature=avature,eightfold=eightfold,dayforce=dayforce,clearcompany=clearcompany,successfactors=successfactors,icims=icims,jobvite=jobvite,ashby=ashby,bamboohr=bamboohr,oracle=oracle,usajobs_web=usajobs_web,generic=generic)
+def multi(c):
+    """An employer that posts in more than one hiring system: every list is read, and one that does not answer fails the employer."""
+    return [j for x in c["parts"] for j in ADAPTERS[x["ats"]]({"queries":c["queries"],**x} if "queries" in c else x)]
+ADAPTERS.update(multi=multi,amazon=amazon,csod=csod,taleo=taleo,clinch=clinch,paycor=paycor,google=google,dejobs=dejobs,adp=adp,ultipro=ultipro,paylocity=paylocity,workable=workable,recruitee=recruitee,breezy=breezy,jazzhr=jazzhr,peopleadmin=peopleadmin,phenom=phenom,avature=avature,eightfold=eightfold,dayforce=dayforce,clearcompany=clearcompany,successfactors=successfactors,icims=icims,jobvite=jobvite,ashby=ashby,bamboohr=bamboohr,oracle=oracle,usajobs_web=usajobs_web,generic=generic)
 
 SIGNS=[(r"https?://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:wday/cxs/[\w-]+/)?(?:[a-z]{2}-[A-Z]{2}/)?([\w-]+)",lambda m:dict(ats="workday",host=f"{m[1]}.{m[2]}.myworkdayjobs.com",tenant=m[1],site=m[3],queries=KEYWORDS)),
  (r"(?:governmentjobs|schooljobs)\.com/careers/([\w-]+)",lambda m:None if m[1]=="home" else dict(ats="neogov",agency=m[1])),
